@@ -1,0 +1,57 @@
+so thang co MA40: 170 tu 2012-10-31 | ty le thang tren MA40: 0.67
+
+TONG HOP 2013–2026 (den 26/11), phi 0,3% ca vong | VN-Index: lai/nam 10.4%, sut max -45.3%, Sharpe 0.64
+                        lai_tong_von  lai_von_dung  von_dung_TB  lai_phi05  sut_max  sharpe  ngau_nhien_TB     z  so_lenh
+ten                                                                                                                      
+G1_chia_doi                     15.0          15.0         1.00       13.9    -29.6    0.95            3.8  6.45     6750
+G2_doi_MA40                     17.4          17.4         1.00       15.7    -38.2    0.92            3.0  6.08     4040
+B_High52_MA40_tien_mat          16.5          24.1         0.69       15.1    -32.1    0.97            4.0  6.84     3346
+High52                          19.4          19.4         1.00       17.6    -42.0    0.99            3.1  7.09     4904
+IdioVolAHT                      10.4          10.4         1.00        9.9    -32.1    0.75            4.1  2.64     1846
+
+SO SANH + BOOTSTRAP 90% (2.000 lan, khoi 21 phien)
+  G1_chia_doi vs B_High52_MA40_tien_mat: Sharpe -0.02 [90%: -0.34 .. +0.27] | lai/nam -1.5 diem % [90%: -7.5 .. +4.0] | sut max +2.5 diem % (duong = tot hon) | T1 False T2 True T3 False T4 True
+  G1_chia_doi vs High52: Sharpe -0.04 [90%: -0.21 .. +0.12] | lai/nam -4.3 diem % [90%: -8.7 .. -0.3] | sut max +12.5 diem % (duong = tot hon) | T1 True T2 False T3 False T4 True
+  G2_doi_MA40 vs B_High52_MA40_tien_mat: Sharpe -0.05 [90%: -0.32 .. +0.17] | lai/nam +0.8 diem % [90%: -4.7 .. +5.5] | sut max -6.2 diem % (duong = tot hon) | T1 False T2 True T3 False T4 True
+  G2_doi_MA40 vs High52: Sharpe -0.07 [90%: -0.27 .. +0.09] | lai/nam -2.0 diem % [90%: -6.5 .. +1.7] | sut max +3.8 diem % (duong = tot hon) | T1 False T2 False T3 False T4 True
+
+KET LUAN THEO LUAT (so voi ban dang dung B): {'G1_chia_doi': 'KHONG', 'G2_doi_MA40': 'KHONG'}
+
+VON DUNG TB THEO NAM (%)
+      G1_chia_doi  G2_doi_MA40  B_High52_MA40_tien_mat  High52  IdioVolAHT
+2013        100.0        100.0                    91.0   100.0       100.0
+2014        100.0        100.0                    91.0   100.0       100.0
+2015        100.0        100.0                    36.0   100.0       100.0
+2016        100.0        100.0                    69.0   100.0       100.0
+2017        100.0        100.0                   100.0   100.0       100.0
+2018        100.0        100.0                    40.0   100.0       100.0
+2019        100.0        100.0                    68.0   100.0       100.0
+2020        100.0        100.0                    35.0   100.0       100.0
+2021        100.0        100.0                   100.0   100.0       100.0
+2022        100.0        100.0                    32.0   100.0       100.0
+2023        100.0        100.0                    43.0   100.0       100.0
+2024        100.0        100.0                    92.0   100.0       100.0
+2025        100.0        100.0                    92.0   100.0       100.0
+2026        100.0        100.0                    74.0   100.0       100.0
+
+THEO NAM (%), phi 0,3% ca vong (tren tong von)
+      G1_chia_doi  G2_doi_MA40  B_High52_MA40_tien_mat  High52  IdioVolAHT  VNINDEX  ty_le_thang_tren_MA40
+2013         43.7         57.6                    36.6    53.6        34.3     22.0                  100.0
+2014         24.5         32.4                    35.5    25.2        23.1      8.1                   83.3
+2015         18.3          8.9                    -5.4    35.5         3.0      6.1                   33.3
+2016         12.9          6.5                     2.4    24.5         2.1     14.8                   75.0
+2017         41.8         48.1                    48.1    48.1        35.4     48.0                  100.0
+2018         -2.2          0.7                     1.7     2.3        -6.9     -9.3                   33.3
+2019         13.4         10.6                     4.7    16.9         9.7      7.7                   66.7
+2020         14.2         30.6                    35.3     7.9        20.3     14.9                   41.7
+2021         63.5         93.5                    93.5    93.5        37.0     35.7                  100.0
+2022        -22.8        -32.2                   -18.5   -33.2       -11.4    -32.8                   25.0
+2023         -2.0         -4.1                    -5.9    -7.0         2.8     12.2                   50.0
+2024         26.8         34.5                    32.9    37.9        16.1     12.1                   91.7
+2025         21.4         28.6                    24.4    34.0         9.6     40.9                   91.7
+2026        -14.5        -18.9                   -10.9   -15.2       -14.1     -8.7                   63.6
+
+THEO GIAI DOAN (lai/nam %, sut max %)
+  2013-2016: G1_chia_doi  24.5 (von dung  24.5) / -27.9 | G2_doi_MA40  24.9 (von dung  24.9) / -32.1 | B_High52_MA40_tien_mat  15.8 (von dung  22.0) / -32.1 | High52  34.4 (von dung  34.4) / -32.1 | IdioVolAHT  14.9 (von dung  14.9) / -23.5 | VNI  12.6 / -19.1
+  2017-2021: G1_chia_doi  24.0 (von dung  24.0) / -26.4 | G2_doi_MA40  33.0 (von dung  33.0) / -33.7 | B_High52_MA40_tien_mat  32.7 (von dung  47.7) / -21.9 | High52  29.8 (von dung  29.8) / -32.4 | IdioVolAHT  17.9 (von dung  17.9) / -32.1 | VNI  17.6 / -45.3
+  2022-2026: G1_chia_doi  -0.1 (von dung  -0.1) / -29.6 | G2_doi_MA40  -1.9 (von dung  -1.9) / -38.2 | B_High52_MA40_tien_mat   2.5 (von dung   3.8) / -26.5 | High52  -0.6 (von dung  -0.6) / -42.0 | IdioVolAHT  -0.1 (von dung  -0.1) / -26.0 | VNI   1.7 / -40.3

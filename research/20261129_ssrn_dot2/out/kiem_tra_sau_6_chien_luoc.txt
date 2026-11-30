@@ -1,0 +1,26 @@
+6 chien luoc dat: ['High52', 'VolSD', 'VolumeTrend', 'CoskewACX', 'IdioVolAHT', 'MomOffSeason06YrPlus']
+
+(a) THEO GIAI DOAN — lai/nam phi 0,3% ca vong | TB ngau nhien cung vong quay | VN-Index | z
+  High52                 | 2012-2016:  31.5 /   7.8 /  13.7 z= 6.0 | 2017-2021:  29.8 /  19.7 /  17.6 z= 2.3 | 2022-2026:  -0.6 / -13.1 /   1.7 z= 3.8 | 2020-2026:  10.8 /   3.9 /   8.0 z= 1.8 | 2023-2026:  10.2 /   2.5 /  13.2 z= 1.9
+  VolSD                  | 2012-2016:  25.0 /   8.3 /  13.7 z= 4.3 | 2017-2021:  25.2 /  21.0 /  17.6 z= 1.0 | 2022-2026:  -6.6 / -12.8 /   1.7 z= 2.0 | 2020-2026:   8.0 /   4.2 /   8.0 z= 1.1 | 2023-2026:   5.3 /   3.0 /  13.2 z= 0.6
+  VolumeTrend            | 2012-2016:  13.6 /   7.2 /  13.7 z= 1.8 | 2017-2021:  44.7 /  22.4 /  17.6 z= 4.1 | 2022-2026: -12.4 / -11.8 /   1.7 z=-0.2 | 2020-2026:  13.5 /   5.6 /   8.0 z= 2.3 | 2023-2026:  -2.7 /   4.0 /  13.2 z=-1.6
+  CoskewACX              | 2012-2016:  14.5 /   7.3 /  13.7 z= 2.0 | 2017-2021:  33.5 /  22.3 /  17.6 z= 2.2 | 2022-2026:  -8.5 / -12.0 /   1.7 z= 1.2 | 2020-2026:   7.4 /   5.3 /   8.0 z= 0.6 | 2023-2026:   9.9 /   4.1 /  13.2 z= 1.5
+  IdioVolAHT             | 2012-2016:  17.9 /   6.4 /  13.7 z= 3.1 | 2017-2021:  17.9 /  21.8 /  17.6 z=-0.8 | 2022-2026:  -0.1 / -11.3 /   1.7 z= 3.6 | 2020-2026:   7.5 /   6.0 /   8.0 z= 0.4 | 2023-2026:   3.0 /   4.5 /  13.2 z=-0.4
+  MomOffSeason06YrPlus   | 2012-2016: - | 2017-2021:  35.8 /  19.1 /  17.6 z= 4.0 | 2022-2026: -13.4 / -12.1 /   1.7 z=-0.4 | 2020-2026:  11.0 /   4.8 /   8.0 z= 1.7 | 2023-2026:   4.3 /   3.7 /  13.2 z= 0.2
+
+(b) THANH KHOAN MA DUOC CHON (GTGD TB 20 phien tai ngay ra tin hieu, ty dong), 2012-2026
+  ca ro (trung vi cac thang cua trung vi ro): 4.8
+  High52                 trung vi    5.4 | ma < 3 ty:   36% | von 5 ty:   31% lenh vuot 10% GTGD | von 20 ty:   66%
+  VolSD                  trung vi    1.6 | ma < 3 ty:   90% | von 5 ty:   82% lenh vuot 10% GTGD | von 20 ty:  100%
+  VolumeTrend            trung vi    2.3 | ma < 3 ty:   60% | von 5 ty:   53% lenh vuot 10% GTGD | von 20 ty:   90%
+  CoskewACX              trung vi    5.2 | ma < 3 ty:   33% | von 5 ty:   28% lenh vuot 10% GTGD | von 20 ty:   66%
+  IdioVolAHT             trung vi    6.0 | ma < 3 ty:   34% | von 5 ty:   29% lenh vuot 10% GTGD | von 20 ty:   65%
+  MomOffSeason06YrPlus   trung vi    6.3 | ma < 3 ty:   32% | von 5 ty:   27% lenh vuot 10% GTGD | von 20 ty:   62%
+
+(c) TRUNG VOI HIGH52 (ty le ma giong nhau moi thang, TB 2012-2026) va tuong quan hang voi quy mo thanh khoan
+  High52                 trung High52  100% | tuong quan hang diem vs log GTGD: +0.07
+  VolSD                  trung High52   24% | tuong quan hang diem vs log GTGD: -0.76
+  VolumeTrend            trung High52   15% | tuong quan hang diem vs log GTGD: -0.20
+  CoskewACX              trung High52   15% | tuong quan hang diem vs log GTGD: +0.13
+  IdioVolAHT             trung High52   24% | tuong quan hang diem vs log GTGD: +0.15
+  MomOffSeason06YrPlus   trung High52    6% | tuong quan hang diem vs log GTGD: -0.04

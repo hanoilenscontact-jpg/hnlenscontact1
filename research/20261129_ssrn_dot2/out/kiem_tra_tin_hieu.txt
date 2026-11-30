@@ -1,0 +1,10 @@
+(1) KIEM TRA NHIN TRUOC
+  cat o 2015-06-30: KHONG LECH
+  cat o 2019-10-31: KHONG LECH
+  cat o 2024-03-29: KHONG LECH
+  => tong so cap (diem cat, tin hieu) bi lech: 0
+
+(2) TINH LAI DOC LAP (cach cham)
+  so phep so: 148, so lech: 0
+
+(3) Corwin-Schultz AAA 2024-06-28: cham=0.00937836 nhanh=0.00937836
