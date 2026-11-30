@@ -1,0 +1,64 @@
+So ngay co cau: ngoai 67, noi 22, tong 89; ngay placebo 783
+Ma E- ngay co cau: 193; E+: 470
+
+PHAN E: mua ma bi ETF ban (E-) o mo cua R+1, vuot ro sau phi; so voi placebo cung dieu kien
+--- phi 0.15%/chieu ---
+  E- ngay co cau k=3: -0.33%/lenh (t -0.5, 193 lenh, 67 ngay)
+  E- placebo k=3: -1.16%/lenh (t -3.3, 746 lenh, 358 ngay)
+     hon placebo: +0.84%
+  (mo ta) E+ ngay co cau k=3: vuot ro truoc phi -1.28% (t -3.6, 469 ma)
+  E- ngay co cau k=5: -0.10%/lenh (t -0.1, 193 lenh, 67 ngay)
+  E- placebo k=5: -1.31%/lenh (t -2.9, 746 lenh, 358 ngay)
+     hon placebo: +1.22%
+  (mo ta) E+ ngay co cau k=5: vuot ro truoc phi -1.42% (t -3.1, 469 ma)
+  E- ngay co cau k=10: +0.12%/lenh (t 0.1, 193 lenh, 67 ngay)
+  E- placebo k=10: -1.78%/lenh (t -3.0, 744 lenh, 357 ngay)
+     hon placebo: +1.90%
+  (mo ta) E+ ngay co cau k=10: vuot ro truoc phi -1.82% (t -2.8, 468 ma)
+--- phi 0.25%/chieu ---
+  E- ngay co cau k=3: -0.53%/lenh (t -0.7, 193 lenh, 67 ngay)
+  E- placebo k=3: -1.36%/lenh (t -3.9, 746 lenh, 358 ngay)
+     hon placebo: +0.83%
+  E- ngay co cau k=5: -0.29%/lenh (t -0.4, 193 lenh, 67 ngay)
+  E- placebo k=5: -1.51%/lenh (t -3.3, 746 lenh, 358 ngay)
+     hon placebo: +1.22%
+  E- ngay co cau k=10: -0.08%/lenh (t -0.1, 193 lenh, 67 ngay)
+  E- placebo k=10: -1.98%/lenh (t -3.3, 744 lenh, 357 ngay)
+     hon placebo: +1.90%
+
+Walk-forward E- ngay co cau (phi 0,15%):
+  2013: k=10 | +1.87%/lenh (3 ngay) | phi 0,25%: +1.66%
+  2014: k=10 | +0.30%/lenh (4 ngay) | phi 0,25%: +0.09%
+  2015: k=10 | +0.77%/lenh (4 ngay) | phi 0,25%: +0.57%
+  2016: k=5 | +0.14%/lenh (3 ngay) | phi 0,25%: -0.06%
+  2017: k=5 | -3.81%/lenh (5 ngay) | phi 0,25%: -4.01%
+  2018: k=5 | +6.22%/lenh (4 ngay) | phi 0,25%: +6.01%
+  2019: k=10 | -1.54%/lenh (6 ngay) | phi 0,25%: -1.74%
+  2020: k=10 | +5.76%/lenh (3 ngay) | phi 0,25%: +5.54%
+  2021: k=10 | -4.68%/lenh (4 ngay) | phi 0,25%: -4.88%
+  2022: k=3 | -0.22%/lenh (4 ngay) | phi 0,25%: -0.42%
+  2023: k=3 | +1.19%/lenh (5 ngay) | phi 0,25%: +0.98%
+  2024: k=3 | -9.87%/lenh (5 ngay) | phi 0,25%: -10.05%
+  2025: k=3 | -0.60%/lenh (4 ngay) | phi 0,25%: -0.80%
+  2026: k=3 | -1.65%/lenh (4 ngay) | phi 0,25%: -1.85%
+  => 2013-2026 test: -0.83%/lenh (t -1.0, 58 ngay), nam duong 7/14
+
+PHAN D: do dong duc tin hieu 52 tuan
+  2010-2026, 189 ky 4 tuan khong chong: Spearman -0.012 (p 0.869)
+  2010-2015: Spearman -0.113 (p 0.433, 50 ky) | do dong duc TB +0.133
+  2016-2022: Spearman +0.067 (p 0.530, 90 ky) | do dong duc TB +0.242
+  2023-2026: Spearman +0.036 (p 0.809, 49 ky) | do dong duc TB +0.207
+  Co 'dong' (>p80 3 nam truoc), 2015-2026: vuot 20 phien khi dong +1.52% (29 ky) vs khong +1.42% (122 ky)
+  Tung nam (TB vuot 20 phien %: dong | khong; do dong duc TB):
+    2015: +nan (0) | +3.41 (12) | +0.084
+    2016: +3.14 (2) | +1.84 (10) | +0.174
+    2017: +2.28 (4) | +1.82 (9) | +0.264
+    2018: +3.47 (4) | +0.11 (9) | +0.184
+    2019: +nan (0) | +2.13 (13) | +0.149
+    2020: -1.97 (2) | -0.01 (11) | +0.187
+    2021: +1.60 (8) | +6.73 (5) | +0.437
+    2022: +7.07 (1) | +0.57 (12) | +0.292
+    2023: +0.09 (1) | -1.28 (12) | +0.116
+    2024: -3.81 (1) | +1.27 (12) | +0.170
+    2025: +1.94 (4) | +2.40 (9) | +0.280
+    2026: -2.55 (2) | +0.91 (8) | +0.278
