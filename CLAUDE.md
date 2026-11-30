@@ -143,3 +143,11 @@ An observation file comes into being only through
 which prints the path to write into. Never by copying another file's
 header or counting a listing — including on the turn after a
 compaction, when the skill body is out of context.
+
+## Hai repo GitHub của dự án
+
+- **Repo cố định (nơi lưu chính):** https://github.com/hoangnm111111-bot/hoangnmrepo
+- **Repo để up các thứ khác (Hanoilens contact):** https://github.com/hanoilenscontact-jpg/hnlenscontact1
+- Một session có thể gắn cả hai bằng `add_repo`. Cần tài khoản GitHub đã kết nối với Claude có quyền push vào cả hai, và Claude GitHub App cài trên cả hai.
+- Repo chính của session chọn lúc tạo session. Muốn `hoangnmrepo` là repo chính thì chọn nó khi tạo session mới.
+- Mỗi repo có workspace task-observer riêng (`.task-observer` trong repo).
