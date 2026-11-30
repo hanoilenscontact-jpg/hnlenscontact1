@@ -1,0 +1,31 @@
+KIEM S0 (2016–2026, cach do handoff): lai/nam 17.0%  Sharpe 1.32  sut max -30.1%   [handoff: 17,0% / 1,32 / −30,1%]
+
+TUNG TO HOP CO DINH (2016–2026, phi 0,3% ca vong; chon to hop tot nhat o day la TRONG MAU, chi mo ta)
+to_hop                         mo_ta  lai_tong_von  von_dung  lai_von_dung  lai_phi05  sut_max  sharpe  chenh_sharpe_vs_S0         ci90  so_lenh
+    R1 VNI-tuần Stoch > 50 thay MA40          17.8      62.6          28.4       16.2    -35.4    1.32               -0.00 -0.28..+0.28     3647
+    R2         MA40 VÀ VNI-tuần > 50          16.8      53.9          31.1       15.4    -26.8    1.32                0.00 -0.19..+0.20     3204
+    R3    độ rộng B50 > 50 thay MA40          16.7      62.8          26.7       15.2    -26.1    1.31               -0.01 -0.40..+0.34     3607
+    R4            MA40 HOẶC B50 > 60          17.7      69.1          25.6       16.0    -30.4    1.28               -0.04 -0.24..+0.19     3969
+    S0                  chuẩn (MA40)          17.0      57.4          29.5       15.6    -30.1    1.32                0.00 +0.00..+0.00     3372
+
+WALK-FORWARD (2016–2026, phi 0,3% ca vong) vs S0
+  WF : lai/nam 16.0% | von dung 58% -> 27.7% | phi 0,5% 14.6% | sut -29.8% | Sharpe 1.27
+  S0 : lai/nam 17.0% | von dung 57% -> 29.5% | phi 0,5% 15.6% | sut -30.1% | Sharpe 1.32
+  chenh Sharpe -0.06 [90%: -0.27..+0.16] | chenh lai -0.9 diem % [90%: -3.9..+2.2] | sut max +0.4 diem % (duong = tot hon) | hon S0 3/11 nam, bang 4
+  T1 False T2 True T3 False T4 False => KHONG THEM
+  chon: {2016: 'R4', 2017: 'R4', 2018: 'R4', 2019: 'R2', 2020: 'S0', 2021: 'R2', 2022: 'S0', 2023: 'S0', 2024: 'R3', 2025: 'R3', 2026: 'R3'}
+
+THEO NAM (%), phi 0,3% ca vong
+        WF  S0_chuan    R1    R2    R3    R4  von_dung_S0
+date                                                     
+2016  22.3      16.0  24.2  23.3  25.8  22.3         60.0
+2017  59.5      59.5  56.5  56.5  34.9  59.5         85.1
+2018  -5.2      -0.5   3.9   4.5   1.8  -5.2         36.3
+2019  11.2      21.6  10.6  11.2  18.8  26.2         64.4
+2020  37.7      37.7  58.5  46.8  31.4  36.3         39.1
+2021  68.1      74.3  72.8  68.1  80.5  69.9         82.8
+2022 -17.6     -17.6 -24.9 -19.1 -16.0 -17.8         22.3
+2023  -6.2      -6.2  -4.0  -2.4  -3.8  -3.9         39.4
+2024  22.2      22.7  16.3  15.9  22.2  22.9         72.8
+2025  25.2      21.0  27.0  18.1  25.2  28.7         73.3
+2026 -10.3     -10.7  -8.6  -9.6 -10.3 -12.8         56.1

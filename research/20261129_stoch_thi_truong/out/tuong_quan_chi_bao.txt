@@ -1,0 +1,22 @@
+TUONG QUAN THU HANG TB (cuoi thang 2012–2026):
+                  Stoch(14,3,3)  Stoch(8,3,3)  RSI14  StochRSI  Gia/MA20  Gia/MA50  MACD hist  Bollinger %  Gan dinh 52 tuan
+Stoch(14,3,3)              1.00          0.88   0.80      0.71      0.84      0.64       0.70         0.82              0.42
+Stoch(8,3,3)               0.88          1.00   0.69      0.74      0.73      0.52       0.65         0.75              0.35
+RSI14                      0.80          0.69   1.00      0.47      0.88      0.88       0.52         0.87              0.56
+StochRSI                   0.71          0.74   0.47      1.00      0.59      0.21       0.74         0.66              0.13
+Gia/MA20                   0.84          0.73   0.88      0.59      1.00      0.76       0.76         0.89              0.45
+Gia/MA50                   0.64          0.52   0.88      0.21      0.76      1.00       0.29         0.67              0.58
+MACD hist                  0.70          0.65   0.52      0.74      0.76      0.29       1.00         0.68              0.12
+Bollinger %                0.82          0.75   0.87      0.66      0.89      0.67       0.68         1.00              0.40
+Gan dinh 52 tuan           0.42          0.35   0.56      0.13      0.45      0.58       0.12         0.40              1.00
+
+KHA NANG DU BAO LAI 20 PHIEN TOI (IC TB; >0 = diem cao lai cao), ty le thang IC>0, t-thong ke:
+  Stoch(14,3,3)      IC +0.036 | IC>0  59% thang | t +3.3
+  Stoch(8,3,3)       IC +0.029 | IC>0  58% thang | t +2.6
+  RSI14              IC +0.033 | IC>0  59% thang | t +2.9
+  StochRSI           IC +0.034 | IC>0  59% thang | t +3.3
+  Gia/MA20           IC +0.032 | IC>0  62% thang | t +2.5
+  Gia/MA50           IC +0.025 | IC>0  59% thang | t +1.9
+  MACD hist          IC +0.023 | IC>0  60% thang | t +1.8
+  Bollinger %        IC +0.033 | IC>0  59% thang | t +3.1
+  Gan dinh 52 tuan   IC +0.081 | IC>0  69% thang | t +4.6

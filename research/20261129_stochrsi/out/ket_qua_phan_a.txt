@@ -1,0 +1,34 @@
+xong MA20_SL lenh 12134 giu TB 11.0
+xong MA20_SL+K<50 lenh 19047 giu TB 6.4
+xong MA50_SL lenh 6273 giu TB 22.9
+xong MA50_SL+K<50 lenh 17993 giu TB 6.5
+
+PHAN A — WALK-FORWARD 2012–2026, phi 0,3% ca vong
+  lai/nam tong von 8.9% | von dung TB 90% | lai/nam von thuc dung 9.9% | phi 0,5%: 6.8% | sut max -53.2% | Sharpe 0.55
+  ngau nhien cung nhip TB 1.8% (p95 5.4%) | z 3.09 | hon trung vi ngau nhien 11/15 nam | VN-Index 10.9%
+  DAT: KHONG  (z>=2: True, >=10/15 nam: True, phi 0,5% > VNI: False)
+  chon: {2012: 'MA20_SL', 2013: 'MA50_SL', 2014: 'MA50_SL', 2015: 'MA50_SL', 2016: 'MA50_SL', 2017: 'MA50_SL', 2018: 'MA50_SL', 2019: 'MA50_SL', 2020: 'MA50_SL', 2021: 'MA50_SL', 2022: 'MA50_SL', 2023: 'MA50_SL', 2024: 'MA50_SL', 2025: 'MA50_SL', 2026: 'MA50_SL'}
+
+TUNG BIEN THE (co dinh, 2012–2026; chon bien the tot nhat o day la TRONG MAU, chi mo ta)
+  MA20_SL      lai   3.4% | von dung  86% ->   4.0% | phi0   9.4% | sut  -65.6% | ngau nhien  -1.4% z  2.62 | lenh 12134 | giu TB 11.0 phien
+  MA20_SL+K<50 lai  -3.5% | von dung  80% ->  -4.3% | phi0   5.5% | sut  -72.6% | ngau nhien  -3.3% z -0.06 | lenh 19047 | giu TB 6.4 phien
+  MA50_SL      lai   9.1% | von dung  90% ->  10.1% | phi0  12.2% | sut  -53.2% | ngau nhien   2.0% z  3.22 | lenh 6273 | giu TB 22.9 phien
+  MA50_SL+K<50 lai  -1.4% | von dung  78% ->  -1.8% | phi0   7.2% | sut  -73.9% | ngau nhien  -2.1% z  0.35 | lenh 17993 | giu TB 6.5 phien
+
+THEO NAM (%)
+        WF  ngau_nhien_TV  VNINDEX  von_dung  MA20_SL  MA20_SL+K<50  MA50_SL  MA50_SL+K<50
+2012   5.2            7.8     18.2      45.7      5.2          -3.6      8.3          -1.2
+2013  17.9           12.7     22.0      78.5     14.4           5.6     17.9           3.1
+2014  32.2           19.4      8.1      81.8     32.3          25.3     32.2          37.4
+2015   8.7          -11.3      6.1      88.5      3.7          -7.0      8.7         -10.1
+2016   0.8          -12.1     14.8      97.1    -16.4         -14.5      0.8          -2.5
+2017  41.7           23.6     48.0      98.5     30.4           8.3     41.7           7.9
+2018  -5.7          -19.5     -9.3      91.1    -10.8         -13.2     -5.7         -11.8
+2019  15.4           -3.9      7.7      97.9     -2.6         -10.1     15.4          -2.5
+2020  40.1           30.1     14.9      91.7     29.7          34.9     40.1          27.1
+2021  88.9           93.7     35.7      99.5    120.2          81.0     88.9         107.8
+2022 -42.0          -47.5    -32.8      80.4    -45.8         -44.1    -42.0         -44.3
+2023  11.9           21.9     12.2      97.7     -5.4          -5.7     11.9         -10.0
+2024   7.0            2.0     12.1      98.1      9.0         -12.6      7.0          -8.6
+2025  10.0           -1.7     40.9      98.4     -6.9          -8.9     10.0         -12.4
+2026 -36.9          -26.9     -8.7      98.3    -28.8         -32.5    -36.9         -32.9

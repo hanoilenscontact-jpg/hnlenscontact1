@@ -1,0 +1,29 @@
+xong B1 lenh 6420 giu TB 15.1
+xong B2 lenh 6741 giu TB 11.1
+
+PHAN A — WALK-FORWARD 2012–2026, phi 0,3% ca vong
+  lai/nam tong von 6.8% | von dung TB 54% -> von thuc dung 12.7% | phi 0,5% 4.6% | sut max -42.5% | Sharpe 0.54
+  ngau nhien cung nhip TB 0.3% (p95 3.1%) | z 3.67 | hon trung vi ngau nhien 12/15 nam | VN-Index 10.9%
+  DAT: KHONG (z>=2 True, >=10/15 True, phi0,5%>VNI False) | chon: {2012: 'B2', 2013: 'B2', 2014: 'B1', 2015: 'B2', 2016: 'B2', 2017: 'B2', 2018: 'B1', 2019: 'B2', 2020: 'B2', 2021: 'B2', 2022: 'B2', 2023: 'B2', 2024: 'B2', 2025: 'B2', 2026: 'B1'}
+
+TUNG CACH BAN (co dinh 2012–2026; chon cai tot nhat o day la TRONG MAU)
+  B1: lai 5.5% | von dung 63% -> 8.8% | chua phi 8.8% | sut -55.4% | Sharpe 0.42 | ngau nhien -0.5% z 3.61 | lenh 6420 | giu TB 15.1 phien
+  B2: lai 7.7% | von dung 50% -> 15.3% | chua phi 11.1% | sut -42.5% | Sharpe 0.62 | ngau nhien 0.8% z 4.15 | lenh 6741 | giu TB 11.1 phien
+
+THEO NAM (%)
+        WF  ngau_nhien_TV  VNINDEX  von_dung    B1    B2
+2012   6.4            6.0     18.2      21.4   6.2   6.4
+2013   1.9            1.2     22.0      33.1   5.7   1.9
+2014   5.6            6.2      8.1      56.4   5.6  17.2
+2015   3.0           -6.3      6.1      29.4   4.2   3.0
+2016   8.9           -4.3     14.8      45.1   7.6   8.9
+2017  12.2            5.4     48.0      56.2  18.1  12.2
+2018  -4.6          -14.5     -9.3      57.1  -4.6  -0.6
+2019   7.4           -4.9      7.7      49.6   6.9   7.4
+2020  47.6           30.9     14.9      58.7  41.5  47.6
+2021  88.6           52.3     35.7      84.3  76.6  88.6
+2022 -29.2          -29.0    -32.8      40.8 -45.1 -29.2
+2023  -8.0            8.1     12.2      66.3   7.5  -8.0
+2024  -1.4           -3.9     12.1      64.5  -4.8  -1.4
+2025  14.7            2.4     40.9      71.3  12.9  14.7
+2026 -12.1          -21.4     -8.7      71.3 -12.1 -14.3

@@ -1,0 +1,29 @@
+KIEM S0 (2016–2026, cach do handoff): lai/nam 17.0%  Sharpe 1.32  sut max -30.1%   [handoff: 17,0% / 1,32 / −30,1%]
+
+TUNG TO HOP CO DINH (2016–2026, phi 0,3% ca vong; chon to hop tot nhat o day la TRONG MAU, chi mo ta)
+to_hop                                              mo_ta  lai_tong_von  von_dung  lai_von_dung  lai_phi05  sut_max  sharpe  chenh_sharpe_vs_S0         ci90  so_lenh
+    L1 chỉ mua mã mới có tín hiệu 3 chỉ báo trong 5 phiên          15.1      51.6          29.2       13.8    -27.0    1.26               -0.06 -0.43..+0.27     3002
+    L2                 chỉ mua mã mới có S14>50 và RSI>50          16.7      57.6          28.9       15.3    -30.2    1.29               -0.03 -0.10..+0.03     3396
+    S0                                              chuẩn          17.0      57.4          29.5       15.6    -30.1    1.32                0.00 +0.00..+0.00     3372
+
+WALK-FORWARD (2016–2026, phi 0,3% ca vong) vs S0
+  WF : lai/nam 15.9% | von dung 56% -> 28.1% | phi 0,5% 14.5% | sut -26.0% | Sharpe 1.26
+  S0 : lai/nam 17.0% | von dung 57% -> 29.5% | phi 0,5% 15.6% | sut -30.1% | Sharpe 1.32
+  chenh Sharpe -0.07 [90%: -0.28..+0.15] | chenh lai -1.1 diem % [90%: -4.4..+2.1] | sut max +4.1 diem % (duong = tot hon) | hon S0 0/11 nam, bang 7
+  T1 False T2 True T3 False T4 False => KHONG THEM
+  chon: {2016: 'L2', 2017: 'S0', 2018: 'S0', 2019: 'L1', 2020: 'L2', 2021: 'L1', 2022: 'L2', 2023: 'S0', 2024: 'S0', 2025: 'S0', 2026: 'S0'}
+
+THEO NAM (%), phi 0,3% ca vong
+        WF  S0_chuan    L1    L2  von_dung_S0
+date                                         
+2016  13.9      16.0  13.6  13.9         60.0
+2017  59.5      59.5  47.8  59.5         85.1
+2018  -0.5      -0.5   6.6  -0.7         36.3
+2019  17.2      21.6  17.2  25.8         64.4
+2020  35.2      37.7  36.0  35.2         39.1
+2021  69.2      74.3  69.2  74.3         82.8
+2022 -17.6     -17.6 -19.4 -17.6         22.3
+2023  -6.2      -6.2  -6.6  -6.0         39.4
+2024  22.7      22.7  10.2  22.2         72.8
+2025  21.0      21.0  18.8  19.5         73.3
+2026 -10.7     -10.7  -2.9 -11.4         56.1
