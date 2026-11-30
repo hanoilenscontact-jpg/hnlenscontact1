@@ -1,0 +1,52 @@
+WALK-FORWARD 2012-2026 (den 26/11/2026), chi phi 0,3%/chieu tru khi ghi khac
+             ho  cagr03  sharpe   mdd  cagr05  rand_p95  rand_med  nam_hon_ngau_nhien    P1    P2    P3   DAT  tuong_quan_52  cagr_2023_2026  bu_52                   chon
+    A_dao_chieu   -14.9   -0.44 -95.0   -18.2       4.2       0.2                   2 False False False False           0.61           -11.1  False REV_L20_H20,REV_L5_H20
+  B_rui_ro_thap     9.7    0.75 -29.7     8.7       4.2       0.2                  11  True  True False False           0.79             3.4  False             LV250,LV60
+      C_da_tang    -2.9    0.02 -79.0    -4.7       4.2       0.2                   7 False False False False           0.71            -6.4  False         MOM12_1,MOM6_1
+D_da_tang_rieng     1.8    0.20 -71.2    -0.2       4.2       0.2                   9 False False False False           0.73             3.4  False       RESMOM12,RESMOM6
+     E_tran_san   -19.8   -1.06 -97.4   -26.6     -13.8     -15.8                   5 False False False False           0.52           -14.3  False  SAN_H1,SAN_H5,TRAN_H5
+F_KL_bat_thuong    -8.7   -0.25 -84.6   -11.8       4.2       0.2                   5 False False False False           0.73           -10.2  False        ABVOL,ABVOL_POS
+      G_qua_dem    -9.9   -0.24 -88.6   -12.0       1.0      -2.2                   5 False False False False           0.70           -16.1  False           ON_H20,ON_H5
+       H_mua_vu     1.8    0.20 -76.9    -2.2       4.2       0.2                  10 False  True False False           0.68             3.8  False                 SEASON
+
+Doi chung (2012-2026): VN-Index 10.9 | 52 tuan cung engine 0,3%: {'cagr': np.float64(17.5), 'vol': np.float64(19.6), 'sharpe': np.float64(0.92), 'mdd': np.float64(-40.7)} | 52 tuan 2023-2026: 6.1 | VN-Index 2023-2026: 13.2
+
+THEO NAM (%), walk-forward, chi phi 0,3%
+      A_dao_chieu  A_dao_chieu_rand_med  B_rui_ro_thap  B_rui_ro_thap_rand_med  C_da_tang  C_da_tang_rand_med  D_da_tang_rieng  D_da_tang_rieng_rand_med  E_tran_san  E_tran_san_rand_med  F_KL_bat_thuong  F_KL_bat_thuong_rand_med  G_qua_dem  G_qua_dem_rand_med  H_mua_vu  H_mua_vu_rand_med  VNINDEX  HIGH52_ref
+2012         16.4                  15.9           27.8                    15.9       20.5                15.9             30.2                      15.9        22.8                 -0.4             -1.8                      15.9       12.8                15.9       5.1               15.9     18.2        19.9
+2013         18.3                  22.0           23.5                    22.0       38.8                22.0             43.6                      22.0        -4.9                 -1.7             29.9                      22.0       24.3                22.0      39.5               22.0     22.0        50.1
+2014         -5.8                  14.4           12.1                    14.4       16.4                14.4             10.6                      14.4       -10.6                 -3.8             -6.5                      14.4       -6.0                14.4      17.9               14.4      8.1        31.3
+2015        -14.3                  -6.9           11.8                    -6.9       -7.1                -6.9              5.9                      -6.9         6.1                  1.4             -1.7                      -6.9      -20.9                -6.9      -3.7               -6.9      6.1        36.2
+2016        -48.6                 -17.6           -0.3                   -17.6       -5.4               -17.6             -8.0                     -17.6       -40.5                -15.3            -18.9                     -17.6      -20.0               -17.6     -15.0              -17.6     14.8        14.3
+2017        -18.1                  14.8           28.3                    14.8       14.7                14.8             27.9                      14.8       -14.7                  2.3              6.4                      14.8       13.4                14.8      15.8               14.8     48.0        50.7
+2018        -39.1                 -20.6            4.3                   -20.6      -32.7               -20.6            -26.0                     -20.6       -32.6                -19.1             -6.7                     -20.6      -33.7               -34.3     -23.5              -20.6     -9.3         3.0
+2019        -15.2                  -7.4            2.1                    -7.4        4.5                -7.4              4.2                      -7.4       -21.5                -14.9            -13.1                      -7.4       -1.3                -7.4      -3.3               -7.4      7.7        19.5
+2020          3.6                  30.8            9.5                    30.8        2.8                30.8              2.7                      30.8       -22.2                -12.9             -6.3                      30.8       10.6                30.8      20.9               30.8     14.9        13.3
+2021         38.9                  82.3           30.8                    82.3       86.0                82.3             48.9                      82.3        -5.5                -18.8             28.3                      82.3       94.4                82.3     113.4               82.3     35.7        61.0
+2022        -58.6                 -56.8          -10.2                   -56.8      -68.4               -56.8            -62.1                     -56.8       -68.4                -67.2            -60.1                     -56.8      -68.3               -56.8     -64.1              -56.8    -32.8       -29.9
+2023         33.9                  22.4            1.1                    22.4       -8.8                22.4              8.5                      22.4       -21.7                -14.1            -16.2                      22.4        4.4                22.4      18.2               22.4     12.2        -6.7
+2024        -16.6                  -0.1           16.0                    -0.1       17.9                -0.1             22.8                      -0.1        -9.1                -10.5             13.9                      -0.1      -19.2                -0.1       4.6               -0.1     12.1        36.8
+2025        -14.8                   2.7           11.6                     2.7       -1.5                 2.7             13.7                       2.7        -1.2                 -7.6             14.9                       2.7        6.2                 2.7       8.8                2.7     40.9        25.2
+2026        -33.5                 -26.3          -12.8                   -26.3      -27.0               -26.3            -24.9                     -26.3       -22.0                -17.6            -40.1                     -26.3      -43.4               -39.8     -14.2              -26.3     -8.7       -21.2
+
+TRONG MAU (chi mo ta, KHONG phai ung vien) 2012-2026, chi phi 0,3%: lai/nam, sharpe, sut max, so lenh
+  REV_L5_H5     -29.0 -1.05  -99.7  lenh=28190  von dung TB=1.00
+  REV_L5_H20    -15.8 -0.48  -96.0  lenh=6882  von dung TB=1.00
+  REV_L20_H5    -25.7 -0.89  -99.3  lenh=15888  von dung TB=1.00
+  REV_L20_H20   -14.8 -0.44  -94.8  lenh=6803  von dung TB=1.00
+  LV60            9.2  0.72  -35.5  lenh=2782  von dung TB=1.00
+  LV250          10.7  0.82  -29.7  lenh=1872  von dung TB=1.00
+  MAX20          -0.5  0.05  -58.8  lenh=5492  von dung TB=1.00
+  MOM12_1        -1.2  0.08  -79.0  lenh=2851  von dung TB=1.00
+  MOM6_1         -2.3  0.05  -76.4  lenh=3753  von dung TB=1.00
+  RESMOM12        3.4  0.26  -74.5  lenh=2456  von dung TB=1.00
+  RESMOM6         3.8  0.28  -71.5  lenh=3502  von dung TB=1.00
+  TRAN_H1       -22.6 -2.03  -97.9  lenh=31336  von dung TB=0.22
+  TRAN_H5       -28.4 -1.37  -99.5  lenh=28469  von dung TB=0.64
+  SAN_H1        -12.9 -0.84  -89.1  lenh=16311  von dung TB=0.12
+  SAN_H5        -22.4 -1.02  -98.4  lenh=14018  von dung TB=0.37
+  ABVOL          -8.8 -0.24  -87.1  lenh=7019  von dung TB=1.00
+  ABVOL_POS      -7.2 -0.20  -77.3  lenh=6257  von dung TB=0.89
+  ON_H5         -11.4 -0.29  -91.5  lenh=13045  von dung TB=1.00
+  ON_H20         -8.5 -0.18  -86.6  lenh=6513  von dung TB=1.00
+  SEASON          1.8  0.20  -76.9  lenh=5909  von dung TB=0.99
