@@ -1,0 +1,11 @@
+ngay dau 2007-01-02 | so ma du dieu kien TB/thang 2008–2011: 47
+H       2008–2011: lai/nam -29.6% | von dung  88% -> -33.5% | sut max -76.1% | ngau nhien TB -35.0% (p95 -31.5%) | z 2.78 | so ngau nhien hon: 0/100
+H+MA40  2008–2011: lai/nam  -2.8% | von dung  32% ->  -8.8% | sut max -45.4% | ngau nhien TB  -4.4% (p95  -1.4%) | z 0.84 | so ngau nhien hon: 22/100
+Chi so tu dung (giu ca ro) 2008–2011: lai/nam -23.8% | sut max -67.4%
+
+THEO NAM (%):
+         H  H+MA40  ngau_nhien_TV(H)  chi_so_tu_dung
+2008 -69.2   -24.8             -71.0           -63.0
+2009  70.7    41.0              66.8           104.9
+2010 -19.4   -15.9             -20.3            -9.2
+2011 -41.8     0.0             -54.3           -50.9

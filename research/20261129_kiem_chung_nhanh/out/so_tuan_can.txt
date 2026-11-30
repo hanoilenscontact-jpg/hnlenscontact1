@@ -1,0 +1,7 @@
+IC tuan 2019–2026 (lai 5 phien toi): TB +0.0452 | do lech chuan 0.2106 | tu tuong quan bac 1 +0.15 | so tuan 407 | tuan IC>0: 64%
+So tuan can de IC TB co t >= 2 (neu IC that = 0.045): ~87 tuan (~1.7 nam); co tinh tu tuong quan: ~119 tuan
+  IC that = TB 2019–2026  : trung vi   66 tuan, 80% ket thuc trong  126 tuan | ket luan: con song 91%, da chet 9%
+  IC that = 0 (da chet)   : trung vi   66 tuan, 80% ket thuc trong  121 tuan | ket luan: da chet 90%, con song 10%
+  IC that = mot nua       : trung vi   88 tuan, 80% ket thuc trong  174 tuan | ket luan: con song 50%, da chet 50%, chua ro 0%
+  IC that am (= -TB)      : trung vi   30 tuan, 80% ket thuc trong   46 tuan | ket luan: da chet 100%, con song 0%
+So sanh: IC thang 2019–2026 TB +0.047, do lech chuan 0.244 -> can ~108 thang de t >= 2
