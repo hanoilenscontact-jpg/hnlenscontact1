@@ -1,0 +1,15 @@
+{
+ "start": "2026-12-04",
+ "capital": 1000000000.0,
+ "last_day": null,
+ "cash": 1000000000.0,
+ "equity_last": 1000000000.0,
+ "hold": {},
+ "cur": [],
+ "prev_target": [],
+ "pend_sell": [],
+ "pend_buy": [],
+ "stopped": [],
+ "plan": null,
+ "vni0": null
+}
