@@ -143,3 +143,20 @@ An observation file comes into being only through
 which prints the path to write into. Never by copying another file's
 header or counting a listing — including on the turn after a
 compaction, when the skill body is out of context.
+
+## Hai repo GitHub của dự án
+
+- **Repo cố định (nơi lưu chính):** https://github.com/hoangnm111111-bot/hoangnmrepo
+- **Repo để up các thứ khác (Hanoilens contact):** https://github.com/hanoilenscontact-jpg/hnlenscontact1
+- Một session có thể gắn cả hai bằng `add_repo`. Cần tài khoản GitHub đã kết nối với Claude có quyền push vào cả hai, và Claude GitHub App cài trên cả hai.
+- Repo chính của session chọn lúc tạo session. Muốn `hoangnmrepo` là repo chính thì chọn nó khi tạo session mới.
+- Mỗi repo có workspace task-observer riêng (`.task-observer` trong repo).
+
+## Nội dung đã chép từ hoangnmrepo (30/11/2026)
+
+- Toàn bộ nhánh của `hoangnm111111-bot/hoangnmrepo` đã được chép sang repo này, giữ nguyên lịch sử, không ghi đè.
+- `main` của hoangnmrepo nằm ở nhánh **`hoangnmrepo-main`** (vì `main` ở đây đã có nội dung riêng).
+- Các nhánh `claude/*` của hoangnmrepo giữ nguyên tên.
+- Bộ công cụ YouTube (12 skill `yt-*`, `.claude/youtube`, thư mục `youtube/`) nằm ở nhánh **`youtube-tools`** (cùng commit với `claude/fervent-galileo-x7vbxg`).
+- `HERMES_UPLOAD_TEST.md` đã được chép vào `main`.
+- Chưa chép: Issues, Pull Requests, Releases, Wiki, secrets và cài đặt repo của hoangnmrepo.
