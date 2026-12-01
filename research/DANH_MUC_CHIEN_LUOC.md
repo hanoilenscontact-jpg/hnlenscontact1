@@ -1,0 +1,70 @@
+# DANH MỤC CHIẾN LƯỢC — nguồn sự thật duy nhất về "đã thử / chưa thử"
+
+Lập 02/12/2026. **Mọi ý tưởng mới phải ghi vào đây TRƯỚC khi chốt luật**; tra bảng này trước khi đề xuất bất cứ họ nào.
+Điều kiện của anh: chỉ mua cổ phiếu cơ sở, không phái sinh, không bán khống, giữ vài tuần, vốn ~200 triệu.
+Cột "Nếu thiếu quá khứ": BT = backtest được; PT = chỉ chạy giấy từ nay (không có dữ liệu quá khứ); KO = thị trường không cung cấp dữ liệu → bỏ.
+Nguồn đánh dấu (*) là em ghi theo hiểu biết, CHƯA mở và xác minh — phải xác minh trước khi chốt luật.
+
+## Mã dữ liệu (chi tiết và note cho Hermes: `research/hermes/NHO_HERMES_LAY_DU_LIEU_20261202.md`)
+G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022) · D1 BCTC quý + ngày công bố · D2 lịch sử thay đổi rổ chỉ số/ETF · D3 danh sách cắt margin · D4 giao dịch nội bộ/cổ đông lớn · D5 sự kiện doanh nghiệp đầy đủ · D6 khối ngoại + room theo mã · D7 phân ngành + nhóm tập đoàn · D8 vĩ mô/thị trường (dư nợ margin, lãi suất) · D9 mã hủy niêm yết trước 2022 kèm giá · D10 dữ liệu trong phiên (phút)
+
+## A. Dòng tiền bắt buộc (ưu tiên cao nhất)
+| # | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |
+|---|---|---|---|---|---|
+| A1 | Đón ETF cơ cấu rổ (VN30, VNDiamond, VNFIN Lead, FTSE, MVIS) | Harris & Gurel 1986*; Shleifer 1986*; Chen, Noronha & Singal 2004* | Quỹ chỉ số buộc mua/bán theo rổ | D2 + G | Thử bằng ước đoán khối lượng 29/11 (`20261129_etf_dong_duc`): mua mã bị bán −0,83%/lệnh. **Chưa thử với ngày công bố thật** |
+| A2 | Mã bị đưa vào/ra danh sách cắt margin | (cần tìm nguồn) | Người vay buộc bán | D3 + G | Chưa thử. Nếu thiếu quá khứ: PT |
+| A3 | Mã hết room ngoại | (cần tìm nguồn) | Khối ngoại không mua thêm được | D6 + G | Chưa thử |
+| A4 | Né mã phát hành thêm / chia quyền mua | Loughran & Ritter 1995* | Pha loãng, cung tăng | D5 + G | Chưa thử |
+| A5 | Hết hạn khóa cổ phiếu phát hành riêng lẻ | Field & Hanka 2001* | Cung bán ra khi hết hạn | D5 + G | Chưa thử |
+| A6 | Bán tháo toàn thị trường (≥10% mã sàn) | Brunnermeier & Pedersen 2009* | Gọi ký quỹ dây chuyền | G | Đã thử 29/11: không lợi thế (−0,49%, t −0,5) |
+| A7 | Áp lực bán khi hàng về T+2 | — | Lướt sóng bán ngay | G | Đã thử 29/11: có thật nhưng < phí |
+
+## B. Hành vi người trong cuộc và doanh nghiệp
+| # | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |
+|---|---|---|---|---|---|
+| B1 | Lãnh đạo/cổ đông lớn mua vào | Lakonishok & Lee 2001*; Cohen, Malloy & Pomorski 2012* | Người trong cuộc biết nhiều hơn | D4 + G | Chưa thử |
+| B2 | Mua cổ phiếu quỹ | Ikenberry, Lakonishok & Vermaelen 1995* | Tín hiệu bị định giá thấp | D5 + G | Chưa thử |
+| B3 | Tăng giá trước ngày chốt cổ tức | Hartzmark & Solomon 2013* | Nhà đầu tư thích cổ tức | D5 + G | Chưa thử |
+
+## C. Thông tin lan chậm
+| # | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |
+|---|---|---|---|---|---|
+| C1 | Phản ứng chậm sau công bố lợi nhuận (PEAD) | Bernard & Thomas 1989* | Phản ứng thiếu với tin lợi nhuận | D1 + G | Chưa thử |
+| C2 | Mùa báo cáo / phần thưởng tháng công bố | Frazzini & Lamont 2007* | Chú ý dồn vào mùa BCTC | D1 + G | Chưa thử |
+| C3 | Đà tăng theo ngành | Moskowitz & Grinblatt 1999* | Tin ngành lan chậm | D7 + G | Chưa thử |
+| C4 | Mã lớn dẫn mã nhỏ trong ngành / tập đoàn | Hou 2007*; Cohen & Frazzini 2008* | Thông tin lan chậm theo liên kết | D7 + G | Chưa thử |
+| C5 | Đà tăng "êm" (FIP) | Da, Gurun & Warachka 2014 (đã xác minh) | Ít chú ý tin đến từ từ | G | **Đã thử 02/12: trượt** (−1,2%/năm 2012–2022) |
+
+## D. Cơ bản doanh nghiệp (~99 tín hiệu trong danh mục Chen & Zimmermann, cần D1)
+| Nhóm | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |
+|---|---|---|---|---|---|
+| D | Giá trị (P/E, P/B), chất lượng/lợi nhuận gộp (Novy-Marx 2013*), tăng trưởng tài sản (Cooper, Gulen & Schill 2008*), dồn tích (Sloan 1996*), F-score (Piotroski 2000*), … | (từng bài) | | D1 + G | Chưa thử |
+
+## E. Khi nào được chơi (toàn thị trường)
+| # | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |
+|---|---|---|---|---|---|
+| E1 | VN-Index dưới MA40 tuần thì đứng ngoài | — | Xu hướng | G | Đã thử 28/11: **đang dùng** trong chiến lược 52 tuần |
+| E2 | Độ rộng thị trường, Stochastic thị trường | — | | G | Đã thử 29/11: loại |
+| E3 | Thanh khoản toàn sàn so với trung bình | Amihud 2002* (thanh khoản thị trường) | Thanh khoản cạn → lợi nhuận kém | G | Chưa thấy trong sổ — rà lại trước khi thử |
+| E4 | Dư nợ margin toàn thị trường | (cần tìm nguồn) | Đòn bẩy cao → dễ bán tháo | D8 | Chưa thử (dữ liệu quý) |
+| E5 | Khối ngoại mua/bán ròng toàn thị trường | Froot, O'Connell & Seasholes 2001* | Dòng tiền ngoại dẫn dắt | D6 | Chưa thử |
+| E6 | Lãi suất liên ngân hàng / chính sách NHNN | Jensen, Mercer & Johnson 1996* | Tiền tệ nới → cổ phiếu tốt | D8 | Chưa thử |
+
+## F. Giá và khối lượng (phần lớn ĐÃ THỬ — đừng làm lại)
+| # | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |
+|---|---|---|---|---|---|
+| F1 | Gần đỉnh 52 tuần | George & Hwang 2004 | | G | **Đang dùng** (chiến lược chuẩn S0) |
+| F2 | Đảo chiều ngắn hạn | Jegadeesh 1990 | | G | Đã thử 28/11: −14,4%/năm (VN ngược Mỹ) |
+| F3 | Rủi ro/biến động thấp, IdioVol, Beta | Ang 2006; Bali 2008; Ali-Hwang-Trombley 2003 | | G | Đã thử 28–29/11: IdioVolAHT phòng thủ tốt nhưng không bền; ghép với 52 tuần đã thử |
+| F4 | Đà tăng 6/12 tháng, đà tăng riêng, xu hướng | Jegadeesh-Titman 1993; Blitz 2011 | | G | Đã thử: không |
+| F5 | Mua sau phiên trần/sàn | Kim-Rhee 1997 | | G | Đã thử: không |
+| F6 | Khối lượng cao bất thường (HVRP) | Gervais, Kaniel & Mingelgrin 2001 | | G | Đã thử 28/11 (−5,0%) và lặp lại 02/12 (2,6% vs ngẫu nhiên 2,7%): không |
+| F7 | Lãi qua đêm | Lou, Polk & Skouras 2019 | | G | Đã thử: không |
+| F8 | Mùa vụ cùng tháng, Tết, cuối/đầu tháng | Heston-Sadka 2008 | | G | Đã thử: Tết có thật nhưng nhỏ (~2%/năm) |
+| F9 | Thanh khoản kém, chênh lệch mua-bán, PriceDelay, MaxRet, Skew, Coskew, VolSD, VolumeTrend… | danh mục Chen & Zimmermann | | G | Đã thử 29/11 (39 tín hiệu): chỉ 52 tuần bền |
+| F10 | StochRSI, 3 chỉ báo (video), tăng nóng, đi êm, đường hỗ trợ | — | | G | Đã thử 28–29/11: không thêm vào chuẩn |
+| F11 | **Giá vốn bình quân theo khối lượng (lãi/lỗ chưa chốt của đám đông)** | Grinblatt & Han 2005* | Nhà đầu tư neo vào giá mua, ngại bán lỗ → giá chậm điều chỉnh | G | **Chưa thử.** Đây là phiên bản có cơ sở học thuật của "volume profile", tính được bằng dữ liệu ngày |
+| F12 | Volume profile đúng nghĩa (vùng giá khớp nhiều: POC, value area) | Chưa tìm được nghiên cứu học thuật mạnh — công cụ thực hành (Market Profile) | Vùng giá nhiều người mua làm hỗ trợ/kháng cự | D10 (bản thô từ G) | Chưa thử. Cần dữ liệu phút; nếu chỉ có gần đây: PT |
+
+## G. Không phù hợp điều kiện của anh (ghi để khỏi xét lại)
+Dispersion, gamma scalping, box spread (cần quyền chọn); funding rate (tiền mã hóa); trái phiếu chuyển đổi, cặp mã (cần bán khống). Mất cân bằng phiên ATC: cần dữ liệu sổ lệnh lúc ATC (D10), chưa chắc sàn VN công bố → kiểm tra, nếu không có: KO.

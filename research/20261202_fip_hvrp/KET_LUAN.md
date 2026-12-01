@@ -1,5 +1,7 @@
 # KẾT LUẬN 02/12/2026 — FIP và HVRP: cả hai TRƯỢT vòng 1
 
+> **ĐÍNH CHÍNH (02/12/2026, cùng ngày):** HVRP KHÔNG phải họ mới — đã thử ngày 28/11 (họ F, Gervais 2001, `20261128_ssrn/KET_LUAN.md`: −5,0%/năm 2012–2026). Lần này là phép thử lặp lại với walk-forward và lưới khác; kết luận khớp (không có lợi thế). Nguyên nhân: chỉ đối chiếu tên tín hiệu đợt 2, không đọc kết luận đợt 1. Từ nay mọi ý tưởng phải tra `research/DANH_MUC_CHIEN_LUOC.md` trước khi chốt luật. FIP vẫn là họ mới.
+
 Luật chốt trước: `LUAT_CHOT_TRUOC.md` (commit 73aab5a, trước khi chạy). Dữ liệu chỉ đến 31/12/2022, đề thi 2023–nay chưa mở.
 Số lần thử: +12 biến thể → **tổng 168** từ đầu dự án (sổ `research/SO_DEM.csv`).
 
