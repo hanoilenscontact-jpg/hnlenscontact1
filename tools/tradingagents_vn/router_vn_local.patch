@@ -1,0 +1,62 @@
+diff --git a/tradingagents/dataflows/router.py b/tradingagents/dataflows/router.py
+index b047e76..e4aa9b5 100644
+--- a/tradingagents/dataflows/router.py
++++ b/tradingagents/dataflows/router.py
+@@ -39,6 +39,8 @@ from tradingagents.dataflows.vendors.yahoo.market import (
+ )
+ from tradingagents.dataflows.vendors.yahoo.news import get_global_news_yfinance, get_news_yfinance
+ 
++from tradingagents.dataflows.vendors import vn_local as _vn
++
+ logger = logging.getLogger(__name__)
+ 
+ # Tools organized by category
+@@ -97,40 +99,48 @@ OPTIONAL_CATEGORIES = {"macro_data", "prediction_markets"}
+ VENDOR_METHODS = {
+     # core_stock_apis
+     "get_stock_data": {
++        "vn_local": _vn.get_stock,
+         "alpha_vantage": get_alpha_vantage_stock,
+         "yfinance": get_YFin_data_online,
+     },
+     # technical_indicators
+     "get_indicators": {
++        "vn_local": _vn.get_indicator,
+         "alpha_vantage": get_alpha_vantage_indicator,
+         "yfinance": get_stock_stats_indicators_window,
+     },
+     # fundamental_data
+     "get_fundamentals": {
++        "vn_local": _vn.get_fundamentals,
+         "alpha_vantage": get_alpha_vantage_fundamentals,
+         "yfinance": get_yfinance_fundamentals,
+     },
+     "get_balance_sheet": {
++        "vn_local": _vn.get_balance_sheet,
+         "alpha_vantage": get_alpha_vantage_balance_sheet,
+         "sec_edgar": get_sec_edgar_balance_sheet,
+         "yfinance": get_yfinance_balance_sheet,
+     },
+     "get_cashflow": {
++        "vn_local": _vn.get_cashflow,
+         "alpha_vantage": get_alpha_vantage_cashflow,
+         "sec_edgar": get_sec_edgar_cashflow,
+         "yfinance": get_yfinance_cashflow,
+     },
+     "get_income_statement": {
++        "vn_local": _vn.get_income_statement,
+         "alpha_vantage": get_alpha_vantage_income_statement,
+         "sec_edgar": get_sec_edgar_income_statement,
+         "yfinance": get_yfinance_income_statement,
+     },
+     # news_data
+     "get_news": {
++        "vn_local": _vn.get_news,
+         "alpha_vantage": get_alpha_vantage_news,
+         "yfinance": get_news_yfinance,
+     },
+     "get_global_news": {
++        "vn_local": _vn.get_global_news,
+         "yfinance": get_global_news_yfinance,
+         "alpha_vantage": get_alpha_vantage_global_news,
+     },
