@@ -11,7 +11,7 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 ## A. Dòng tiền bắt buộc (ưu tiên cao nhất)
 | # | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |
 |---|---|---|---|---|---|
-| A1 | Đón ETF cơ cấu rổ (VN30, VNDiamond, VNFIN Lead, FTSE, MVIS) | Harris & Gurel 1986*; Shleifer 1986*; Chen, Noronha & Singal 2004* | Quỹ chỉ số buộc mua/bán theo rổ | D2 + G | Thử bằng ước đoán khối lượng 29/11 (`20261129_etf_dong_duc`): mua mã bị bán −0,83%/lệnh. **Chưa thử với ngày công bố thật** |
+| A1 | Đón ETF cơ cấu rổ (VN30, VNDiamond, VNFIN Lead, FTSE, MVIS) | Harris & Gurel 1986*; Shleifer 1986*; Chen, Noronha & Singal 2004* | Quỹ chỉ số buộc mua/bán theo rổ | D2 + G | Thử bằng ước đoán khối lượng 29/11 (`20261129_etf_dong_duc`): mua mã bị bán −0,83%/lệnh. **02/12: thử VN30 với ngày công bố thật (`20261202_etf_vn30`): mã thêm +1,45%/lệnh sau phí (t 2,10) nhưng 8/13 kỳ dương → trượt sát nút; mã bị loại −2,87% (t −3,43) → ứng viên luật né.** VNDiamond/FTSE/MVIS chưa thử |
 | A2 | Mã bị đưa vào/ra danh sách cắt margin | (cần tìm nguồn) | Người vay buộc bán | D3 + G | Chưa thử. Nếu thiếu quá khứ: PT |
 | A3 | Mã hết room ngoại | (cần tìm nguồn) | Khối ngoại không mua thêm được | D6 + G | Chưa thử |
 | A4 | Né mã phát hành thêm / chia quyền mua | Loughran & Ritter 1995* | Pha loãng, cung tăng | D5 + G | Chưa thử |
@@ -64,6 +64,7 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 | F9 | Thanh khoản kém, chênh lệch mua-bán, PriceDelay, MaxRet, Skew, Coskew, VolSD, VolumeTrend… | danh mục Chen & Zimmermann | | G | Đã thử 29/11 (39 tín hiệu): chỉ 52 tuần bền |
 | F10 | StochRSI, 3 chỉ báo (video), tăng nóng, đi êm, đường hỗ trợ | — | | G | Đã thử 28–29/11: không thêm vào chuẩn |
 | F11 | **Giá vốn bình quân theo khối lượng (lãi/lỗ chưa chốt của đám đông)** | Grinblatt & Han 2005* | Nhà đầu tư neo vào giá mua, ngại bán lỗ → giá chậm điều chỉnh | G | **Chưa thử.** Đây là phiên bản có cơ sở học thuật của "volume profile", tính được bằng dữ liệu ngày |
+| A8 | Bán mã đang giữ khi bị công bố loại khỏi VN30 (luật né) | như A1 | ETF buộc bán | D2 + G | Chưa thử như luật — phát hiện mô tả 02/12, cần chốt trước |
 | F12 | Volume profile đúng nghĩa (vùng giá khớp nhiều: POC, value area) | Chưa tìm được nghiên cứu học thuật mạnh — công cụ thực hành (Market Profile) | Vùng giá nhiều người mua làm hỗ trợ/kháng cự | D10 (bản thô từ G) | Chưa thử. Cần dữ liệu phút; nếu chỉ có gần đây: PT |
 
 ## G. Không phù hợp điều kiện của anh (ghi để khỏi xét lại)
