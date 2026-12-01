@@ -64,7 +64,7 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 | F9 | Thanh khoản kém, chênh lệch mua-bán, PriceDelay, MaxRet, Skew, Coskew, VolSD, VolumeTrend… | danh mục Chen & Zimmermann | | G | Đã thử 29/11 (39 tín hiệu): chỉ 52 tuần bền |
 | F10 | StochRSI, 3 chỉ báo (video), tăng nóng, đi êm, đường hỗ trợ | — | | G | Đã thử 28–29/11: không thêm vào chuẩn |
 | F11 | **Giá vốn bình quân theo khối lượng (lãi/lỗ chưa chốt của đám đông)** | Grinblatt & Han 2005* | Nhà đầu tư neo vào giá mua, ngại bán lỗ → giá chậm điều chỉnh | G | **Chưa thử.** Đây là phiên bản có cơ sở học thuật của "volume profile", tính được bằng dữ liệu ngày |
-| A8 | Bán mã đang giữ khi bị công bố loại khỏi VN30 (luật né) | như A1 | ETF buộc bán | D2 + G | Chưa thử như luật — phát hiện mô tả 02/12, cần chốt trước |
+| A8 | Bán mã đang giữ khi bị công bố loại khỏi VN30 (luật né) | như A1 | ETF buộc bán | D2 + G | Đã thử 02/12 ghép vào S0 (`20261202_s0_ne_vn30`): S0 chỉ giữ mã bị loại 1/37 lần → không đủ mẫu, không thêm vào S0. Còn dùng được cho chiến lược giữ mã lớn |
 | F12 | Volume profile đúng nghĩa (vùng giá khớp nhiều: POC, value area) | Chưa tìm được nghiên cứu học thuật mạnh — công cụ thực hành (Market Profile) | Vùng giá nhiều người mua làm hỗ trợ/kháng cự | D10 (bản thô từ G) | Chưa thử. Cần dữ liệu phút; nếu chỉ có gần đây: PT |
 
 ## G. Không phù hợp điều kiện của anh (ghi để khỏi xét lại)
