@@ -1,2 +1,21 @@
 gio,ho,luat,ma_bam_luat,tham_so,ket_qua,ghi_chu
 2026-12-02T05:54:45,chuyen_tu_truoc,tong_ket_28-30_11_2026,7203eaa8d1e102f4,"{""so_bien_the"": 156}",{},so bien the cong don tu cac phien 28-30/11 (handoff 30/11); da xem du lieu 2007-2026
+2026-12-02T06:11:37,FIP,FIP_L6_N10,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.0274}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:37,FIP,FIP_L6_N20,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.0442}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:38,FIP,FIP_L12_N10,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.0784}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:38,FIP,FIP_L12_N20,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.0619}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:46,FIP,SUA_SO_chay_loi,f3c58ffa6d516522,"{""so_bien_the"": -4}",{},lan chay dau loi o HVRP sau khi da ghi 4 dong FIP; lan chay lai se ghi lai 4 bien the do -> tru 4 de khong dem trung
+2026-12-02T06:11:47,FIP,FIP_L6_N10,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.0274}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:48,FIP,FIP_L6_N20,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.0442}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:48,FIP,FIP_L12_N10,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.0784}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:48,FIP,FIP_L12_N20,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.0619}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:48,HVRP,HVRP_W1_loc_N10,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": 0.0009}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:48,HVRP,HVRP_W1_loc_N20,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": 0.0143}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:48,HVRP,HVRP_W1_khong_N10,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.1122}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:49,HVRP,HVRP_W1_khong_N20,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.0708}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:49,HVRP,HVRP_W5_loc_N10,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.0609}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:49,HVRP,HVRP_W5_loc_N20,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.0325}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:49,HVRP,HVRP_W5_khong_N10,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.1489}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:11:49,HVRP,HVRP_W5_khong_N20,f3c58ffa6d516522,"{""so_bien_the"": 1}","{""cagr_2009_2022"": -0.1023}",chay toan bo bien the de walk-forward chon
+2026-12-02T06:12:48,FIP,FIP_walkforward,f3c58ffa6d516522,"{""so_bien_the"": 0, ""chon"": {""2012"": ""FIP_L6_N20"", ""2013"": ""FIP_L6_N20"", ""2014"": ""FIP_L12_N10"", ""2015"": ""FIP_L12_N10"", ""2016"": ""FIP_L6_N10"", ""2017"": ""FIP_L6_N10"", ""2018"": ""FIP_L6_N10"", ""2019"": ""FIP_L6_N20"", ""2020"": ""FIP_L6_N20"", ""2021"": ""FIP_L12_N20"", ""2022"": ""FIP_L12_N20""}}","{""cagr_wf"": -0.0125}",chuoi walk-forward (khong cong them bien the)
+2026-12-02T06:13:46,HVRP,HVRP_walkforward,f3c58ffa6d516522,"{""so_bien_the"": 0, ""chon"": {""2012"": ""HVRP_W5_loc_N20"", ""2013"": ""HVRP_W1_loc_N10"", ""2014"": ""HVRP_W5_loc_N20"", ""2015"": ""HVRP_W1_loc_N10"", ""2016"": ""HVRP_W1_loc_N20"", ""2017"": ""HVRP_W1_khong_N10"", ""2018"": ""HVRP_W5_loc_N20"", ""2019"": ""HVRP_W1_loc_N10"", ""2020"": ""HVRP_W1_loc_N10"", ""2021"": ""HVRP_W1_loc_N20"", ""2022"": ""HVRP_W1_loc_N20""}}","{""cagr_wf"": 0.0255}",chuoi walk-forward (khong cong them bien the)

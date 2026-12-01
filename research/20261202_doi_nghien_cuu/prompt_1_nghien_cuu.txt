@@ -75,6 +75,12 @@ Thứ tự nghiên cứu (các nguồn dưới đây phải tự xác minh lại
 Chốt trước, không đổi giữa chừng (anh có thể sửa trước khi bắt đầu):
 Vòng 1 — Walk-forward phần nghiên cứu: sau phí, tổng các năm thử vượt ETF VN30 cùng kỳ; thắng ETF và thắng mốc chọn ngẫu nhiên ở đa số năm thử; vẫn đạt sau khi phạt số lần thử.
 Vòng 2 — Đề thi cuối 2023–nay (anh đồng ý mới mở, mở một lần, chạy walk-forward với đúng quy tắc đã chốt): tổng giai đoạn vượt ETF VN30 sau phí; năm 2026 không thua ETF hoặc đứng ngoài đúng lúc.
+Trình tự bắt buộc giữa 2 vòng (để 2023–nay vẫn là đề thi, không thành vòng chọn):
+- Đến 2022: tìm càng nhiều càng tốt; tìm lại chiến lược đã biết cũng được, miễn có nghiên cứu ủng hộ và ghi sổ.
+- Chốt danh sách chung kết (5–10 chiến lược) và thứ hạng của chúng CHỈ bằng dữ liệu đến 2022, ghi vào DANH_SACH_CHUNG_KET.md và commit TRƯỚC khi mở đề thi.
+- 2023–nay chỉ chấm qua/trượt từng chiến lược, không dùng để xếp lại thứ hạng.
+- "Phương án ổn nhất" chọn trong số chiến lược qua: theo thứ hạng đã chốt, hoặc ghép vài chiến lược qua thành một danh mục.
+- Chạy giấy với dữ liệu tương lai là bước xác nhận cuối (prompt vận hành).
 Qua cả 2 vòng thì luật được chuyển sang prompt vận hành. Trượt thì báo thẳng là trượt, kèm số thật.
 Đồng thời ghi mức sụt vốn tệ nhất trong walk-forward: prompt vận hành sẽ dùng con số này để đặt ngưỡng dừng theo bằng chứng.
 </tieu_chi_dat>
