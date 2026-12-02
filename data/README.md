@@ -98,3 +98,74 @@ Phạm vi: **2026-11-13 → 2026-11-25** (hệ V6 mới bắt đầu chạy từ
 - GIỚI HẠN: (1) `ngay_het_han_han_che` chỉ có **3 dòng** — feed VCI gần như không phát hành trường này, chỉ 4 tiêu đề nhắc "hạn chế chuyển nhượng"; (2) `so_luong` chỉ điền khi tiêu đề ghi số rõ ràng (5.502 dòng), phần còn lại để trống — KHÔNG suy ra từ tỷ lệ; (3) **mua cổ phiếu quỹ không có mã sự kiện riêng** — chỉ 7 dòng lẻ trong "khac"; (4) 76.810 dòng `giao_dich_co_dong_lon` nằm trong file này nhưng thuộc phạm vi D4 (feed dùng chung) — khi làm D4 sẽ cắt riêng; (5) 1.597 bản ghi trùng bị loại khi dedupe (cùng mã + mã sự kiện + tiêu đề + ngày công bố).
 - So với bộ cũ (VCI cap ~50 sự kiện/mã): bộ này không cap, chiều sâu tới 2004.
 
+
+## D6 — khối ngoại mua/bán ròng theo ngày + room (2018-08 → nay)
+- Nguồn: VNDIRECT FisFin API `https://api-finfo.vndirect.com.vn/v4/foreigns?q=code:<MA>&size=1000&page=N&sort=tradingDate:asc` (public, không cần key). Ngày lấy: 2026-12-02.
+- File: `data/khoi_ngoai/khoi_ngoai_<NĂM>.csv` (2018…2026). Tổng **3.267.535 dòng, 1.811 mã**, 2018-08-30 → 2026-12-02.
+- Cột: ngay, ma, kl_mua, kl_ban, kl_rong, gt_mua, gt_ban, gt_rong (VND), room_con_lai, room_tong (cổ phiếu), san.
+- Số dòng theo năm: 2018 125.439 (từ 30/08) · 2019 378.417 · 2020 397.855 · 2021 406.951 · 2022 404.777 · 2023 400.260 · 2024 401.882 · 2025 399.987 · 2026 351.967 (đến 02/12).
+- GIỚI HẠN: (1) **KHÔNG CÓ QUÁ KHỨ trước 2018-08-30** — API VNDIRECT bắt đầu từ đó; yêu cầu 2015→nay chỉ đáp ứng được từ 08/2018. Không tìm thấy nguồn công khai khác có khối ngoại theo ngày trước 2018 (đã thử VCI IQ, KBS, TCBS, CafeF: không có endpoint lịch sử). (2) `room_con_lai` là room còn lại tại ngày giao dịch; 1,2% dòng có room_con_lai > room_tong (điều chỉnh room của nguồn) — giữ nguyên, không sửa. (3) 62 mã không trả dữ liệu (mã hủy niêm yết/UPCoM ít giao dịch nước ngoài) — danh sách trong `data/khoi_ngoai/_empty.txt`. (4) Chưa có tỷ lệ sở hữu nước ngoài (%) trực tiếp — tính được từ room: %SHNN = (room_tong − room_con_lai)/room_tong × tổng cp lưu hành (cần ghép D1).
+
+
+## D4 — giao dịch nội bộ / cổ đông lớn (bản ĐĂNG KÝ)
+- File: `data/giao_dich_noi_bo.csv` — **77.724 dòng, 1.820 mã, 2004-01 → 2026-12**. Nguồn: VCI IQ `/v1/events`, các `eventCode` DDIND (cá nhân), DDINS (tổ chức), DDRP (người liên quan). Cùng ngày lấy 2026-12-02.
+- Cột: ma, nguoi, chuc_vu, loai (mua/ban/thuong/tang), so_luong_dang_ky, so_luong_thuc_hien, ngay_cong_bo, ngay_bat_dau, ngay_ket_thuc, loai_nguoi, event_code, tieu_de, nguon.
+- Loại: mua 40.477 · bán 37.082 · thưởng 154 · tặng 11. Theo loại người: cá nhân 42.465 · tổ chức 28.032 · người liên quan 7.227.
+- Độ phủ: `so_luong_dang_ky` 51.013/77.724 (66% — chỉ điền khi tiêu đề ghi số lượng); `ngay_ket_thuc >= ngay_bat_dau` ở 99,7% dòng.
+- GIỚI HẠN NGHIÊM TRỌNG: (1) **`so_luong_thuc_hien` TRỐNG TOÀN BỘ** — nguồn này chỉ phát hành thông báo ĐĂNG KÝ, không có thông báo KẾT QUẢ giao dịch. Muốn có kết quả phải lấy từ Vietstock corporateaz (chưa dò được endpoint insider) hoặc tin CBTT gốc; (2) **`chuc_vu` TRỐNG** — feed chỉ phân biệt cá nhân/tổ chức/người liên quan, không có chức danh; (3) 3.701 dòng có ngay_cong_bo < ngay_bat_dau (feed đôi khi gắn ngày công bố là ngày đăng tin lại) — giữ nguyên.
+
+
+## D3 — chứng khoán không đủ điều kiện giao dịch ký quỹ
+Yêu cầu của tài liệu là danh sách HOSE + HNX công bố định kỳ. Thực tế thu được:
+### D3a: `data/margin/khong_ky_quy_events.csv` — sự kiện vào/ra danh sách (HNX)
+- Nguồn: hnx.vn, AJAX `POST /ModuleReportStockETFs/Report_Stock_ETFs_ListStocks/SearchForTinCKKKQ_Listed` (form `pCurrentPage`, `pRecordOnPage`, `pIsSearch`), dữ liệu SSR/JSON không cần key. Ngày lấy 2026-12-02.
+- **921 dòng, 2016-12-21 → 2026-10-09, chỉ sàn HNX.** Cột: ngay_cong_bo, ma, hanh_dong (vao 843 · danh_sach_quy 38 · khac 28 · ra 12), tieu_de, san, ngay_dang_goc.
+- Diễn giải: "vao" = đưa/bổ sung vào danh sách không được ký quỹ; "ra" = đưa ra khỏi danh sách; "danh_sach_quy" = thông báo công bố danh sách cả quý (không gắn 1 mã). Chỉ 12 thông báo "ra" trong 10 năm vì HNX thường công bố lại toàn bộ danh sách theo quý thay vì thông báo riêng từng mã ra — muốn có ngày ra chính xác của từng mã phải đọc file đính kèm từng quý (chưa làm).
+### D3b: `data/margin/hnx_khong_ky_quy_hien_tai.csv` — ảnh chụp hiện tại HNX
+- 67 mã, cột stt, ma, ten_cong_ty, ngay_thong_bao, ly_do (nguồn cùng endpoint `SearchForChungKhoanKhongKyQuy_Listed`).
+### D3c: `data/margin/danh_muc_ky_quy_ctck.csv` — danh mục ký quỹ theo 10 CTCK (VNDIRECT)
+- Nguồn: `https://api-finfo.vndirect.com.vn/v4/stock_margin?q=code:<MA>&size=1000`. **189.458 dòng, 829 mã, 2023-02-08 → 2026-11-30**, 10 CTCK (FPTS 47.172 · MASC 40.350 · TCBS 32.167 · VPS 20.458 · VND 18.951 · SSI 16.201 · KIS 5.296 · MBS 4.079 · VCSC 3.522 · HSC 1.262).
+- Cột: ma, san, ctck, ty_le_ky_quy_pct, tu_ngay, den_ngay, trang_thai. Đây là **danh mục của từng CTCK**, không phải danh sách cấp sàn — CTCK có thể chặt hơn sàn, nên dùng để suy "mã có được ký quỹ hay không" theo từng broker, KHÔNG thay thế danh sách sàn.
+### GIỚI HẠN CHUNG
+- **HOSE: KHÔNG CÓ QUÁ KHỨ, và chưa lấy được cả danh sách hiện tại** — trang `hsx.vn/vi/giao-dich-ky-quy` là SPA (React), dữ liệu tải qua `api.hsx.vn` mà endpoint không dò được từ bundle JS; thử 20 tổ hợp path đều 404. Không có API công khai thay thế.
+- HNX chỉ có từ 12/2016 (điểm bắt đầu lưu trữ của trang); HOSE hoàn toàn không có → theo quy tắc 3 của tài liệu, phần HOSE coi như "KHÔNG CÓ QUÁ KHỨ"; muốn có dữ liệu HOSE từ nay phải có endpoint/nguồn khác (có thể dùng danh mục CTCK ở D3c làm proxy cập nhật hằng tuần).
+
+
+## D7 — phân ngành ICB (cấp 2/3/4) + cổ đông lớn & nhóm tập đoàn
+### D7a: `data/phan_nganh.csv` — 1.781 mã
+- Nguồn: VCI IQ `GET /v1/company/<MA>` (mỗi mã 1 request, 1.873 mã đã gọi, 1.781 mã có dữ liệu). Ngày lấy 2026-12-02.
+- Cột: ma, ten_cong_ty, sector, sector_vn, icb_lv2, nganh_c2, icb_lv3, nganh_c3, icb_lv4, nganh_c4, free_float_cp, free_float_pct, ty_le_nuoc_ngoai, room_toi_da_pct, ty_le_nha_nuoc, ngay_niem_yet, dang_niem_yet.
+- VCI chỉ trả mã ICB cấp 2 và cấp 4; **nganh_c3 suy ra từ cây ICB** (`company/icb_tree.csv`, 177 nút: 11 cấp 1, 19 cấp 2, 40 cấp 3, 107 cấp 4) bằng quy tắc "cấp 3 gần nhất có mã ≤ mã cấp 4" — không phải trường gốc. 2 mã thiếu ICB.
+- Thêm dữ liệu sẵn có trong cùng profile: free float, tỷ lệ sở hữu nước ngoài hiện tại, room tối đa, tỷ lệ nhà nước, ngày niêm yết.
+### D7b: `data/co_dong_lon.csv` — 28.485 dòng, 1.762 mã
+- Nguồn: VCI IQ `GET /v1/company/<MA>/shareholder`. Cột: ma, co_dong, loai (INDIVIDUAL 23.154 / CORPORATE 5.331), chuc_vu (có với cá nhân nội bộ), so_luong_cp, ty_le, ngay_cong_bo (snapshot 2025-2026).
+### D7c: `data/nhom_tap_doan.csv` — 2.392 quan hệ cổ đông tổ chức ≥5%, 1.406 nhóm
+- Suy ra từ D7b: mỗi cổ đông tổ chức nắm ≥5% một mã → quan hệ (nhom, co_dong, ma_con, ma_me, ty_le, ngay_cong_bo). `ma_me` = mã niêm yết của chính cổ đông đó nếu tên khớp tên công ty niêm yết (693/2.392 quan hệ khớp được → quan hệ mẹ–con giữa 2 mã).
+- GIỚI HẠN: (1) nhóm là **suy luận từ danh sách cổ đông ≥5%**, không phải danh mục tập đoàn chính thức — công ty cùng họ mà nắm <5% sẽ không xuất hiện; (2) khớp tên mẹ–con theo chuỗi đã chuẩn hoá nên có thể sót/khớp nhầm (vd "Tập đoàn Hòa Phát" vs "Công ty CP Tập đoàn Hòa Phát" là 2 nhóm khác nhau); (3) trường "nhom" là tên cổ đông đã chuẩn hoá, dùng để groupby.
+
+
+## D8 — dư nợ margin toàn thị trường + lãi suất liên ngân hàng
+### D8a: `data/macro/margin_toan_thi_truong.csv` — 14 quý, Q2-2023 → Q3-2026
+- Nguồn: smoney.com.vn/du-no-margin (tổng hợp BCTC của **46 CTCK** đã công bố). Ngày lấy 2026-12-02.
+- Cột: ky, du_no_margin_ty_dong, tang_truong_qoq_pct, margin_tren_vcsh_pct, du_no_vay_cp_ty, du_no_trai_phieu_ty, du_dia_margin_con_lai_ty, nguon.
+- Q3-2026: dư nợ margin 390.946,7 tỷ; margin/VCSH 99,7%; dư địa còn 181.023,5 tỷ.
+- LƯU Ý SỐ LIỆU KHÁC NGUỒN BÁO CHÍ: bài báo tháng 10/2026 ghi dư nợ margin toàn thị trường "hơn 457.000 tỷ" — con số đó gồm nhiều CTCK hơn (không chỉ 46 CTCK đã có BCTC). Hai số KHÔNG cùng phạm vi; file này là chuỗi đồng nhất 46 CTCK (so sánh được giữa các quý), không dùng để khớp tuyệt đối với báo chí.
+### D8b: `data/macro/margin_top10_ctck.csv` — top 10 CTCK Q3-2026 (TCX 54.368 tỷ · VPX 39.691 · SSI 38.122 · HCM 29.170 · VCK 25.363 …)
+### D8c: lãi suất liên ngân hàng qua đêm / 1 tuần — **KHÔNG KHẢ DỤNG**
+- Đã thử: SBV (www.sbv.gov.vn — bị WAF chặn "Request Rejected"), VNDIRECT finfo (`interbank_rates`, `interest_rates` → 404), 24hmoney API (404), CafeF (404), Vietstock (404), smoney (403 Cloudflare / 500). Không có nguồn công khai trả được chuỗi lãi suất liên ngân hàng theo ngày.
+- Hệ quả: KHÔNG CÓ QUÁ KHỨ và cũng chưa có nguồn để bắt đầu ghi từ nay tự động. Nếu cần, phương án là đọc bài tổng hợp thị trường tiền tệ hằng ngày trên CafeF/Vietstock và bóc số bằng tay — sai số cao, chưa làm.
+
+
+## D10 — dữ liệu trong phiên (nến 1 phút + ATC)
+- KHẢO SÁT NGUỒN (2026-12-02): không có nguồn miễn phí nào trả dữ liệu phút lịch sử.
+  - VCI `chart/OHLCChart/gap-chart` với `timeFrame=ONE_MINUTE` → trả rỗng.
+  - KBS `GET /iis-server/investment/trade/history/<MA>?page=1&limit=100000` → **chỉ có khớp lệnh của NGÀY HIỆN TẠI** (page=2 rỗng), có cả khớp ATC (FT 14:45–15:00) ⇒ không có quá khứ, đúng luật "dưới 3 năm = KHÔNG CÓ QUÁ KHỨ".
+  - 24hmoney / CafeF / Vietstock: không có API khớp lệnh hay nến phút.
+- GIẢI PHÁP: ghi lại từ nay hằng ngày.
+  - Script: `/data/.hermes/scripts/d10_intraday_recorder.py` (ghi) + `d10_intraday_cron.sh` (ghi + commit + push). Cron `5f73306ceb90`, chạy **15:20 giờ VN, thứ 2–thứ 6**.
+  - Rổ theo dõi: mã có GTGD bình quân 20 phiên ≥ 1 tỷ đồng (tính từ price_db; giá trong price_db là nghìn đồng nên nhân 1.000) → hiện **145 mã**.
+  - Output: `data/intraday_1m/<YYYY-MM-DD>.csv.gz` (time, ma, open, high, low, close, volume — nến 1 phút, ~7,4 nghìn dòng/ngày lúc 10:38, ước ~120 KB nén/ngày) và `data/atc/<YYYY-MM-DD>.csv` (ngay, ma, kl_atc, gt_atc — tổng khớp 14:45–15:00).
+  - OHLC dựng từ khớp lệnh: open = giá lệnh sớm nhất trong phút, close = lệnh muộn nhất, high/low = min/max trong phút (tape KBS trả mới→cũ nên phải so thời gian, không lấy phần tử đầu).
+- VỀ "MẤT CÂN BẰNG LỆNH PHIÊN ATC": chỉ có được **khối lượng/giá trị khớp ATC** (từ tape). Cân bằng mua/bán trong sổ lệnh ATC (dư mua – dư bán) KHÔNG có nguồn công khai ⇒ không làm được.
+- File ngày 2026-12-02 chạy thử giữa phiên đã xoá khỏi repo; bản đầy đủ do cron ghi sau 15:20.
+
