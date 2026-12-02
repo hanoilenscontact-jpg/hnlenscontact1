@@ -114,3 +114,19 @@ Phạm vi: **2026-11-13 → 2026-11-25** (hệ V6 mới bắt đầu chạy từ
 - Độ phủ: `so_luong_dang_ky` 51.013/77.724 (66% — chỉ điền khi tiêu đề ghi số lượng); `ngay_ket_thuc >= ngay_bat_dau` ở 99,7% dòng.
 - GIỚI HẠN NGHIÊM TRỌNG: (1) **`so_luong_thuc_hien` TRỐNG TOÀN BỘ** — nguồn này chỉ phát hành thông báo ĐĂNG KÝ, không có thông báo KẾT QUẢ giao dịch. Muốn có kết quả phải lấy từ Vietstock corporateaz (chưa dò được endpoint insider) hoặc tin CBTT gốc; (2) **`chuc_vu` TRỐNG** — feed chỉ phân biệt cá nhân/tổ chức/người liên quan, không có chức danh; (3) 3.701 dòng có ngay_cong_bo < ngay_bat_dau (feed đôi khi gắn ngày công bố là ngày đăng tin lại) — giữ nguyên.
 
+
+## D3 — chứng khoán không đủ điều kiện giao dịch ký quỹ
+Yêu cầu của tài liệu là danh sách HOSE + HNX công bố định kỳ. Thực tế thu được:
+### D3a: `data/margin/khong_ky_quy_events.csv` — sự kiện vào/ra danh sách (HNX)
+- Nguồn: hnx.vn, AJAX `POST /ModuleReportStockETFs/Report_Stock_ETFs_ListStocks/SearchForTinCKKKQ_Listed` (form `pCurrentPage`, `pRecordOnPage`, `pIsSearch`), dữ liệu SSR/JSON không cần key. Ngày lấy 2026-12-02.
+- **921 dòng, 2016-12-21 → 2026-10-09, chỉ sàn HNX.** Cột: ngay_cong_bo, ma, hanh_dong (vao 843 · danh_sach_quy 38 · khac 28 · ra 12), tieu_de, san, ngay_dang_goc.
+- Diễn giải: "vao" = đưa/bổ sung vào danh sách không được ký quỹ; "ra" = đưa ra khỏi danh sách; "danh_sach_quy" = thông báo công bố danh sách cả quý (không gắn 1 mã). Chỉ 12 thông báo "ra" trong 10 năm vì HNX thường công bố lại toàn bộ danh sách theo quý thay vì thông báo riêng từng mã ra — muốn có ngày ra chính xác của từng mã phải đọc file đính kèm từng quý (chưa làm).
+### D3b: `data/margin/hnx_khong_ky_quy_hien_tai.csv` — ảnh chụp hiện tại HNX
+- 67 mã, cột stt, ma, ten_cong_ty, ngay_thong_bao, ly_do (nguồn cùng endpoint `SearchForChungKhoanKhongKyQuy_Listed`).
+### D3c: `data/margin/danh_muc_ky_quy_ctck.csv` — danh mục ký quỹ theo 10 CTCK (VNDIRECT)
+- Nguồn: `https://api-finfo.vndirect.com.vn/v4/stock_margin?q=code:<MA>&size=1000`. **189.458 dòng, 829 mã, 2023-02-08 → 2026-11-30**, 10 CTCK (FPTS 47.172 · MASC 40.350 · TCBS 32.167 · VPS 20.458 · VND 18.951 · SSI 16.201 · KIS 5.296 · MBS 4.079 · VCSC 3.522 · HSC 1.262).
+- Cột: ma, san, ctck, ty_le_ky_quy_pct, tu_ngay, den_ngay, trang_thai. Đây là **danh mục của từng CTCK**, không phải danh sách cấp sàn — CTCK có thể chặt hơn sàn, nên dùng để suy "mã có được ký quỹ hay không" theo từng broker, KHÔNG thay thế danh sách sàn.
+### GIỚI HẠN CHUNG
+- **HOSE: KHÔNG CÓ QUÁ KHỨ, và chưa lấy được cả danh sách hiện tại** — trang `hsx.vn/vi/giao-dich-ky-quy` là SPA (React), dữ liệu tải qua `api.hsx.vn` mà endpoint không dò được từ bundle JS; thử 20 tổ hợp path đều 404. Không có API công khai thay thế.
+- HNX chỉ có từ 12/2016 (điểm bắt đầu lưu trữ của trang); HOSE hoàn toàn không có → theo quy tắc 3 của tài liệu, phần HOSE coi như "KHÔNG CÓ QUÁ KHỨ"; muốn có dữ liệu HOSE từ nay phải có endpoint/nguồn khác (có thể dùng danh mục CTCK ở D3c làm proxy cập nhật hằng tuần).
+
