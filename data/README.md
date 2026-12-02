@@ -155,3 +155,17 @@ Yêu cầu của tài liệu là danh sách HOSE + HNX công bố định kỳ. 
 - Đã thử: SBV (www.sbv.gov.vn — bị WAF chặn "Request Rejected"), VNDIRECT finfo (`interbank_rates`, `interest_rates` → 404), 24hmoney API (404), CafeF (404), Vietstock (404), smoney (403 Cloudflare / 500). Không có nguồn công khai trả được chuỗi lãi suất liên ngân hàng theo ngày.
 - Hệ quả: KHÔNG CÓ QUÁ KHỨ và cũng chưa có nguồn để bắt đầu ghi từ nay tự động. Nếu cần, phương án là đọc bài tổng hợp thị trường tiền tệ hằng ngày trên CafeF/Vietstock và bóc số bằng tay — sai số cao, chưa làm.
 
+
+## D10 — dữ liệu trong phiên (nến 1 phút + ATC)
+- KHẢO SÁT NGUỒN (2026-12-02): không có nguồn miễn phí nào trả dữ liệu phút lịch sử.
+  - VCI `chart/OHLCChart/gap-chart` với `timeFrame=ONE_MINUTE` → trả rỗng.
+  - KBS `GET /iis-server/investment/trade/history/<MA>?page=1&limit=100000` → **chỉ có khớp lệnh của NGÀY HIỆN TẠI** (page=2 rỗng), có cả khớp ATC (FT 14:45–15:00) ⇒ không có quá khứ, đúng luật "dưới 3 năm = KHÔNG CÓ QUÁ KHỨ".
+  - 24hmoney / CafeF / Vietstock: không có API khớp lệnh hay nến phút.
+- GIẢI PHÁP: ghi lại từ nay hằng ngày.
+  - Script: `/data/.hermes/scripts/d10_intraday_recorder.py` (ghi) + `d10_intraday_cron.sh` (ghi + commit + push). Cron `5f73306ceb90`, chạy **15:20 giờ VN, thứ 2–thứ 6**.
+  - Rổ theo dõi: mã có GTGD bình quân 20 phiên ≥ 1 tỷ đồng (tính từ price_db; giá trong price_db là nghìn đồng nên nhân 1.000) → hiện **145 mã**.
+  - Output: `data/intraday_1m/<YYYY-MM-DD>.csv.gz` (time, ma, open, high, low, close, volume — nến 1 phút, ~7,4 nghìn dòng/ngày lúc 10:38, ước ~120 KB nén/ngày) và `data/atc/<YYYY-MM-DD>.csv` (ngay, ma, kl_atc, gt_atc — tổng khớp 14:45–15:00).
+  - OHLC dựng từ khớp lệnh: open = giá lệnh sớm nhất trong phút, close = lệnh muộn nhất, high/low = min/max trong phút (tape KBS trả mới→cũ nên phải so thời gian, không lấy phần tử đầu).
+- VỀ "MẤT CÂN BẰNG LỆNH PHIÊN ATC": chỉ có được **khối lượng/giá trị khớp ATC** (từ tape). Cân bằng mua/bán trong sổ lệnh ATC (dư mua – dư bán) KHÔNG có nguồn công khai ⇒ không làm được.
+- File ngày 2026-12-02 chạy thử giữa phiên đã xoá khỏi repo; bản đầy đủ do cron ghi sau 15:20.
+
