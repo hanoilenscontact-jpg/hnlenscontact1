@@ -4,6 +4,14 @@
 - Superpowers tự nạp qua hook SessionStart (`.claude/settings.json`). Dùng `ui-ux-pro-max` cho thiết kế giao diện, `find-skills` để tìm skill mới.
 - Task Observer: nhật ký quan sát nằm ở `.task-observer/` trong repo. Phiên đám mây bị thu hồi khi kết thúc, nên cuối phiên phải commit và push thư mục này, nếu không nhật ký sẽ mất.
 
+## Đọc và ghi repo này khi phiên KHÔNG mở từ repo (anh yêu cầu ghi 02/12/2026)
+Phiên mở từ chat thường (anh gửi file handoff, không gắn repo) chưa có repo này. Làm đúng thứ tự:
+1. **Chỉ đọc:** repo PUBLIC → `git clone --depth 1 --no-single-branch https://github.com/hanoilenscontact-jpg/hnlenscontact1` chạy được ngay, không cần cấp quyền. Dữ liệu Hermes ở nhánh `claude/adoring-thompson-f92rh6`; nghiên cứu ở nhánh `claude/doi-nghien-cuu-*` mới nhất.
+2. **Cần ghi (commit/push):** gọi tool `add_repo` với owner `hanoilenscontact-jpg`, repo `hnlenscontact1`, `access: "push"`. Hệ thống an toàn CHẶN lời gọi này nếu anh chưa yêu cầu ghi trong phiên (lỗi 02/12: xin quyền ghi khi anh mới bảo đọc → bị chặn "[Unauthorized Access]"). Khi đó: dùng bản đọc ở bước 1, nói anh một dòng "cần quyền ghi repo để …", chờ anh đồng ý rồi gọi lại đúng một lần. Không tìm đường vòng.
+3. Sau khi `add_repo` thành công: clone vào `/home/claude/hnlenscontact1` (đường dẫn tool trả về), gọi `register_repo_root` để nạp CLAUDE.md này, rồi `git push --dry-run` thử trước khi làm việc.
+4. Push: `git -c push.negotiate=true push origin <nhánh>`. Không đẩy key/token/config (repo PUBLIC). Không push thẳng `main` khi anh chưa bảo.
+5. Task-observer: đường dẫn ghim `/home/user/hnlenscontact1/.task-observer` KHÔNG tồn tại trong phiên đám mây — xem observation 0001 (đang mở, chờ review).
+
 ## Task Observer — khối kích hoạt
 
 (task-observer activation block — template of v3.9.0)

@@ -1,0 +1,21 @@
+# 0001-pinned-path-mismatch-cloud-clone.md
+id: 1
+title: "Pinned workspace path in CLAUDE.md does not exist in the cloud clone location"
+status: open
+type: open-source
+skill: [task-observer]
+proposes_skill: []
+target_file: [CLAUDE.md]
+siblings_checked: "none — no family registry exists in this workspace"
+area: "activation block, pinned workspace path"
+date: 2026-12-02
+session_context: "cloud session cloned the repo to /home/claude/hnlenscontact1; block pins /home/user/hnlenscontact1/.task-observer"
+parked_until:
+resolved:
+resolution:
+reference:
+commands_verified: "run — ls -d /home/user → No such file or directory"
+next_actor: review
+use_evidence:
+escalated:
+---
