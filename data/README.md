@@ -48,11 +48,20 @@ Phạm vi: **2026-11-13 → 2026-11-25** (hệ V6 mới bắt đầu chạy từ
 - % mã có ≥1 quý theo năm: 2018-2025 ~66-68%, 2026 65% (đến Q3).
 - publicDate: 0 quý thiếu. **CẢNH BÁO CHẤT LƯỢNG NGÀY:** `ngay_cong_bo` (publicDate VCI) đôi khi TRỄ so với ngày công bố thật — HPG 2026Q2 thật 30/07 (file CBTT `20260730-hpg-bctc...`), publicDate 03/09. `ngay_tao` (createDate VCI) sát thật hơn (HPG Q3/2026=29/10 khớp CBTT hoaphat.com.vn, Q2=30/07, Q4/2025=30/01 khớp). CSV ghi cả 3 cột (ngay_tao, ngay_cong_bo, ngay_cap_nhat) — tự chọn ngày khi dựng event; ~2% quý thiếu ngay_tao.
 - Đơn vị: VND. Mapping field từng mã (title → cột) lưu `financials/raw/{ma}.json` (đơn vị trong raw = gốc VCI).
+- `so_co_phieu` — CÁCH ĐIỀN: ưu tiên statistics-financial; quý thiếu (là do VCI thiếu hẳn kỳ đó, vd HPG 2022Q1) điền từ **bsa80 (Vốn góp)/10.000** trong bảng CDKT cùng quý (dữ liệu thật, KHÔNG nội suy), trừ cổ phiếu quỹ nếu có; cột `nguon_so_cp` = stat | bctc_vongop. Sau điền: quý còn thiếu **275/40.499 (0,68%)** — mỗi quý phủ 98,4–99,8% (2021Q2 99,4%, 2022Q1 99,4%); năm còn thiếu **484/12.626 (3,83%)**. Lưu ý: giá trị statistics-financial theo quý có chỗ bị lệch kỳ (HPG 2021Q1: stats 4,47 tỷ cp, bsa80 đúng 3,31 tỷ cp) — nếu cần chính xác cho PEAD nên đối chiếu bsa80.
 - Giới hạn: KHÔNG có trước 2018 từ nguồn này; loi_nhuan_gop trống với ngân hàng/bảo hiểm (cấu trúc BCTC khác — bank doanh_thu = tổng thu nhập hoạt động isb38, BH = doanh thu phí thuần isi105).
 
-### D1b: `financials/bctc_quy_truoc2018.csv`, `financials/bctc_nam_truoc2018.csv` (2004/2007–2017, KHÔNG ngày công bố)
+### D1c: `financials/chi_so_nam.csv` — chỉ số tài chính THEO NĂM (CafeF)
+- Nguồn: `https://m.cafef.vn/du-lieu/Ajax/PageNew/GetDataChiSoTaiChinh.ashx` (ReportType=NAM, TypeIndicator=EPS). 169.432 dòng / 1.630 mã / 2001→2026.
+- Cột: ma, nam, chi_so (EPS, BV, PE, ROA, ROE, ROS, DAR, GOS), gia_tri. Đơn vị: EPS và BV = nghìn đồng/cp; PE = lần; ROA/ROE/ROS/GOS = %; DAR = %.
+- **CHỈ CÓ EPS THEO NĂM, KHÔNG CÓ EPS THEO QUÝ** — endpoint quý không được CafeF phục vụ (mọi kỳ trả Quater=0); trang "chi tiết tính EPS" của CafeF là Blazor render client, không có API.
+- EPS năm trước 2018: 10.830 dòng (dùng được để tính chuẩn lịch sử dài, KHÔNG dùng để tính std 8 quý).
+- CẢNH BÁO: vài giá trị bất thường ở năm rất cũ (vd HPG 2006 EPS 239,76 nghìn — sai rõ ràng) — lọc thêm khi dùng; 8 dòng năm rác (<2000) đã bỏ.
+
+### D1b: `financials/bctc_quy_truoc2018.csv`, `financials/bctc_nam_truoc2018.csv` (2001–2017, KHÔNG ngày công bố)
 - Nguồn: CafeF AJAX `https://m.cafef.vn/du-lieu/Ajax/PageNew/FinanceReport.ashx` (Type=1 KQKD, Type=2 CDKT; ReportType=QUY/NAM; EndDate `3-2026`/`2026`). Ngày lấy: 2026-12-02.
-- Khoảng thực có: quý 2007Q1→2017Q4; năm 2004→2017.
+- Khoảng thực có: quý 2003Q1→2017Q4 (28.343 dòng, 1.255 mã); năm 2001→2017 (11.738 dòng, 1.607 mã). Độ phủ: doanh_thu 99,2% (quý)/98,0% (năm), LNST và tổng tài sản 100%.
+- **KHÔNG CÓ SỐ CỔ PHIẾU VÀ KHÔNG CÓ EPS THEO QUÝ** — CafeF FinanceReport chỉ trả 6 chỉ tiêu (doanh thu, giá vốn, LN gộp, LN trước/sau thuế, LN cty mẹ) + CDKT 5 chỉ tiêu (TS ngắn hạn, tổng TS, nợ ngắn, tổng nợ, VCSH); không có vốn góp/cp lưu hành/EPS. Do đó KHÔNG tính được EPS quý trước 2018 từ bộ này. EPS năm trước 2018 thì có, xem D1c.
 - **KHÔNG CÓ NGÀY CÔNG BỐ** — nguồn không cung cấp; lưu riêng theo yêu cầu, KHÔNG trộn với D1a; không tạo ngày ước tính (không tự chế). Nếu cần ngày giả định theo hạn luật định, tự tính ngoài file này.
 - Đơn vị: **NGÀN ĐỒNG** (đối chiếu chéo: CafeF = VCI/1000 chính xác trên HPG 2026Q3, 2017Q4).
 - Giới hạn: ngân hàng KHÔNG có (endpoint trả lỗi cho VCB — trang ngân hàng CafeF không dùng bảng này); LCTT server trả Value=null → dòng tiền trống ở bộ này (chỉ có từ 2018, trong D1a); mã không có dữ liệu: `financials/errors_cafef.txt` (no_data).
@@ -63,5 +72,9 @@ Phạm vi: **2026-11-13 → 2026-11-25** (hệ V6 mới bắt đầu chạy từ
 - 62 mã hủy (trước 2022) KHÔNG tìm được giá trên MỌI nguồn khả dụng: VCI gap-chart 0/62 (rỗng), KBS data_day 0/62 (pipeline verify đúng qua HPG 200), MSN chỉ có ~1 năm gần nhất (không phải quá khứ). Danh sách: `stocks_delisted/_missing_before2022.txt`.
 - Kết luận: **KHÔNG CÓ QUÁ KHỨ** cho 62 mã này — nguồn giá không giữ dữ liệu; không nội suy.
 
-## D2 — rổ chỉ số ETF
-- (đang thu thập — cập nhật sau)
+## D2 — rổ chỉ số ETF (lịch sử thay đổi)
+- File: `index_baskets/index_changes.csv` (182 dòng thay đổi, mỗi dòng = 1 mã them/bot trong 1 đợt) + `index_baskets/README.md` (chi tiết nguồn, giới hạn từng chỉ số).
+- Chi phối: VN30 111 dòng (30 đợt rà soát bán niên kỳ 2/2012 → kỳ 2/2026, nguồn tin HOSE công bố trên báo chí + 1 đợt BSR chuyển sàn 05/2026); VNDiamond 26 dòng (14 đợt 05/2021→11/2026); VNFIN Lead 4; VNFIN Select 8; FTSE Vietnam 29 dòng (chỉ 2 kỳ có chi tiết: Sep 2025, Sep 2026); MVIS 4 (Q2/2020 số lượng, Q2/2026 MarketVector Vietnam Local).
+- NGÀY LẤY: 2026-12-02 (research web, subagent; 182 dòng đều có URL nguồn).
+- Giới hạn (đã xác minh, KHÔNG tự chế): FTSE Vietnam trước 09/2025 — notice FTSE Russell có file xlsx đính kèm nhưng không đọc được nội dung; FTSE VN30 (FIVNM30) — không tìm thấy nguồn công khai từng đợt; MVIS 2011–2026 — thông báo chỉ nêu số lượng không nêu mã; VNDiamond 2020/kỳ I+III-2021, VNFIN Lead 2023–2026, VNFIN Select ngoài 05/2022 — chỉ có báo cáo dự báo CTCK, chưa tìm kết quả chính thức. `ty_trong_moi` để trống toàn bộ (báo chí chỉ có ước tính CTCK — không đưa số ước tính). Một số ô ngày trống do nguồn không ghi; ngày hiệu lực VN30 kỳ 2/2016 suy ra từ quy tắc thứ-Hai-thứ-4 của tháng (ghi chú trong index_baskets/README.md để đối chiếu).
+- Claude đang dựng đối chiếu từ báo cáo dự báo ETF (ACBS/PHS/VNDIRECT) — dùng bản này để cross-check.
