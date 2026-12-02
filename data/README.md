@@ -106,3 +106,11 @@ Phạm vi: **2026-11-13 → 2026-11-25** (hệ V6 mới bắt đầu chạy từ
 - Số dòng theo năm: 2018 125.439 (từ 30/08) · 2019 378.417 · 2020 397.855 · 2021 406.951 · 2022 404.777 · 2023 400.260 · 2024 401.882 · 2025 399.987 · 2026 351.967 (đến 02/12).
 - GIỚI HẠN: (1) **KHÔNG CÓ QUÁ KHỨ trước 2018-08-30** — API VNDIRECT bắt đầu từ đó; yêu cầu 2015→nay chỉ đáp ứng được từ 08/2018. Không tìm thấy nguồn công khai khác có khối ngoại theo ngày trước 2018 (đã thử VCI IQ, KBS, TCBS, CafeF: không có endpoint lịch sử). (2) `room_con_lai` là room còn lại tại ngày giao dịch; 1,2% dòng có room_con_lai > room_tong (điều chỉnh room của nguồn) — giữ nguyên, không sửa. (3) 62 mã không trả dữ liệu (mã hủy niêm yết/UPCoM ít giao dịch nước ngoài) — danh sách trong `data/khoi_ngoai/_empty.txt`. (4) Chưa có tỷ lệ sở hữu nước ngoài (%) trực tiếp — tính được từ room: %SHNN = (room_tong − room_con_lai)/room_tong × tổng cp lưu hành (cần ghép D1).
 
+
+## D4 — giao dịch nội bộ / cổ đông lớn (bản ĐĂNG KÝ)
+- File: `data/giao_dich_noi_bo.csv` — **77.724 dòng, 1.820 mã, 2004-01 → 2026-12**. Nguồn: VCI IQ `/v1/events`, các `eventCode` DDIND (cá nhân), DDINS (tổ chức), DDRP (người liên quan). Cùng ngày lấy 2026-12-02.
+- Cột: ma, nguoi, chuc_vu, loai (mua/ban/thuong/tang), so_luong_dang_ky, so_luong_thuc_hien, ngay_cong_bo, ngay_bat_dau, ngay_ket_thuc, loai_nguoi, event_code, tieu_de, nguon.
+- Loại: mua 40.477 · bán 37.082 · thưởng 154 · tặng 11. Theo loại người: cá nhân 42.465 · tổ chức 28.032 · người liên quan 7.227.
+- Độ phủ: `so_luong_dang_ky` 51.013/77.724 (66% — chỉ điền khi tiêu đề ghi số lượng); `ngay_ket_thuc >= ngay_bat_dau` ở 99,7% dòng.
+- GIỚI HẠN NGHIÊM TRỌNG: (1) **`so_luong_thuc_hien` TRỐNG TOÀN BỘ** — nguồn này chỉ phát hành thông báo ĐĂNG KÝ, không có thông báo KẾT QUẢ giao dịch. Muốn có kết quả phải lấy từ Vietstock corporateaz (chưa dò được endpoint insider) hoặc tin CBTT gốc; (2) **`chuc_vu` TRỐNG** — feed chỉ phân biệt cá nhân/tổ chức/người liên quan, không có chức danh; (3) 3.701 dòng có ngay_cong_bo < ngay_bat_dau (feed đôi khi gắn ngày công bố là ngày đăng tin lại) — giữ nguyên.
+
