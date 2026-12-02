@@ -19,3 +19,24 @@ next_actor: review
 use_evidence:
 escalated:
 ---
+# 0002-liquidity-capped-portfolio-vs-unmatched-random.md
+id: 2
+title: "Event portfolios capped to top-N by liquidity were judged against a random draw from the whole universe"
+status: open
+type: open-source
+skill: []
+proposes_skill: []
+target_file: [research/README.md, research/20261129_ssrn_dot2/code/common2.py]
+siblings_checked: "none — no family registry exists; target is a project methodology file, not a skill"
+area: "control portfolio for event/signal strategies that pick top-N by liquidity"
+date: 2026-12-02
+session_context: "Research round 02/12/2026 (A4, C3, A3 and earlier B1, B3): each picked the 20 most liquid stocks in the signal set and compared against plan_random_matched over the whole eligible universe"
+parked_until:
+resolved:
+resolution:
+reference: "research/20261202_a4_c3_a3/out/kiem_tra_thanh_khoan.md"
+commands_verified: "run — kiem_tra_thanh_khoan.py: top-20-by-liquidity with no signal gave z -3.67 (2010-2022) vs the same random control"
+next_actor: review
+use_evidence:
+escalated:
+---

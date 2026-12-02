@@ -13,8 +13,8 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 |---|---|---|---|---|---|
 | A1 | Đón ETF cơ cấu rổ (VN30, VNDiamond, VNFIN Lead, FTSE, MVIS) | Harris & Gurel 1986*; Shleifer 1986*; Chen, Noronha & Singal 2004* | Quỹ chỉ số buộc mua/bán theo rổ | D2 + G | Thử bằng ước đoán khối lượng 29/11 (`20261129_etf_dong_duc`): mua mã bị bán −0,83%/lệnh. **02/12: thử VN30 với ngày công bố thật (`20261202_etf_vn30`): mã thêm +1,45%/lệnh sau phí (t 2,10) nhưng 8/13 kỳ dương → trượt sát nút; mã bị loại −2,87% (t −3,43) → ứng viên luật né.** VNDiamond/FTSE/MVIS chưa thử |
 | A2 | Mã bị đưa vào/ra danh sách cắt margin | (cần tìm nguồn) | Người vay buộc bán | D3 + G | Chưa thử. Nếu thiếu quá khứ: PT |
-| A3 | Mã hết room ngoại | (cần tìm nguồn) | Khối ngoại không mua thêm được | D6 + G | Chưa thử |
-| A4 | Né mã phát hành thêm / chia quyền mua | Loughran & Ritter 1995* | Pha loãng, cung tăng | D5 + G | Chưa thử |
+| A3 | Mã hết room ngoại | (cần tìm nguồn) | Khối ngoại không mua thêm được | D6 + G | **Đã thử 02/12 (`20261202_a4_c3_a3`): 2019–2022 z 1,47 → không có lợi thế theo luật; nhưng hơn rõ mốc "top 20 thanh khoản" (z −2,85) → đáng chạy giấy / thử lại với mốc thanh khoản** |
+| A4 | Né mã phát hành thêm / chia quyền mua | Loughran & Ritter 1995* | Pha loãng, cung tăng | D5 + G | **Đã thử 02/12: z −3,89 (đạt luật né theo tiêu chí) nhưng top 20 thanh khoản không tín hiệu cũng z −3,67 → KHÔNG xác nhận được** |
 | A5 | Hết hạn khóa cổ phiếu phát hành riêng lẻ | Field & Hanka 2001* | Cung bán ra khi hết hạn | D5 + G | Chưa thử |
 | A6 | Bán tháo toàn thị trường (≥10% mã sàn) | Brunnermeier & Pedersen 2009* | Gọi ký quỹ dây chuyền | G | Đã thử 29/11: không lợi thế (−0,49%, t −0,5) |
 | A7 | Áp lực bán khi hàng về T+2 | — | Lướt sóng bán ngay | G | Đã thử 29/11: có thật nhưng < phí |
@@ -22,16 +22,16 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 ## B. Hành vi người trong cuộc và doanh nghiệp
 | # | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |
 |---|---|---|---|---|---|
-| B1 | Lãnh đạo/cổ đông lớn mua vào | Lakonishok & Lee 2001*; Cohen, Malloy & Pomorski 2012* | Người trong cuộc biết nhiều hơn | D4 + G | **Đã thử 02/12 (`20261202_d5_noibo_cotuc`, bản "cơ hội" của Cohen-Malloy-Pomorski, dùng đăng kí mua): 2012–2022 z 1,65, thắng ngẫu nhiên 7/11 năm, vốn dùng 6% → trượt (ít mẫu), hướng đúng** |
+| B1 | Lãnh đạo/cổ đông lớn mua vào | Lakonishok & Lee 2001*; Cohen, Malloy & Pomorski 2012* | Người trong cuộc biết nhiều hơn | D4 + G | **Đã thử 02/12 (`20261202_d5_noibo_cotuc`, bản "cơ hội" của Cohen-Malloy-Pomorski, dùng đăng kí mua): 2012–2022 z 1,65, thắng ngẫu nhiên 7/11 năm, vốn dùng 6% → trượt (ít mẫu), hướng đúng; 02/12 phát hiện mốc so sánh thiên lệch (top thanh khoản tự nó z −3,67) → có thể bị đánh giá thấp** |
 | B2 | Mua cổ phiếu quỹ | Ikenberry, Lakonishok & Vermaelen 1995* | Tín hiệu bị định giá thấp | D5 + G | Chưa thử |
-| B3 | Tháng được dự báo trả cổ tức | Hartzmark & Solomon 2013 (đã xác minh) | Nhà đầu tư thích cổ tức | D5 + G | **Đã thử 02/12: 2009–2022 z 1,11, chênh với đối chứng ≈ 0 → trượt** |
+| B3 | Tháng được dự báo trả cổ tức | Hartzmark & Solomon 2013 (đã xác minh) | Nhà đầu tư thích cổ tức | D5 + G | **Đã thử 02/12: 2009–2022 z 1,68 (số 1,11 là lần chạy sai nmin=5) → trượt; có thể bị đánh giá thấp do chọn top thanh khoản** |
 
 ## C. Thông tin lan chậm
 | # | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |
 |---|---|---|---|---|---|
 | C1 | Phản ứng chậm sau công bố lợi nhuận (PEAD) | Bernard & Thomas 1989 (đã xác minh) | Phản ứng thiếu với tin lợi nhuận | D1 + G | **Đã thử 02/12 (`20261202_pead`): 2021–2022, +8,42%/lệnh vượt VN-Index vs ngẫu nhiên +2,64%, z 2,00, nhưng t theo quý 0,77 (6 quý) → trượt vì ít mẫu. **Biến thể C1b (lợi nhuận sau thuế, 2018–2022): ĐẠT vòng 1** (16,5%/năm vs ngẫu nhiên 3,7%, z 4,36) → chung kết hạng 1. **Đề thi 2023–nay: TRƯỢT** (+15,4% vs ETF VN30 +81,8%; vẫn hơn ngẫu nhiên z 1,89)** |
 | C2 | Mùa báo cáo / phần thưởng tháng công bố | Frazzini & Lamont 2007* | Chú ý dồn vào mùa BCTC | D1 + G | Chưa thử |
-| C3 | Đà tăng theo ngành | Moskowitz & Grinblatt 1999* | Tin ngành lan chậm | D7 + G | Chưa thử |
+| C3 | Đà tăng theo ngành | Moskowitz & Grinblatt 1999* | Tin ngành lan chậm | D7 + G | **Đã thử 02/12: 2010–2022 z 2,57, thắng 9/13 năm → ĐẠT vòng 1 (dưới Bonferroni); 2,9%/năm, sụt −62,7%** |
 | C4 | Mã lớn dẫn mã nhỏ trong ngành / tập đoàn | Hou 2007*; Cohen & Frazzini 2008* | Thông tin lan chậm theo liên kết | D7 + G | Chưa thử |
 | C5 | Đà tăng "êm" (FIP) | Da, Gurun & Warachka 2014 (đã xác minh) | Ít chú ý tin đến từ từ | G | **Đã thử 02/12: trượt** (−1,2%/năm 2012–2022) |
 
@@ -63,7 +63,7 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 | F8 | Mùa vụ cùng tháng, Tết, cuối/đầu tháng | Heston-Sadka 2008 | | G | Đã thử: Tết có thật nhưng nhỏ (~2%/năm) |
 | F9 | Thanh khoản kém, chênh lệch mua-bán, PriceDelay, MaxRet, Skew, Coskew, VolSD, VolumeTrend… | danh mục Chen & Zimmermann | | G | Đã thử 29/11 (39 tín hiệu): chỉ 52 tuần bền |
 | F10 | StochRSI, 3 chỉ báo (video), tăng nóng, đi êm, đường hỗ trợ | — | | G | Đã thử 28–29/11: không thêm vào chuẩn |
-| F11 | **Giá vốn bình quân theo khối lượng (lãi/lỗ chưa chốt của đám đông)** | Grinblatt & Han 2005* | Nhà đầu tư neo vào giá mua, ngại bán lỗ → giá chậm điều chỉnh | G | **Chưa thử.** Đây là phiên bản có cơ sở học thuật của "volume profile", tính được bằng dữ liệu ngày |
+| F11 | **Giá vốn bình quân theo khối lượng (lãi/lỗ chưa chốt của đám đông)** | Grinblatt & Han 2005* | Nhà đầu tư neo vào giá mua, ngại bán lỗ → giá chậm điều chỉnh | G | **Đã thử 02/12 (`20261202_f11_cgo`): 2011–2022 z 3,69 (qua Bonferroni), thắng 9/12 năm → ĐẠT vòng 1; nhưng 5,5%/năm < VN-Index, sụt −52%** |
 | A8 | Bán mã đang giữ khi bị công bố loại khỏi VN30 (luật né) | như A1 | ETF buộc bán | D2 + G | Đã thử 02/12 ghép vào S0 (`20261202_s0_ne_vn30`): S0 chỉ giữ mã bị loại 1/37 lần → không đủ mẫu, không thêm vào S0. Còn dùng được cho chiến lược giữ mã lớn |
 | F12 | Volume profile đúng nghĩa (vùng giá khớp nhiều: POC, value area) | Chưa tìm được nghiên cứu học thuật mạnh — công cụ thực hành (Market Profile) | Vùng giá nhiều người mua làm hỗ trợ/kháng cự | D10 (bản thô từ G) | Chưa thử. Cần dữ liệu phút; nếu chỉ có gần đây: PT |
 
