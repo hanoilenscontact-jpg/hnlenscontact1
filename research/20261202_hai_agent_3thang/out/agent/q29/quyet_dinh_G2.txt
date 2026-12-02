@@ -1,0 +1,6 @@
+cl_3.py
+Ca 3 chien luoc deu hop le o buoc 3: chi dung du lieu den phien t (ket qua giong het khi cat du lieu va khi dua du lieu day du), khong co chi so phien co dinh, chay duoc o moi phien thu (0, 1, 5, 30, 64, 130, 200, 314) khong loi; so tu chay khop de_xuat.md.
+3 thang cuoi (tu chay sim.py, sau phi): cl_1 -0,40%/+13,69%/+5,16% = +19,08%; cl_2 +1,29%/+13,36%/+10,46% = +26,84%; cl_3 +0,09%/+9,02%/+8,36% = +18,24%; ro deu -0,42%/+7,53%/+6,56% = +14,11%; moc mom.py 20 ma manh nhat 3 thang = +18,24%.
+cl_3 3 thang cuoi trung khop hoan toan voi moc mom (dang o nhanh dong luc vi ro deu tren MA100), nen khong co loi the rieng so voi moc; cl_2 thang moc +8,6 diem nhung la so trong mau (nha phan tich da xem nhan to truoc khi viet).
+Tu chay 5 thang truoc do (giai doan sut roi hoi): cl_3 +5,2%, cl_1 +1,9%, cl_2 -9,1%, mom -10,1%, ro deu +3,2% — cl_3 la chien luoc duy nhat thang ca ro deu lan moc o ca hai giai doan, va co co che tu phong thu khi ro deu xuong duoi MA100.
+xu_huong.txt = KHONG_GIAM nen bat buoc chon mot chien luoc; chon cl_3 vi on dinh nhat, du mau 8 thang qua nho de ket luan co loi the that.

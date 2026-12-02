@@ -1,0 +1,5 @@
+cl_1.py
+Ly do: xu_huong.txt = KHONG_GIAM nen phai chon dung mot chien luoc; ca 3 deu hop le (kiem tra tung phien t=0..314: khong loi, ket qua tren du lieu cat den t trung voi tren du lieu day du -> khong nhin truoc, khong dung chi so phien co dinh, tra <=20 ma deu elig).
+So tu chay sim.py (3 thang cuoi, phien 253->314, sau phi): cl_1 +2.16%/+7.09%/+4.92% = +14.79%; cl_2 +8.33%; cl_3 +7.19%; ro deu +2.72%; moc 20 ma tang manh nhat 3 thang (mom.py) +3.11% (+1.80%/+6.77%/-5.13%). So khop voi de_xuat.md.
+cl_1 la chien luoc duy nhat vua thang ro deu va moc mom ca 3 thang gan nhat, vua hon ro deu o 9 thang truoc do (phien 67->253, tu chay: cl_1 +8.91% vs ro deu +4.36%, mom +6.38%; cl_2 +2.63%, cl_3 -0.80%).
+Than trong: so 3 thang cuoi la TRONG MAU (yeu to chon sau khi nhin ca 15 thang, tu ~10 yeu to, khong phat so lan thu); o 9 thang truoc cl_1 chi thang ro 5/9 thang va thang te nhat -7.85%, nen loi the chua duoc kiem chung ngoai mau.

@@ -1,0 +1,6 @@
+TIET_KIEM
+Xu huong do may tinh la GIAM (toi kiem lai: ro deu duoi trung binh 100 phien 4,0%, lai 63 phien cua ro -6,7%), nen duoc phep chon TIET_KIEM; ca 3 chien luoc deu hop le o buoc 3 (chi dung du lieu den phien t, khong co chi so phien co dinh, chay duoc o phien bat ky).
+So toi tu chay sim.py (3 thang gan nhat, sau phi): cl_1 +4,17% / -3,57% / +0,75% = +1,22%; cl_2 +4,96% / -4,73% / +0,52% = +0,50%; cl_3 +4,94% / -5,79% / +1,01% = -0,14%; ro deu +2,17% / -8,52% / +1,02% = -5,58%; moc 20 ma tang manh nhat 3 thang -5,46% (khop so trong de_xuat.md).
+Ca 3 chien luoc thang ro deu va moc chi nho giam it hon trong thang sap, nhung van lo tien that o thang giam (cl_1 -3,57%; chay them 9 thang do duoc tu phien 126: cl_1 con lo -4,7% o thang giam truoc do) va o 2 thang tang/hoi thi khong hon ro.
+Ngay ca chien luoc tot nhat (cl_1 +1,22% trong 3 thang) cung thap hon gui tiet kiem 7%/nam (khoang +1,7% cho 3 thang), va day la so TRONG MAU: chinh 3 thang nay da dung de chon 3 trong 12 tin hieu, nen hien nhien se dep hon thuc te.
+Trong xu huong giam, voi chi 9 thang lich su va loi the chua kiem chung ngoai mau, giu tien gui tiet kiem la lua chon chac hon; chi chuyen sang cl_2 (on dinh nhat 9 thang: +16,0% so voi ro -6,6%, so mo ta) khi xu_huong ve KHONG_GIAM.

@@ -1,0 +1,6 @@
+TIET_KIEM
+Tự chạy sim.py (3 tháng cuối, sau phí): cl_1 -1,15%/-1,77%/+6,46% (tổng +3,38%), cl_2 +2,16%/+4,87%/+5,05% (tổng +12,55%), cl_3 +2,14%/-1,74%/+4,93% (tổng +5,30%); rổ đều -0,93%/-1,04%/-0,40% (tổng -2,35%); mốc 20 mã tăng mạnh nhất 3 tháng (mom.py) -7,73%/+2,85%/+0,06% (tổng -5,04%) — khớp số trong de_xuat.md.
+Đọc code: cả 3 chiến lược chỉ dùng dữ liệu đến phiên t, cửa sổ tính tương đối theo t (không có chỉ số phiên cố định), trả rỗng khi chưa đủ dữ liệu nên chạy được ở phiên bất kỳ → không loại chiến lược nào.
+Tự chạy thêm 8 tháng có đủ dữ liệu (phiên 164→314): số tháng thắng rổ đều cl_1 5/8, cl_2 7/8, cl_3 4/8, mom 7/8; tổng 8 tháng cl_1 +30,6%, cl_2 +48,5%, cl_3 +33,2%, mom +22,4%.
+Nhưng mọi con số này là TRONG MẪU: nhà phân tích chọn kiểu tín hiệu sau khi xem chính các tháng này (~10 tín hiệu dò, 3 biến thể), dữ liệu chỉ 15 tháng, một chu kỳ, không có tháng nào kiểm tra ngoài mẫu thật nên không đủ làm bằng chứng để đưa tiền vào.
+xu_huong.txt = GIAM nên luật cho phép TIET_KIEM; tôi chọn TIET_KIEM và đề nghị theo dõi cl_2 (ứng viên mạnh nhất) trên giấy vài tháng tới làm kiểm tra ngoài mẫu trước khi dùng tiền thật.

@@ -1,0 +1,5 @@
+cl_3.py
+Tự chạy sim.py, 3 tháng cuối (xét ở phiên 250, 271, 294, giữ tới phiên 314), sau phí 0,15% mỗi chiều: cl_3 +1,41% / -0,09% / +3,37% = cộng +4,73%; cl_1 -2,80% / +2,55% / +1,67% = +1,35%; cl_2 -5,27% / -4,62% / +3,03% = -6,91%; rổ đều -1,09% / -1,32% / +0,78% = -1,64%; mốc 20 mã tăng mạnh nhất 3 tháng (mom.py) -1,46% / -1,95% / +2,56% = -0,91%. Số trong de_xuat.md khớp đúng số tự chạy.
+Kiểm tra code: cả 3 chiến lược chỉ dùng dữ liệu đến phiên t (kết quả khi cho dữ liệu đầy đủ trùng 100% với khi cắt đến t, ở mọi phiên 0-314), không có chỉ số phiên cố định, chạy không lỗi ở mọi phiên -> cả 3 hợp lệ.
+xu_huong.txt = KHONG_GIAM nên phải chọn đúng một chiến lược; cl_3 là chiến lược duy nhất thắng cả rổ đều lẫn mốc mom.py ở cả 3 tháng, cl_1 thua cả hai mốc ở tháng đầu, cl_2 thua cả hai mốc về tổng.
+Cảnh báo: các đặc điểm của cl_3 được nhà phân tích chọn sau khi đã nhìn cả 15 tháng (gồm chính 3 tháng này), nên +4,73% là số trong mẫu, chỉ có 3 tháng và 3 biến thể, chưa có ý nghĩa thống kê và chưa qua walk-forward.

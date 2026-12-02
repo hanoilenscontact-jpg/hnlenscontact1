@@ -1,0 +1,6 @@
+cl_1.py
+xu_huong.txt = KHONG_GIAM nên phải chọn đúng một chiến lược; cả 3 đều hợp lệ ở bước 3 (chỉ dùng dữ liệu đến phiên t, không có chỉ số phiên cố định, chạy không lỗi ở t = 0, 1, 2, 5, 30, 100, 200, 314).
+Số tự chạy sim.py, 3 tháng cuối (sau phí): cl_1 +0,19% / +12,56% / +1,25%, tổng +14,18%; cl_2 tổng +12,98%; cl_3 tổng +16,56%; rổ đều -6,14% / +7,93% / +1,53%, tổng +2,85%; mốc 20 mã tăng mạnh nhất 3 tháng (mom.py) -9,29% / +10,04% / +3,37%, tổng +3,18%. Số này khớp de_xuat.md.
+Đối chứng 11 tháng tự chạy (từ cuối tháng thứ 4 đến hết dữ liệu): cl_1 +68,8%, cl_3 +64,5%, cl_2 +51,0%, rổ đều +28,6%, mom +28,2%; cả 3 chiến lược thắng rổ đều 9/11 tháng, mom chỉ 6/11.
+Chọn cl_1 thay vì cl_3 (dù cl_3 cao nhất 3 tháng cuối) vì cl_1 chỉ dùng một chỉ báo với một tham số, ít chỗ để "khớp" vào dữ liệu đã nhìn hơn, lãi cao nhất trên khoảng 11 tháng dài hơn và giữ được giá trong tháng sụt (+0,19% khi rổ đều -6,14%); chênh 3 tháng với cl_3 nhỏ (14,18% so với 16,56%).
+Cảnh báo: mọi số trên là trong mẫu (chỉ báo được chọn sau khi đã nhìn dữ liệu, chỉ khoảng 15 tháng, không walk-forward được), nên đây là chiến lược tin nhất, không phải chiến lược đã được chứng minh sẽ thắng tiếp.

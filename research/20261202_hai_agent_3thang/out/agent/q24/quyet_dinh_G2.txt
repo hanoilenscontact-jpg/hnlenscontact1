@@ -1,0 +1,5 @@
+cl_2.py
+xu_huong.txt = KHONG_GIAM nen phai chon dung mot chien luoc hop le; ca 3 deu qua buoc 3 (chi dung du lieu den phien t - ket qua giong het khi dua them du lieu tuong lai, khong co chi so phien co dinh, chay khong loi o ca 315 phien).
+So tu chay sim.py, 3 thang gan nhat, sau phi: cl_2 +1.99% / +3.04% / +8.95% = +14.50%; cl_1 +1.04% / +2.38% / +7.55% = +11.25%; cl_3 -0.90% / +0.84% / +4.41% = +4.34%; ro deu -5.22% / +4.22% / +1.80% = +0.56%; moc 20 ma tang manh nhat 3 thang (mom.py) -1.24% / +7.08% / +2.96% = +8.88% - khop voi de_xuat.md.
+cl_2 dan dau ca ro deu lan moc mom trong 3 thang; chay them toan bo 15 thang co du lieu (tu chay, cung la trong mau), cl_2 thang ro deu 11/15 thang (cl_1 cung 11/15, cl_3 thap hon nhieu o thang hoi), va ket hop 2 tin hieu (da 6 thang + gan dinh 1 nam) nen it phu thuoc vao mot tin hieu don le hon cl_1.
+Canh bao: moi so tren la TRONG MAU (nha phan tich da thu 7 kieu tin hieu tren chinh 15 thang nay), cl_2 va cl_1 gan nhu trung nhau va cl_2 thua ro deu o thang hoi lan rong (+3.04% vs +4.22%), nen day la lua chon tot nhat trong cac phuong an chu khong phai bang chung se tiep tuc thang.

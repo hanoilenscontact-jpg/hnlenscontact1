@@ -58,7 +58,8 @@ if __name__ == "__main__":
             sel = lambda D, t: []; ten = "TIET_KIEM" if d and d.upper().startswith("TIET_KIEM") else f"KHONG_HOP_LE:{d}"
             g, loi = ap_quy(q, sel); g[:] = (1 + TK) ** (1 / 250) - 1
         else:
-            ten = d; g, loi = ap_quy(q, S.nap(f"{MU}/q{q:02d}/{d}"))
+            ten = d; sys.path.insert(0, f"{MU}/q{q:02d}"); sys.modules.pop("cl_1", None); sys.modules.pop("cl_2", None); sys.modules.pop("cl_3", None)
+            g, loi = ap_quy(q, S.nap(f"{MU}/q{q:02d}/{d}")); sys.path.pop(0)
         m, _ = ap_quy(q, S.nap(os.path.join(HERE, "mom.py")))
         e, _ = ap_quy(q, ro_deu, dung_khi_lo=False)
         for i in range(30):

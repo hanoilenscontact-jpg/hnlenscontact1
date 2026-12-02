@@ -1,0 +1,5 @@
+TIET_KIEM
+xu_huong.txt = GIAM nên được phép chọn TIET_KIEM; cả 3 chiến lược đều hợp lệ (chỉ dùng dữ liệu đến phiên t, không có chỉ số phiên cố định, chạy được ở phiên 0–314; cắt dữ liệu hay không thì kết quả như nhau).
+Số tôi tự chạy sim.py, 3 tháng cuối, sau phí: cl_1 −8,79%/+0,90%/+2,12% (tổng −6,01%); cl_2 −13,73%/−6,79%/+3,08% (−17,11%); cl_3 −21,71%/−7,81%/+1,89% (−26,46%); rổ đều −13,88%/−5,69%/+4,58% (−15,05%); mốc 20 mã tăng mạnh nhất 3 tháng (mom.py) −21,71%/−7,81%/+3,39% (−25,37%) — khớp de_xuat.md.
+Chỉ cl_1 hơn rổ đều và hơn mốc đà tăng, nhưng vẫn lỗ tuyệt đối −6,01% trong khi gửi tiết kiệm 7%/năm được khoảng +1,7% trong 3 tháng, và nó thua rổ ở tháng hồi duy nhất (+2,12% so với +4,58%).
+Cả 3 chiến lược được nghĩ ra sau khi xem chính dữ liệu này (số trong mẫu, chỉ 3 tháng, không có walk-forward), phần hơn rổ của cl_1 (~9 điểm %) chỉ vừa ra khỏi khoảng nhiễu của chọn ngẫu nhiên (−19,7% đến −10,7%), nên không đủ bằng chứng để đặt tiền thật vào chiến lược nào khi xu hướng còn GIAM.

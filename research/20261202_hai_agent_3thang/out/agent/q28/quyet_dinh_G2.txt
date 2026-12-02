@@ -1,0 +1,6 @@
+cl_3.py
+Tự chạy sim.py (3 tháng cuối, sau phí 0,15%/chiều): cl_1 +1,43/+7,50/+3,52 = +12,87%; cl_2 +5,22/+13,78/-1,27 = +18,20%; cl_3 +2,24/+4,79/+2,67 = +10,00%; rổ đều +1,84/+8,30/+2,87 = +13,45%; mốc đà 3 tháng (mom.py) +1,43/+5,26/+0,78 = +7,60% — khớp de_xuat.md, cả ba đều hơn mốc mom, chỉ cl_2 hơn rổ đều.
+Đọc code: cả ba chỉ dùng dữ liệu đến phiên t (sim.py còn cắt sẵn), không có chỉ số phiên cố định, chạy không lỗi ở mọi phiên thử (0..314, bước 7) → không loại chiến lược nào; xu_huong.txt = KHONG_GIAM nên phải chọn một.
+Không chọn cl_2 dù thắng 3 tháng: lợi thế +4,75 điểm gần như đến từ một tháng (+13,78% so rổ +8,30%), tháng gần nhất đã thua (-1,27% so +2,87%), và chạy cả 15 tháng dữ liệu (trong mẫu, chỉ mô tả) chỉ hơn rổ 8/15 tháng.
+Chọn cl_3 vì ổn định nhất: cả 15 tháng (trong mẫu, chỉ mô tả) hơn rổ 10/15 tháng, tổng +21,6% so rổ +3,6% (cl_1 +5,6%, 8/15; cl_2 +8,1%, 8/15; mom -7,4%, 7/15); điểm yếu là thua rổ 3,45 điểm trong 3 tháng hồi phục gần nhất (chỉ hơn 1/3 tháng).
+Cảnh báo: 3 tháng là quá ít để kết luận, và cl_3 cần 250 phiên lịch sử trong khi dữ liệu chỉ có 315 phiên, nên số 15 tháng phần lớn chạy với cửa sổ chưa đủ.

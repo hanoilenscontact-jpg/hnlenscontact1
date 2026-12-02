@@ -1,0 +1,6 @@
+TIET_KIEM
+Tự chạy sim.py (3 tháng cuối, sau phí, khớp de_xuat.md): cl_1 -3,81%/-2,04%/-0,59% = -6,33%; cl_2 -4,54%/+0,44%/-8,32% = -12,10%; cl_3 -4,78%/-0,88%/-9,28% = -14,38%; rổ đều -7,74%/-3,85%/-5,37% = -16,05%; mốc 20 mã tăng mạnh nhất 3 tháng -7,28%/-4,07%/-12,87% = -22,50%.
+Cả 3 chiến lược hợp lệ ở bước 3 (chỉ dùng dữ liệu đến phiên t, không có chỉ số phiên cố định, chạy không lỗi ở mọi phiên thử, cho kết quả giống hệt khi đưa dữ liệu đầy đủ hay dữ liệu đã cắt).
+xu_huong.txt = GIAM nên được phép chọn TIET_KIEM: cả 3 chiến lược đều lỗ tuyệt đối trong 3 tháng (tốt nhất cl_1 -6,33%), trong khi gửi tiết kiệm ~7%/năm cho khoảng +1,7% trong 3 tháng.
+Chỗ hơn rổ đều của cl_1 là số trong mẫu (yếu tố được chọn sau khi nhìn chính 3 tháng này, 3 biến thể); trên tháng 4–14 cl_1 chỉ thắng rổ 6/11 tháng (theo de_xuat.md, tôi chưa tự chạy lại) — không có bằng chứng ngoài mẫu rằng nó có lợi thế, và "lỗ ít hơn" vẫn là lỗ.
+Khi xu_huong chuyển KHONG_GIAM hoặc có walk-forward ngoài mẫu cho thấy lợi thế thật thì xét lại.
