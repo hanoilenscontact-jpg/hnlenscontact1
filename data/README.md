@@ -98,3 +98,11 @@ Phạm vi: **2026-11-13 → 2026-11-25** (hệ V6 mới bắt đầu chạy từ
 - GIỚI HẠN: (1) `ngay_het_han_han_che` chỉ có **3 dòng** — feed VCI gần như không phát hành trường này, chỉ 4 tiêu đề nhắc "hạn chế chuyển nhượng"; (2) `so_luong` chỉ điền khi tiêu đề ghi số rõ ràng (5.502 dòng), phần còn lại để trống — KHÔNG suy ra từ tỷ lệ; (3) **mua cổ phiếu quỹ không có mã sự kiện riêng** — chỉ 7 dòng lẻ trong "khac"; (4) 76.810 dòng `giao_dich_co_dong_lon` nằm trong file này nhưng thuộc phạm vi D4 (feed dùng chung) — khi làm D4 sẽ cắt riêng; (5) 1.597 bản ghi trùng bị loại khi dedupe (cùng mã + mã sự kiện + tiêu đề + ngày công bố).
 - So với bộ cũ (VCI cap ~50 sự kiện/mã): bộ này không cap, chiều sâu tới 2004.
 
+
+## D6 — khối ngoại mua/bán ròng theo ngày + room (2018-08 → nay)
+- Nguồn: VNDIRECT FisFin API `https://api-finfo.vndirect.com.vn/v4/foreigns?q=code:<MA>&size=1000&page=N&sort=tradingDate:asc` (public, không cần key). Ngày lấy: 2026-12-02.
+- File: `data/khoi_ngoai/khoi_ngoai_<NĂM>.csv` (2018…2026). Tổng **3.267.535 dòng, 1.811 mã**, 2018-08-30 → 2026-12-02.
+- Cột: ngay, ma, kl_mua, kl_ban, kl_rong, gt_mua, gt_ban, gt_rong (VND), room_con_lai, room_tong (cổ phiếu), san.
+- Số dòng theo năm: 2018 125.439 (từ 30/08) · 2019 378.417 · 2020 397.855 · 2021 406.951 · 2022 404.777 · 2023 400.260 · 2024 401.882 · 2025 399.987 · 2026 351.967 (đến 02/12).
+- GIỚI HẠN: (1) **KHÔNG CÓ QUÁ KHỨ trước 2018-08-30** — API VNDIRECT bắt đầu từ đó; yêu cầu 2015→nay chỉ đáp ứng được từ 08/2018. Không tìm thấy nguồn công khai khác có khối ngoại theo ngày trước 2018 (đã thử VCI IQ, KBS, TCBS, CafeF: không có endpoint lịch sử). (2) `room_con_lai` là room còn lại tại ngày giao dịch; 1,2% dòng có room_con_lai > room_tong (điều chỉnh room của nguồn) — giữ nguyên, không sửa. (3) 62 mã không trả dữ liệu (mã hủy niêm yết/UPCoM ít giao dịch nước ngoài) — danh sách trong `data/khoi_ngoai/_empty.txt`. (4) Chưa có tỷ lệ sở hữu nước ngoài (%) trực tiếp — tính được từ room: %SHNN = (room_tong − room_con_lai)/room_tong × tổng cp lưu hành (cần ghép D1).
+
