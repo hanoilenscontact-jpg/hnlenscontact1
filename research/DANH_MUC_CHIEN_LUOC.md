@@ -31,7 +31,7 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 |---|---|---|---|---|---|
 | C1 | Phản ứng chậm sau công bố lợi nhuận (PEAD) | Bernard & Thomas 1989 (đã xác minh) | Phản ứng thiếu với tin lợi nhuận | D1 + G | **Đã thử 02/12 (`20261202_pead`): 2021–2022, +8,42%/lệnh vượt VN-Index vs ngẫu nhiên +2,64%, z 2,00, nhưng t theo quý 0,77 (6 quý) → trượt vì ít mẫu. **Biến thể C1b (lợi nhuận sau thuế, 2018–2022): ĐẠT vòng 1** (16,5%/năm vs ngẫu nhiên 3,7%, z 4,36) → chung kết hạng 1. **Đề thi 2023–nay: TRƯỢT** (+15,4% vs ETF VN30 +81,8%; vẫn hơn ngẫu nhiên z 1,89)** |
 | C2 | Mùa báo cáo / phần thưởng tháng công bố | Frazzini & Lamont 2007* | Chú ý dồn vào mùa BCTC | D1 + G | Chưa thử |
-| C3 | Đà tăng theo ngành | Moskowitz & Grinblatt 1999* | Tin ngành lan chậm | D7 + G | **Đã thử 02/12: 2010–2022 z 2,57, thắng 9/13 năm → ĐẠT vòng 1 (dưới Bonferroni); 2,9%/năm, sụt −62,7%** |
+| C3 | Đà tăng theo ngành | Moskowitz & Grinblatt 1999* | Tin ngành lan chậm | D7 + G | **Đã thử 02/12: 2010–2022 z 2,57, thắng 9/13 năm → ĐẠT vòng 1 (dưới Bonferroni); 2,9%/năm, sụt −62,7% → anh LOẠI 11:18 (thua lãi tiết kiệm)** |
 | C4 | Mã lớn dẫn mã nhỏ trong ngành / tập đoàn | Hou 2007*; Cohen & Frazzini 2008* | Thông tin lan chậm theo liên kết | D7 + G | Chưa thử |
 | C5 | Đà tăng "êm" (FIP) | Da, Gurun & Warachka 2014 (đã xác minh) | Ít chú ý tin đến từ từ | G | **Đã thử 02/12: trượt** (−1,2%/năm 2012–2022) |
 
@@ -63,7 +63,7 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 | F8 | Mùa vụ cùng tháng, Tết, cuối/đầu tháng | Heston-Sadka 2008 | | G | Đã thử: Tết có thật nhưng nhỏ (~2%/năm) |
 | F9 | Thanh khoản kém, chênh lệch mua-bán, PriceDelay, MaxRet, Skew, Coskew, VolSD, VolumeTrend… | danh mục Chen & Zimmermann | | G | Đã thử 29/11 (39 tín hiệu): chỉ 52 tuần bền |
 | F10 | StochRSI, 3 chỉ báo (video), tăng nóng, đi êm, đường hỗ trợ | — | | G | Đã thử 28–29/11: không thêm vào chuẩn |
-| F11 | **Giá vốn bình quân theo khối lượng (lãi/lỗ chưa chốt của đám đông)** | Grinblatt & Han 2005* | Nhà đầu tư neo vào giá mua, ngại bán lỗ → giá chậm điều chỉnh | G | **Đã thử 02/12 (`20261202_f11_cgo`): 2011–2022 z 3,69 (qua Bonferroni), thắng 9/12 năm → ĐẠT vòng 1; nhưng 5,5%/năm < VN-Index, sụt −52%** |
+| F11 | **Giá vốn bình quân theo khối lượng (lãi/lỗ chưa chốt của đám đông)** | Grinblatt & Han 2005* | Nhà đầu tư neo vào giá mua, ngại bán lỗ → giá chậm điều chỉnh | G | **Đã thử 02/12 (`20261202_f11_cgo`): 2011–2022 z 3,69 (qua Bonferroni), thắng 9/12 năm → ĐẠT vòng 1; nhưng 5,5%/năm < VN-Index, sụt −52% → anh LOẠI 11:18 (thua lãi tiết kiệm)** |
 | A8 | Bán mã đang giữ khi bị công bố loại khỏi VN30 (luật né) | như A1 | ETF buộc bán | D2 + G | Đã thử 02/12 ghép vào S0 (`20261202_s0_ne_vn30`): S0 chỉ giữ mã bị loại 1/37 lần → không đủ mẫu, không thêm vào S0. Còn dùng được cho chiến lược giữ mã lớn |
 | F12 | Volume profile đúng nghĩa (vùng giá khớp nhiều: POC, value area) | Chưa tìm được nghiên cứu học thuật mạnh — công cụ thực hành (Market Profile) | Vùng giá nhiều người mua làm hỗ trợ/kháng cự | D10 (bản thô từ G) | Chưa thử. Cần dữ liệu phút; nếu chỉ có gần đây: PT |
 
