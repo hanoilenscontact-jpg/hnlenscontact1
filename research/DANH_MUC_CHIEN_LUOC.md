@@ -13,7 +13,7 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 |---|---|---|---|---|---|
 | A1 | Đón ETF cơ cấu rổ (VN30, VNDiamond, VNFIN Lead, FTSE, MVIS) | Harris & Gurel 1986*; Shleifer 1986*; Chen, Noronha & Singal 2004* | Quỹ chỉ số buộc mua/bán theo rổ | D2 + G | Thử bằng ước đoán khối lượng 29/11 (`20261129_etf_dong_duc`): mua mã bị bán −0,83%/lệnh. **02/12: thử VN30 với ngày công bố thật (`20261202_etf_vn30`): mã thêm +1,45%/lệnh sau phí (t 2,10) nhưng 8/13 kỳ dương → trượt sát nút; mã bị loại −2,87% (t −3,43) → ứng viên luật né.** VNDiamond/FTSE/MVIS chưa thử |
 | A2 | Mã bị đưa vào/ra danh sách cắt margin | (cần tìm nguồn) | Người vay buộc bán | D3 + G | Chưa thử. Nếu thiếu quá khứ: PT |
-| A3 | Mã hết room ngoại | (cần tìm nguồn) | Khối ngoại không mua thêm được | D6 + G | **Đã thử 02/12 (`20261202_a4_c3_a3`): 2019–2022 z 1,47 → không có lợi thế theo luật; nhưng hơn rõ mốc "top 20 thanh khoản" (z −2,85) → đáng chạy giấy / thử lại với mốc thanh khoản** |
+| A3 | Mã hết room ngoại | (cần tìm nguồn) | Khối ngoại không mua thêm được | D6 + G | **Đã thử 02/12 (`20261202_a4_c3_a3`): 2019–2022 z 1,47 → không có lợi thế theo luật; nhưng hơn rõ mốc "top 20 thanh khoản" (z −2,85) → chạy lại với mốc cùng thanh khoản: z 1,77 → vẫn không có lợi thế** |
 | A4 | Né mã phát hành thêm / chia quyền mua | Loughran & Ritter 1995* | Pha loãng, cung tăng | D5 + G | **Đã thử 02/12: z −3,89 (đạt luật né theo tiêu chí) nhưng top 20 thanh khoản không tín hiệu cũng z −3,67 → KHÔNG xác nhận được** |
 | A5 | Hết hạn khóa cổ phiếu phát hành riêng lẻ | Field & Hanka 2001* | Cung bán ra khi hết hạn | D5 + G | Chưa thử |
 | A6 | Bán tháo toàn thị trường (≥10% mã sàn) | Brunnermeier & Pedersen 2009* | Gọi ký quỹ dây chuyền | G | Đã thử 29/11: không lợi thế (−0,49%, t −0,5) |
@@ -22,7 +22,7 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 ## B. Hành vi người trong cuộc và doanh nghiệp
 | # | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |
 |---|---|---|---|---|---|
-| B1 | Lãnh đạo/cổ đông lớn mua vào | Lakonishok & Lee 2001*; Cohen, Malloy & Pomorski 2012* | Người trong cuộc biết nhiều hơn | D4 + G | **Đã thử 02/12 (`20261202_d5_noibo_cotuc`, bản "cơ hội" của Cohen-Malloy-Pomorski, dùng đăng kí mua): 2012–2022 z 1,65, thắng ngẫu nhiên 7/11 năm, vốn dùng 6% → trượt (ít mẫu), hướng đúng; 02/12 phát hiện mốc so sánh thiên lệch (top thanh khoản tự nó z −3,67) → có thể bị đánh giá thấp** |
+| B1 | Lãnh đạo/cổ đông lớn mua vào | Lakonishok & Lee 2001*; Cohen, Malloy & Pomorski 2012* | Người trong cuộc biết nhiều hơn | D4 + G | **Đã thử 02/12 (`20261202_d5_noibo_cotuc`, bản "cơ hội" của Cohen-Malloy-Pomorski, dùng đăng kí mua): 2012–2022 z 1,65, thắng ngẫu nhiên 7/11 năm, vốn dùng 6% → trượt (ít mẫu), hướng đúng; 02/12 phát hiện mốc so sánh thiên lệch (top thanh khoản tự nó z −3,67) → chạy lại 02/12 với mốc ngẫu nhiên cùng thanh khoản (`20261202_moc_thanh_khoan`): z 1,70 → vẫn TRƯỢT** |
 | B2 | Mua cổ phiếu quỹ | Ikenberry, Lakonishok & Vermaelen 1995* | Tín hiệu bị định giá thấp | D5 + G | Chưa thử |
 | B3 | Tháng được dự báo trả cổ tức | Hartzmark & Solomon 2013 (đã xác minh) | Nhà đầu tư thích cổ tức | D5 + G | **Đã thử 02/12: 2009–2022 z 1,68 (số 1,11 là lần chạy sai nmin=5) → trượt; có thể bị đánh giá thấp do chọn top thanh khoản** |
 

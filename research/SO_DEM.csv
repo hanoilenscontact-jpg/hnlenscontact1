@@ -35,3 +35,5 @@ gio,ho,luat,ma_bam_luat,tham_so,ket_qua,ghi_chu
 2026-12-02T11:07:54,A4,A4_ne_phat_hanh_them,6264f39f6bb91123,"{""so_bien_the"": 1}","{""z"": -3.89}","du lieu <=2022, 2010-2022"
 2026-12-02T11:07:59,C3,C3_da_tang_nganh,6264f39f6bb91123,"{""so_bien_the"": 1}","{""z"": 2.57}","du lieu <=2022, 2010-2022"
 2026-12-02T11:08:05,A3,A3_het_room_ngoai,6264f39f6bb91123,"{""so_bien_the"": 1}","{""z"": 1.47}","du lieu <=2022, 2019-2022"
+2026-12-02T11:19:46,B1,B1_co_hoi_moc_thanh_khoan,b7e24b0414186fe2,"{""so_bien_the"": 1}","{""z"": 1.7, ""z_moc_cu"": 1.65}","moc ngau nhien cung thanh khoan, du lieu <=2022, 2012-2022"
+2026-12-02T11:19:57,A3,A3_het_room_moc_thanh_khoan,b7e24b0414186fe2,"{""so_bien_the"": 1}","{""z"": 1.77, ""z_moc_cu"": 1.47}","moc ngau nhien cung thanh khoan, du lieu <=2022, 2019-2022"

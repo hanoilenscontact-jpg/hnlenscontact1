@@ -25,3 +25,5 @@ escalated:
 **Suggested improvement:** For any family whose portfolio is capped by a secondary sort (liquidity, size), the pre-registered control must apply the same secondary sort to a signal-free set (or draw randomly within matching liquidity buckets). Put this in the research rules template and add a helper beside plan_random_matched.
 
 **Principle:** A control portfolio must share every selection step of the strategy except the signal itself; a random draw that skips a selection step the strategy applies measures the selection step, not the signal.
+
+**Follow-up (same day):** a liquidity-decile matched control (research/20261202_moc_thanh_khoan) moved B1 from z 1.65 to 1.70 and A3 from 1.47 to 1.77 — the bias was real but small for these two; the decile control itself still left top-20-by-liquidity at z −1.75, so decile matching is too coarse at the extreme of the distribution.
