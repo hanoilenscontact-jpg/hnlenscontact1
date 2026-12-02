@@ -1,3 +1,5 @@
+> **SỬA 02/12/2026 11:35:** bản đầu so 5,5%/năm (2011–2022) với VN-Index 10,1%/năm (2012–2022) — LỆCH KHOẢNG, sai. Cùng khoảng 2012–2022: F11 12,9%/năm vs mốc ETF VN30 10,3%/năm (ước tính trước 2016). Theo luật vòng 1 mới (11:28) F11 vẫn TRƯỢT vì điều 1 (lãi kép 2011–2022 = 5,5% < 7%; năm 2011 −49,8% nằm trong năm thử đã chốt). Chi tiết `../20261202_moc_thanh_khoan/out/kiem_lai_F11_C3_luat_moi.md`.
+
 # KẾT LUẬN — F11: Lãi chưa chốt của đám đông (CGO, Grinblatt & Han 2005) — 02/12/2026
 Luật: `LUAT_CHOT_TRUOC.md` (commit 44b032f, trước khi chạy). Code `code/run.py`. Số gốc `out/bang.md`. Dữ liệu giá ≤ 31/12/2022.
 Số lần thử: +1 → cộng dồn dự án **178**; ngưỡng Bonferroni (5%, 178 lần) z ≈ 3,45.

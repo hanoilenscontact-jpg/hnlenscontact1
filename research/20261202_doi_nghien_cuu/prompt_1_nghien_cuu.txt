@@ -73,7 +73,13 @@ Thứ tự nghiên cứu (các nguồn dưới đây phải tự xác minh lại
 
 <tieu_chi_dat>
 Chốt trước, không đổi giữa chừng (anh có thể sửa trước khi bắt đầu):
-Vòng 1 — Walk-forward phần nghiên cứu: sau phí, tổng các năm thử vượt ETF VN30 cùng kỳ; thắng ETF và thắng mốc chọn ngẫu nhiên ở đa số năm thử; vẫn đạt sau khi phạt số lần thử.
+Vòng 1 — Walk-forward phần nghiên cứu (anh chốt lại 02/12/2026 11:28). Đo trên dữ liệu đến 2022, toàn bộ năm thử đã chốt trước, sau phí 0,3% cả vòng, trên TỔNG VỐN (tiền nhàn rỗi lãi 0%), dùng LÃI KÉP bình quân năm (không dùng trung bình cộng các năm). Đạt khi đủ cả 5 điều:
+  1. Hơn gửi tiết kiệm: lãi kép > 7%/năm.
+  2. Hơn ETF VN30 cùng kỳ: lãi kép (trên các năm có mốc) > E1VFVN30; trước khi có ETF dùng chỉ số trừ phí quản lý ước tính, ghi nhãn "ước tính".
+  3. Thắng ETF ở hơn 1/2 số năm có mốc VÀ thắng mốc chọn ngẫu nhiên ở hơn 1/2 số năm thử.
+  4. Phạt số lần thử: z so với ngẫu nhiên ≥ ngưỡng Bonferroni 5% theo tổng số lần thử cộng dồn trong SO_DEM.csv.
+  5. Họ nào chọn mã theo thanh khoản (top-N thanh khoản…) thì điều 3–4 phải đạt với CẢ mốc ngẫu nhiên toàn rổ LẪN mốc ngẫu nhiên cùng thanh khoản.
+  Code bắt buộc gọi research/lib/vong1.py (kiem_vong1) để in 5 dòng ✅/❌; LUAT_CHOT_TRUOC.md phải chép NGUYÊN VĂN mục này, không viết "như các họ trước".
 Vòng 2 — Đề thi cuối 2023–nay (anh đồng ý mới mở, mở một lần, chạy walk-forward với đúng quy tắc đã chốt): tổng giai đoạn vượt ETF VN30 sau phí; năm 2026 không thua ETF hoặc đứng ngoài đúng lúc.
 Trình tự bắt buộc giữa 2 vòng (để 2023–nay vẫn là đề thi, không thành vòng chọn):
 - Đến 2022: tìm càng nhiều càng tốt; tìm lại chiến lược đã biết cũng được, miễn có nghiên cứu ủng hộ và ghi sổ.
