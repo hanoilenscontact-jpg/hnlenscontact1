@@ -130,3 +130,16 @@ Yêu cầu của tài liệu là danh sách HOSE + HNX công bố định kỳ. 
 - **HOSE: KHÔNG CÓ QUÁ KHỨ, và chưa lấy được cả danh sách hiện tại** — trang `hsx.vn/vi/giao-dich-ky-quy` là SPA (React), dữ liệu tải qua `api.hsx.vn` mà endpoint không dò được từ bundle JS; thử 20 tổ hợp path đều 404. Không có API công khai thay thế.
 - HNX chỉ có từ 12/2016 (điểm bắt đầu lưu trữ của trang); HOSE hoàn toàn không có → theo quy tắc 3 của tài liệu, phần HOSE coi như "KHÔNG CÓ QUÁ KHỨ"; muốn có dữ liệu HOSE từ nay phải có endpoint/nguồn khác (có thể dùng danh mục CTCK ở D3c làm proxy cập nhật hằng tuần).
 
+
+## D7 — phân ngành ICB (cấp 2/3/4) + cổ đông lớn & nhóm tập đoàn
+### D7a: `data/phan_nganh.csv` — 1.781 mã
+- Nguồn: VCI IQ `GET /v1/company/<MA>` (mỗi mã 1 request, 1.873 mã đã gọi, 1.781 mã có dữ liệu). Ngày lấy 2026-12-02.
+- Cột: ma, ten_cong_ty, sector, sector_vn, icb_lv2, nganh_c2, icb_lv3, nganh_c3, icb_lv4, nganh_c4, free_float_cp, free_float_pct, ty_le_nuoc_ngoai, room_toi_da_pct, ty_le_nha_nuoc, ngay_niem_yet, dang_niem_yet.
+- VCI chỉ trả mã ICB cấp 2 và cấp 4; **nganh_c3 suy ra từ cây ICB** (`company/icb_tree.csv`, 177 nút: 11 cấp 1, 19 cấp 2, 40 cấp 3, 107 cấp 4) bằng quy tắc "cấp 3 gần nhất có mã ≤ mã cấp 4" — không phải trường gốc. 2 mã thiếu ICB.
+- Thêm dữ liệu sẵn có trong cùng profile: free float, tỷ lệ sở hữu nước ngoài hiện tại, room tối đa, tỷ lệ nhà nước, ngày niêm yết.
+### D7b: `data/co_dong_lon.csv` — 28.485 dòng, 1.762 mã
+- Nguồn: VCI IQ `GET /v1/company/<MA>/shareholder`. Cột: ma, co_dong, loai (INDIVIDUAL 23.154 / CORPORATE 5.331), chuc_vu (có với cá nhân nội bộ), so_luong_cp, ty_le, ngay_cong_bo (snapshot 2025-2026).
+### D7c: `data/nhom_tap_doan.csv` — 2.392 quan hệ cổ đông tổ chức ≥5%, 1.406 nhóm
+- Suy ra từ D7b: mỗi cổ đông tổ chức nắm ≥5% một mã → quan hệ (nhom, co_dong, ma_con, ma_me, ty_le, ngay_cong_bo). `ma_me` = mã niêm yết của chính cổ đông đó nếu tên khớp tên công ty niêm yết (693/2.392 quan hệ khớp được → quan hệ mẹ–con giữa 2 mã).
+- GIỚI HẠN: (1) nhóm là **suy luận từ danh sách cổ đông ≥5%**, không phải danh mục tập đoàn chính thức — công ty cùng họ mà nắm <5% sẽ không xuất hiện; (2) khớp tên mẹ–con theo chuỗi đã chuẩn hoá nên có thể sót/khớp nhầm (vd "Tập đoàn Hòa Phát" vs "Công ty CP Tập đoàn Hòa Phát" là 2 nhóm khác nhau); (3) trường "nhom" là tên cổ đông đã chuẩn hoá, dùng để groupby.
+
