@@ -29,7 +29,7 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 ## C. Thông tin lan chậm
 | # | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |
 |---|---|---|---|---|---|
-| C1 | Phản ứng chậm sau công bố lợi nhuận (PEAD) | Bernard & Thomas 1989* | Phản ứng thiếu với tin lợi nhuận | D1 + G | Chưa thử |
+| C1 | Phản ứng chậm sau công bố lợi nhuận (PEAD) | Bernard & Thomas 1989 (đã xác minh) | Phản ứng thiếu với tin lợi nhuận | D1 + G | **Đã thử 02/12 (`20261202_pead`): 2021–2022, +8,42%/lệnh vượt VN-Index vs ngẫu nhiên +2,64%, z 2,00, nhưng t theo quý 0,77 (6 quý) → trượt vì ít mẫu. Ứng viên mạnh nhất hiện có** |
 | C2 | Mùa báo cáo / phần thưởng tháng công bố | Frazzini & Lamont 2007* | Chú ý dồn vào mùa BCTC | D1 + G | Chưa thử |
 | C3 | Đà tăng theo ngành | Moskowitz & Grinblatt 1999* | Tin ngành lan chậm | D7 + G | Chưa thử |
 | C4 | Mã lớn dẫn mã nhỏ trong ngành / tập đoàn | Hou 2007*; Cohen & Frazzini 2008* | Thông tin lan chậm theo liên kết | D7 + G | Chưa thử |
