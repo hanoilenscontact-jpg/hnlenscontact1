@@ -143,3 +143,15 @@ Yêu cầu của tài liệu là danh sách HOSE + HNX công bố định kỳ. 
 - Suy ra từ D7b: mỗi cổ đông tổ chức nắm ≥5% một mã → quan hệ (nhom, co_dong, ma_con, ma_me, ty_le, ngay_cong_bo). `ma_me` = mã niêm yết của chính cổ đông đó nếu tên khớp tên công ty niêm yết (693/2.392 quan hệ khớp được → quan hệ mẹ–con giữa 2 mã).
 - GIỚI HẠN: (1) nhóm là **suy luận từ danh sách cổ đông ≥5%**, không phải danh mục tập đoàn chính thức — công ty cùng họ mà nắm <5% sẽ không xuất hiện; (2) khớp tên mẹ–con theo chuỗi đã chuẩn hoá nên có thể sót/khớp nhầm (vd "Tập đoàn Hòa Phát" vs "Công ty CP Tập đoàn Hòa Phát" là 2 nhóm khác nhau); (3) trường "nhom" là tên cổ đông đã chuẩn hoá, dùng để groupby.
 
+
+## D8 — dư nợ margin toàn thị trường + lãi suất liên ngân hàng
+### D8a: `data/macro/margin_toan_thi_truong.csv` — 14 quý, Q2-2023 → Q3-2026
+- Nguồn: smoney.com.vn/du-no-margin (tổng hợp BCTC của **46 CTCK** đã công bố). Ngày lấy 2026-12-02.
+- Cột: ky, du_no_margin_ty_dong, tang_truong_qoq_pct, margin_tren_vcsh_pct, du_no_vay_cp_ty, du_no_trai_phieu_ty, du_dia_margin_con_lai_ty, nguon.
+- Q3-2026: dư nợ margin 390.946,7 tỷ; margin/VCSH 99,7%; dư địa còn 181.023,5 tỷ.
+- LƯU Ý SỐ LIỆU KHÁC NGUỒN BÁO CHÍ: bài báo tháng 10/2026 ghi dư nợ margin toàn thị trường "hơn 457.000 tỷ" — con số đó gồm nhiều CTCK hơn (không chỉ 46 CTCK đã có BCTC). Hai số KHÔNG cùng phạm vi; file này là chuỗi đồng nhất 46 CTCK (so sánh được giữa các quý), không dùng để khớp tuyệt đối với báo chí.
+### D8b: `data/macro/margin_top10_ctck.csv` — top 10 CTCK Q3-2026 (TCX 54.368 tỷ · VPX 39.691 · SSI 38.122 · HCM 29.170 · VCK 25.363 …)
+### D8c: lãi suất liên ngân hàng qua đêm / 1 tuần — **KHÔNG KHẢ DỤNG**
+- Đã thử: SBV (www.sbv.gov.vn — bị WAF chặn "Request Rejected"), VNDIRECT finfo (`interbank_rates`, `interest_rates` → 404), 24hmoney API (404), CafeF (404), Vietstock (404), smoney (403 Cloudflare / 500). Không có nguồn công khai trả được chuỗi lãi suất liên ngân hàng theo ngày.
+- Hệ quả: KHÔNG CÓ QUÁ KHỨ và cũng chưa có nguồn để bắt đầu ghi từ nay tự động. Nếu cần, phương án là đọc bài tổng hợp thị trường tiền tệ hằng ngày trên CafeF/Vietstock và bóc số bằng tay — sai số cao, chưa làm.
+
