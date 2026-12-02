@@ -22,9 +22,9 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 ## B. Hành vi người trong cuộc và doanh nghiệp
 | # | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |
 |---|---|---|---|---|---|
-| B1 | Lãnh đạo/cổ đông lớn mua vào | Lakonishok & Lee 2001*; Cohen, Malloy & Pomorski 2012* | Người trong cuộc biết nhiều hơn | D4 + G | Chưa thử |
+| B1 | Lãnh đạo/cổ đông lớn mua vào | Lakonishok & Lee 2001*; Cohen, Malloy & Pomorski 2012* | Người trong cuộc biết nhiều hơn | D4 + G | **Đã thử 02/12 (`20261202_d5_noibo_cotuc`, bản "cơ hội" của Cohen-Malloy-Pomorski, dùng đăng kí mua): 2012–2022 z 1,65, thắng ngẫu nhiên 7/11 năm, vốn dùng 6% → trượt (ít mẫu), hướng đúng** |
 | B2 | Mua cổ phiếu quỹ | Ikenberry, Lakonishok & Vermaelen 1995* | Tín hiệu bị định giá thấp | D5 + G | Chưa thử |
-| B3 | Tăng giá trước ngày chốt cổ tức | Hartzmark & Solomon 2013* | Nhà đầu tư thích cổ tức | D5 + G | Chưa thử |
+| B3 | Tháng được dự báo trả cổ tức | Hartzmark & Solomon 2013 (đã xác minh) | Nhà đầu tư thích cổ tức | D5 + G | **Đã thử 02/12: 2009–2022 z 1,11, chênh với đối chứng ≈ 0 → trượt** |
 
 ## C. Thông tin lan chậm
 | # | Chiến lược | Nguồn | Cơ chế | Dữ liệu | Trạng thái |

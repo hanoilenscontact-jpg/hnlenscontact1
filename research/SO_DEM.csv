@@ -23,3 +23,10 @@ gio,ho,luat,ma_bam_luat,tham_so,ket_qua,ghi_chu
 2026-12-02T06:41:04,A8_ne_VN30,S0_ban_ma_bi_loai_VN30,03084bff59e79c8b,"{""so_bien_the"": 1}","{""kich_hoat"": 1}","ghep vao S0, du lieu <=2022"
 2026-12-02T07:28:14,C1_PEAD,SUE_FOS_decile10_60phien,080f6d872a56e589,"{""so_bien_the"": 1}","{""z"": 2.0}","su kien 2021-2022 (D1a), du lieu <=2022"
 2026-12-02T09:11:00,C1_PEAD,C1b_SUE_LNST_decile10_60phien,89b8ae29f938229d,"{""so_bien_the"": 1}","{""z"": 4.36}","bien the LNST, su kien 2018-2022, du lieu <=2022"
+2026-12-02T09:13:49,B1,B1_co_hoi,a0393323596135af,"{""so_bien_the"": 1}","{""z"": 0.25}",du lieu <=2022
+2026-12-02T09:14:01,B1,SUA_SO_chay_loi,a0393323596135af,"{""so_bien_the"": -1}",{},lan chay dau loi (VN-Index thieu 2009-2011) sau khi da ghi B1; chay lai se ghi lai -> tru 1
+2026-12-02T09:14:09,B1,B1_co_hoi,a0393323596135af,"{""so_bien_the"": 1}","{""z"": 0.25}",du lieu <=2022
+2026-12-02T09:14:15,B3,B3_thang_co_tuc,a0393323596135af,"{""so_bien_the"": 1}","{""z"": 1.11}",du lieu <=2022
+2026-12-02T09:14:42,B1,SUA_SO_chay_lai_loi_nmin,a0393323596135af,"{""so_bien_the"": -2}",{},"lan chay truoc dung nmin=5 cua engine (trai luat chot truoc) -> chay lai B1+B3, tru 2 de khong dem trung"
+2026-12-02T09:14:50,B1,B1_co_hoi,a0393323596135af,"{""so_bien_the"": 1}","{""z"": 1.65}",du lieu <=2022
+2026-12-02T09:14:56,B3,B3_thang_co_tuc,a0393323596135af,"{""so_bien_the"": 1}","{""z"": 1.68}",du lieu <=2022
