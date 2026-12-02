@@ -30,3 +30,4 @@ gio,ho,luat,ma_bam_luat,tham_so,ket_qua,ghi_chu
 2026-12-02T09:14:42,B1,SUA_SO_chay_lai_loi_nmin,a0393323596135af,"{""so_bien_the"": -2}",{},"lan chay truoc dung nmin=5 cua engine (trai luat chot truoc) -> chay lai B1+B3, tru 2 de khong dem trung"
 2026-12-02T09:14:50,B1,B1_co_hoi,a0393323596135af,"{""so_bien_the"": 1}","{""z"": 1.65}",du lieu <=2022
 2026-12-02T09:14:56,B3,B3_thang_co_tuc,a0393323596135af,"{""so_bien_the"": 1}","{""z"": 1.68}",du lieu <=2022
+2026-12-02T09:21:39,C1_PEAD,C1b_DE_THI_2023_nay,89b8ae29f938229d,"{""so_bien_the"": 0}","{""z"": 1.89}",mo de thi (khong tinh them lan thu)
