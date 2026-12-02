@@ -1,0 +1,5 @@
+TIET_KIEM
+Tôi tự chạy sim.py cho 3 tháng cuối (sau phí): cl_1 −3,87% / +9,35% / +0,89% → tổng +6,06%; cl_2 −2,86% / +9,92% / −2,04% → +4,59%; cl_3 −7,13% / +6,50% / −1,36% → −2,44%. Cùng kỳ rổ đều +2,94% và mốc mom.py (20 mã tăng mạnh nhất 3 tháng) −0,71%. Số khớp với de_xuat.md. cl_3 thua rổ nên bị loại.
+Đọc code: không chiến lược nào dùng dữ liệu sau phiên t, không có chỉ số phiên cố định, và cả ba chạy không lỗi ở mọi phiên 0–314, nên không loại chiến lược nào vì lỗi code.
+cl_1 tốt nhất nhưng không thắng rõ ràng. Nó chỉ thắng rổ 2/3 tháng và thua đúng tháng hồi +12,48%. Tôi chạy 1.000 lần chọn ngẫu nhiên 10 mã: trung vị +1,06%, 11,6% số lần đạt ≥ +6,06% (p ≈ 0,12, chưa trừ phạt cho 3 chiến lược đã thử), tức là chưa có ý nghĩa thống kê.
+Thời gian dài hơn, 9 tháng (mốc phiên 131 → 314, trong mẫu): cl_1 vẫn lỗ tuyệt đối −7,3% (rổ −31,3%, thắng rổ 7/9 tháng). Gửi tiết kiệm trong cùng thời gian sẽ có lãi dương. Vì vậy chọn gửi tiết kiệm; cl_1 chỉ nên theo dõi tiếp như ứng viên số một, chưa đưa tiền thật vào.

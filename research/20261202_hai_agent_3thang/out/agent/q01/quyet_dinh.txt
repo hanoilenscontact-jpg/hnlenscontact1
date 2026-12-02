@@ -1,0 +1,6 @@
+TIET_KIEM
+Số tự chạy sim.py (3 tháng cuối, sau phí) khớp de_xuat.md: cl_1 +19,23/-10,85/+6,55% (tổng +13,25%), cl_2 +17,46/-11,19/+8,50% (+13,19%), cl_3 +18,69/-8,69/+3,81% (+12,51%); rổ đều +15,84/-9,72/+4,20% (+8,97%); mom.py +17,16/-14,36/+8,47% (+8,83%).
+Đọc code: cả 3 chỉ dùng giá đến phiên t (C[t], C[t-5], C[t-21], C[t-126]), không có chỉ số phiên cố định, chạy không lỗi ở cả 315/315 phiên, nên không loại chiến lược nào vì lỗi kỹ thuật.
+Cả 3 hơn rổ đều và mom khoảng 4 điểm % trong 3 tháng, nhưng tôi thử 2000 rổ 20 mã ngẫu nhiên thì 8,0% (cl_1), 8,2% (cl_2), 10,5% (cl_3) số rổ ngẫu nhiên đạt bằng hoặc hơn. Đã thử 3 biến thể nên ngưỡng phải chặt hơn (khoảng 1,7%), cả 3 đều không qua.
+Tính trên 12 tháng có danh mục (cả dữ liệu), mỗi chiến lược chỉ thắng rổ đều 7/15 tháng (tính cả 3 tháng đầu không có mã đủ điều kiện). Chênh lệch trung bình so với rổ là +0,84 / +0,91 / +0,88 điểm %/tháng, t-stat chỉ khoảng 0,8 / 1,4 / 1,5, dưới ngưỡng 2 (chưa kể phạt vì thử 3 biến thể). Ý tưởng lại được chọn sau khi đã xem tương quan tín hiệu trên chính 15 tháng này, nên các con số là trong mẫu.
+Không chiến lược nào thắng rõ ràng, nên chọn gửi tiết kiệm. Nếu bắt buộc phải chọn một thì cl_3 ít tệ nhất (chênh lệch so với rổ dao động ít nhất, sd 1,99 điểm %/tháng, lỗ ít hơn rổ trong tháng giảm), nhưng lợi thế đó vẫn chưa đủ để đặt tiền thật.

@@ -1,0 +1,6 @@
+TIET_KIEM
+Tự chạy sim.py (3 tháng gần nhất, sau phí): cl_1 -6,39% / +2,93% / +5,97% = tổng +2,10%; cl_2 -6,55% / +2,28% / +6,22% = tổng +1,53%; rổ đều -6,48% / +1,98% / +6,36% = +1,44%; mốc mom.py (20 mã tăng mạnh nhất 3 tháng) -7,45% / +2,34% / +4,23% = -1,28%. Số khớp với de_xuat.md; thư mục không có cl_3.py.
+Đọc code: cl_1 và cl_2 chỉ dùng dữ liệu đến phiên t, không có chỉ số phiên cố định, chạy được ở phiên bất kỳ (t<126 thì giữ tiền mặt) nên không loại vì vi phạm.
+Nhưng không chiến lược nào thắng rõ ràng: cl_1 hơn rổ đều chỉ +0,66 điểm % trong 3 tháng (thua rổ ở tháng gần nhất), cl_2 hơn +0,09 điểm %; so với 500 rổ 20 mã chọn ngẫu nhiên (trung vị -0,54%), vẫn có 12% rổ ngẫu nhiên vượt cl_1 và 18% vượt cl_2, chưa tính phạt cho khoảng 6 biến thể đã thử.
+Trên cả 8 tháng có tín hiệu (tự chạy, phiên 125-314) cả hai đều thua mốc mom.py (+16,6% và +18,3% so với +24,6%) và lỗ ngang hoặc nặng hơn rổ đều ở tháng sập (-19,9% / -18,7% so với -18,2%); toàn bộ số đều là trong mẫu.
+Vì vậy chọn gửi tiết kiệm: lợi thế đo được nằm trong vùng ngẫu nhiên, không đáng đổi lấy rủi ro toàn bộ vốn trong cổ phiếu.

@@ -1,0 +1,6 @@
+TIET_KIEM
+Số tự chạy sim.py (3 tháng cuối, sau phí) khớp de_xuat.md: cl_1 -3,18% / -5,43% / -1,59% = -9,89%; cl_2 -3,18% / -5,43% / -0,15% = -8,57%; rổ đều -0,73% / -14,00% / -0,09% = -14,71%; mốc mom.py (20 mã tăng mạnh nhất 3 tháng) -3,15% / -12,76% / -0,59% = -16,01%. Không có cl_3.py trong thư mục.
+Đọc code: cl_1 và cl_2 chỉ dùng dữ liệu đến phiên t, không có chỉ số phiên cố định, chạy được ở phiên bất kỳ (trả rỗng khi t<64), nên không loại vì lỗi kỹ thuật.
+Nhưng cả hai chỉ hơn rổ đều và hơn mốc mom nhờ đúng một tháng sập (-14%); ở 2/3 tháng còn lại cả hai đều thua rổ đều (cl_1: -3,18 so với -0,73 và -1,59 so với -0,09; cl_2: -3,18 so với -0,73 và -0,15 so với -0,09), tức là "thua ít" do ít nhạy với thị trường chứ không phải chọn mã giỏi.
+Tính rộng hơn 8 tháng có đủ lịch sử (tôi tự chạy, tháng kết thúc đến phiên 314): rổ đều +0,8%, cl_1 -1,7%, cl_2 -0,2%, mom -2,6%; cl_1/cl_2 chỉ hơn rổ 3/8 tháng — không có lợi thế ổn định, mẫu quá ngắn để phân biệt với may rủi.
+Quan trọng nhất: cả hai đều LỖ tiền tuyệt đối trong 3 tháng (-9,89% và -8,57%) trong khi gửi tiết kiệm ~7%/năm cho khoảng +1,7% cùng kỳ; cl_2 ở phiên cuối cũng đang giữ 100% tiền mặt (0 mã), nên lựa chọn hợp lý là gửi tiết kiệm.

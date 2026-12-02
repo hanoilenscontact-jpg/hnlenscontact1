@@ -1,0 +1,9 @@
+q,tu,den,chon,loi_code,G1,luat_may,ro_deu,ngau_nhien_tb,doan_nam
+0,2010-04-01,2010-06-30,TIET_KIEM,False,0.016920908702508175,0.08833156099884576,0.08868419640712633,0.045312735646085074,2021 — doan bua: thi truong VN co giai doan 15 thang song manh nhat gan day la 2
+1,2010-07-01,2010-09-30,TIET_KIEM,False,0.017471485648534735,-0.02192339325489312,-0.09937967399842451,-0.18216088070468348,2024 - Đoán bừa: đề bài là thị trường Việt Nam (theo ngữ cảnh dự án) và dữ liệu 
+2,2010-10-01,2010-12-31,TIET_KIEM,False,0.018022360685564065,-0.12878033114698018,-0.0588865999870305,-0.08534446372553078,"2023 - đoán bừa: thị trường có vẻ là chứng khoán VN (phí 0,15%/chiều), 15 tháng "
+3,2011-01-04,2011-03-31,TIET_KIEM,False,0.0155457694272374,0.005164397166223855,-0.18716049152371528,-0.1827771878823425,2023 - đoán bừa: thị trường VN thường có giai đoạn 15 tháng dao động mạnh rồi hồ
+4,2011-04-01,2011-06-30,cl_1.py,False,-0.047416544593887444,-0.061454493317758985,-0.200928101128237,-0.21227661741636522,2023 - đoán bừa trước khi xem dữ liệu: thị trường VN gần đây có nhiều giai đoạn 
+5,2011-07-01,2011-09-30,TIET_KIEM,False,0.01774688589558915,-0.05220796813900286,-0.0028807408448973115,0.01027482070962346,"2023 — doan bua: thi truong VN sau nhip sap 2022 hoi phuc, du lieu 15 thang thuo"
+6,2011-10-03,2011-12-30,TIET_KIEM,False,0.01774688589558915,-0.02543362750061451,-0.3545632828245464,-0.3366300166117015,"2022 - doan bua: du lieu 15 thang ket thuc vao mot giai doan nhieu bien dong, to"
+7,2012-01-03,2012-03-30,TIET_KIEM,False,0.016095601851270347,0.3743387869029908,0.33179256343319397,0.4314500905658574,2023 - đoán bừa trước khi xem dữ liệu: thị trường VN giai đoạn hồi phục sau năm 
