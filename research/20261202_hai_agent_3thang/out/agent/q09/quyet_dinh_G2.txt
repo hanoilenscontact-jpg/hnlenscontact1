@@ -1,0 +1,6 @@
+TIET_KIEM
+xu_huong.txt = GIAM nen duoc phep chon TIET_KIEM; ca 3 chien luoc hop le (khong nhin sau phien t vi sim.py cat du lieu, khong chi so phien co dinh, chay duoc o moi phien thu t=0..314) va so toi tu chay khop de_xuat.md.
+3 thang cuoi (toi tu chay, sau phi): cl_1 +13.32% / -3.82% / -3.67% (tong +4.99%), cl_2 +11.52% / -5.69% / -4.75% (+0.18%), cl_3 +10.40% / -5.84% / -4.09% (-0.29%); ro deu +19.31% / -11.27% / -6.64% (-1.17%); moc 20 ma tang manh nhat 3 thang -17.12% — ca 3 thang ro deu va moc nay nhung chi nho giam it hon.
+Trong 12 thang (toi tu chay), o ca 7/7 thang ro deu giam, ca 3 chien luoc deu LO tien tuyet doi (cl_1 tu -2.5% den -12.6% moi thang), tuc chung chi giam lo chu khong sinh lai khi thi truong giam, trong khi tiet kiem van duong.
+Ngoai ra so cua nha phan tich la trong mau (chon tin hieu sau khi xem chinh 3 thang cham diem, 3 bien the, chua walk-forward), cl_1 chi thang ro 6/12 thang — chua du bang chung de bo tien vao luc tin hieu xu huong dang la GIAM.
+Neu xu_huong chuyen sang KHONG_GIAM, ung vien dau tien la cl_1 (tong 3 thang +4.99%, 12 thang +15.4% so ro +3.8%, nhung van la so trong mau).

@@ -1,0 +1,5 @@
+cl_2.py
+Tự chạy sim.py (3 tháng cuối, sau phí; số khớp de_xuat.md): cl_2 -0,12% / -5,03% / +18,97%, tổng +12,84%; rổ đều -1,45% / -4,15% / +15,34%, tổng +8,94%; mốc 20 mã tăng mạnh nhất 3 tháng (mom.py) tổng +7,14%; cl_1 tổng +7,69%; cl_3 tổng +7,63%.
+Bước 3: cả 3 chiến lược chỉ dùng dữ liệu đến phiên t (sim.py cắt sẵn, code chỉ lấy lát cắt đến t+1), không có chỉ số phiên cố định, chạy không lỗi ở cả 315/315 phiên, nên không loại chiến lược nào. xu_huong.txt = KHONG_GIAM (tôi kiểm lại: rổ đều trên trung bình 100 phiên 5,8%, lãi 63 phiên +13,5%), nên phải chọn một chiến lược.
+cl_2 là chiến lược duy nhất thắng cả rổ đều (+3,9 điểm %) lẫn mốc mom (+5,7 điểm %) trong 3 tháng chấm, và có chênh lệch so với rổ đều theo từng tháng ổn định nhất trên toàn 14 tháng (-1,6 đến +3,6 điểm %, thắng 8/14 tháng), trong khi cl_1 (-5,5 đến +6,6) và cl_3 (-6,4 đến +9,1) dao động mạnh hơn nhiều.
+Lưu ý: mọi số trên là TRONG MẪU (chiến lược được viết sau khi nhìn cả 15 tháng, kể cả 3 tháng chấm, 3 biến thể), rổ chỉ 32–63 mã nên 20 mã gần nửa rổ; mức thắng nhỏ có thể là nhiễu, cần theo dõi ngoài mẫu.

@@ -1,0 +1,6 @@
+cl_3.py
+Tự chạy sim.py (3 tháng cuối, sau phí): cl_1 +19,23%/-10,85%/+6,55% = +13,25%; cl_2 +17,46%/-11,19%/+8,50% = +13,19%; cl_3 +18,69%/-8,69%/+3,81% = +12,51%; rổ đều +15,84%/-9,72%/+4,20% = +8,97%; mom.py (20 mã tăng mạnh nhất 63 phiên) +17,16%/-14,36%/+8,47% = +8,83% — khớp đúng số trong de_xuat.md.
+Kiểm tra code: cả 3 chỉ dùng dữ liệu đến phiên t (gọi với dữ liệu đầy đủ cho kết quả giống hệt dữ liệu đã cắt ở mọi phiên thử), không có chỉ số phiên cố định (126/63/21/5 chỉ là độ dài nhìn lùi), chạy không lỗi ở mọi phiên 0–314 → cả 3 hợp lệ.
+xu_huong.txt = KHONG_GIAM nên phải chọn một chiến lược; cả 3 đều hơn rổ đều (~+3,5–4,3 điểm %) và hơn mom.py trong 3 tháng cuối, chênh lệch giữa chúng nhỏ.
+Chọn cl_3 vì là bản duy nhất lỗ ít hơn rổ ở tháng giảm (-8,69% so với -9,72%) và, khi tôi tự chạy thêm 6 tháng trước đó cùng luật, chỉ cl_3 hơn rổ (-8,13% so với rổ -10,45%; cl_1 -12,24%, cl_2 -10,47%), tức ít phụ thuộc vào việc thị trường tăng hơn.
+Lưu ý: chỉ 9 tháng, đã thử 3 biến thể, phần chênh chưa có ý nghĩa thống kê — kỳ vọng hơn rổ đều ở mức nhỏ hoặc không hơn.

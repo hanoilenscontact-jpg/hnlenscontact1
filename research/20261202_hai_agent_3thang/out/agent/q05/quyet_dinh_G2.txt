@@ -1,0 +1,6 @@
+TIET_KIEM
+Số tự chạy python3 sim.py, 3 tháng cuối dữ liệu, sau phí: cl_1 -3,66% / -13,36% / +5,27% (tổng -12,13%); cl_2 và cl_3 0,00% cả 3 tháng (đứng ngoài, giữ tiền mặt); rổ đều -7,73% / -17,90% / +5,99% (tổng -19,71%); mốc 20 mã động lượng 3 tháng (mom.py) -7,07% / -13,64% / +4,47% (tổng -16,16%) — khớp de_xuat.md; xu_huong.txt = GIAM, tự kiểm lại đúng (phiên cuối rổ 55,66 < TB 100 phiên 65,59 và lãi 63 phiên của rổ -20,6%).
+Đọc code: cả 3 chiến lược chỉ dùng cửa sổ tương đối quanh t (t-63, t-60, t-126, TB 60 phiên của rổ), không nhìn sau phiên t, không có chỉ số phiên cố định, chạy được ở phiên bất kỳ (t<63 trả rỗng) — không chiến lược nào bị loại.
+cl_1 hơn rổ đều và mom.py chỉ vì lỗ ít hơn (vẫn -12,13% trong 3 tháng) và thua rổ ở tháng hồi cuối (+5,27% so với +5,99%); đây là 3 tháng của một chu kỳ giảm duy nhất, không có walk-forward, nên không đủ tin nó sẽ có lãi dương trong 1–3 tháng tới.
+cl_2 và cl_3 "thắng" chỉ vì giữ tiền mặt 0% lãi, và ở phiên cuối vẫn báo tiền mặt (rổ 55,66 < TB 60 phiên 60,46); bộ lọc xu hướng được đặt sau khi xem dữ liệu và theo de_xuat.md (số trong mẫu, tôi chưa tự chạy lại) đã dính 2 lần mua lại vào nhịp hồi giả.
+Vì xu hướng là GIAM, luật cho phép TIET_KIEM: gửi tiết kiệm (~7%/năm) chắc chắn hơn tiền mặt 0% và hơn cl_1 đang lỗ; xét lại khi rổ đều vượt lại TB 60/100 phiên và có kiểm chứng walk-forward.

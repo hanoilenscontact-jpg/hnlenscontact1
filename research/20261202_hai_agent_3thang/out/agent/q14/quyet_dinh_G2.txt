@@ -1,0 +1,6 @@
+cl_1.py
+Số tự chạy sim.py (3 tháng cuối, sau phí 0,15%/chiều, khớp đúng de_xuat.md): cl_1 +1,80/+0,65/+8,67% = +11,34%; cl_2 +0,54/+1,77/+8,85% = +11,38%; cl_3 +3,99/-0,46/+8,84% = +12,66%; mốc mom.py (20 mã tăng mạnh nhất 63 phiên) +0,06/+1,88/+7,67% = +9,77%; rổ đều -4,24/-2,05/+7,02% = +0,37%.
+Cả 3 chiến lược đều hợp lệ: chỉ dùng C[:t+1] (đưa dữ liệu đầy đủ hay đã cắt đều cho cùng kết quả ở mọi phiên cuối tháng), không có chỉ số phiên cố định, chạy không lỗi ở cả 315 phiên.
+Tổng 3 tháng ba chiến lược chênh nhau chưa tới 1,5 điểm %, chỉ là nhiễu, nên tôi chọn theo độ ổn định: chạy lại toàn bộ 15 tháng giữ (cùng sim.py), cl_1 thắng rổ đều 13/15 tháng (cl_2 11/15, cl_3 10/15, mom 10/15), tổng +24,0% so với rổ đều -2,2% (cl_3 +27,6%, cl_2 +10,7%, mom +31,3% nhưng 3 tháng đầu mom đứng ngoài vì thiếu 63 phiên).
+cl_1 cũng là chiến lược đơn giản nhất (một tín hiệu, không ghép trọng số), trong khi cl_3 ghép 3 tín hiệu chọn sau khi xem dữ liệu nên dễ bị khớp quá mức hơn; cl_2 thua rổ đều 4/15 tháng và có tháng -8,9% khi rổ đi ngang.
+Lưu ý: mọi số trên đều "trong mẫu" (15 tháng, tín hiệu được chọn sau khi xem bảng IC), không có walk-forward; rủi ro chính là một nhịp hồi phục chữ V sau giảm sâu, khi đó cl_1 thường thua rổ đều.

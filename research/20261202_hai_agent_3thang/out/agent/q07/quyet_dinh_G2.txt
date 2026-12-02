@@ -1,0 +1,6 @@
+TIET_KIEM
+xu_huong.txt = GIAM, và tôi tự kiểm lại: rổ đều 43,26 so với trung bình 100 phiên 56,58, lãi 63 phiên của rổ là -28,6%. Luật cho phép chọn TIET_KIEM.
+Tự chạy sim.py, 3 tháng cuối (tháng 13–15), sau phí: cl_1 -2,19% / -7,24% / -3,77%, cộng dồn -12,70%; cl_2 -4,52% / -6,40% / -6,18%, cộng dồn -16,15%; cl_3 -2,19% / -0,15% / 0,00%, cộng dồn -2,34%. Rổ đều -2,34% / -17,48% / -13,88%, cộng dồn -30,59%. Mốc mom.py (20 mã tăng mạnh nhất 3 tháng) -36,33%. Số tôi chạy khớp với de_xuat.md.
+Đọc code: cả 3 chiến lược hợp lệ. Không dùng dữ liệu sau phiên t, không có chỉ số phiên cố định, và chạy không lỗi ở cả 315 phiên.
+Lý do chọn TIET_KIEM: cả 3 chiến lược chỉ lỗ ít hơn rổ chứ không có tháng nào trong 3 tháng cuối có lãi tuyệt đối. Tính tháng 3–15 (13 tháng), cl_1 lỗ -25,9%, cl_2 -30,2%, cl_3 -10,1%, đều thua gửi tiết kiệm. Mọi số đều trong mẫu: nhà phân tích chọn hướng phòng thủ sau khi đã xem cả 15 tháng, nên không có bằng chứng ngoài mẫu.
+Ở phiên cuối, cl_3 (chiến lược tốt nhất) cũng đang trả danh sách rỗng, tức là đứng ngoài giữ tiền mặt lãi 0%. Gửi tiết kiệm làm đúng điều đó nhưng có lãi. Rủi ro của lựa chọn này là bỏ lỡ một nhịp hồi mạnh như tháng 9 (+6,0%) và tháng 11 (+12,5%).

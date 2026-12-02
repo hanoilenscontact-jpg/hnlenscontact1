@@ -1,0 +1,6 @@
+cl_1.py
+Số tự chạy sim.py (3 tháng cuối dữ liệu, sau phí): cl_1 -3,87% / +9,35% / +0,89% -> tổng +6,06%; cl_2 -2,86% / +9,92% / -2,04% -> +4,59%; cl_3 -7,13% / +6,50% / -1,36% -> -2,44%; rổ đều -6,55% / +12,48% / -2,06% -> +2,94% (không phí); mom.py -6,20% / +9,99% / -3,77% -> -0,71%. Số khớp với de_xuat.md.
+Đọc code: cả ba chỉ dùng dữ liệu đến phiên t (cắt [:t+1]), không có chỉ số phiên cố định, chạy được ở phiên bất kỳ (trả rỗng khi chưa đủ lịch sử) -> không loại chiến lược nào.
+xu_huong.txt = KHONG_GIAM (tự kiểm: rổ đều 52,39 > trung bình 100 phiên 51,13; lãi 63 phiên +5,1%) nên bắt buộc chọn một chiến lược, không được TIET_KIEM.
+Chọn cl_1 vì tổng 3 tháng cao nhất, thắng rổ đều 2/3 tháng và thắng mom.py cả 3 tháng, đồng thời dựa trên yếu tố (ít biến động) là yếu tố duy nhất còn dương trong 3 tháng cuối; cl_3 thua cả rổ đều lẫn mom.py nên bị loại khỏi lựa chọn.
+Cảnh báo: chỉ 3 tháng, +6,06% chỉ ngang top 10% chọn ngẫu nhiên (theo de_xuat.md, tôi chưa tự chạy phần ngẫu nhiên) -> chưa có ý nghĩa thống kê; nếu thị trường bật tăng mạnh, chiến lược phòng thủ này sẽ thua rổ đều như tháng +12,48%.

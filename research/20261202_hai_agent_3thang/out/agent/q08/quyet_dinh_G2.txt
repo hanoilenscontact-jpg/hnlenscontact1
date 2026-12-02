@@ -1,0 +1,5 @@
+cl_1.py
+xu_huong.txt = KHONG_GIAM va ca 3 chien luoc deu hop le (chi dung du lieu den phien t, khong co chi so phien co dinh, chay duoc o moi phien thu 0..314), nen bat buoc chon mot.
+So tu chay sim.py (3 thang cuoi, sau phi, TRONG MAU): cl_1 +11.01% / +22.38% / +7.68% = +46.29%; cl_2 +8.85% / +22.40% / +1.19% = +34.82%; cl_3 +8.43% / +21.69% / +9.10% = +43.95%; ro deu +10.60% / +21.60% / +9.25% = +46.93%; moc 20 ma tang manh nhat 3 thang +9.66% / +17.18% / +6.95% = +37.43%. Khop so trong de_xuat.md.
+cl_1 gan ro deu nhat (thua 0.6 diem), thang ro 2/3 thang va thang moc da tang ca 3 thang, chi dung 1 tham so (63 phien) nen it nguy co khop qua muc hon cl_3 (3 yeu to); cl_2 thua ro 12 diem va sut manh thang cuoi.
+Luu y: khong chien luoc nao thang ro deu cong don 3 thang, day la so trong mau 3 thang voi 25-97 ma du dieu kien, nen chua co bang chung cl_1 se thang ro trong cac thang toi; can kiem tra walk-forward truoc khi tang ty trong.

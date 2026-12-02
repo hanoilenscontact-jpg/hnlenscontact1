@@ -1,0 +1,5 @@
+TIET_KIEM
+Tự chạy sim.py 3 tháng cuối (khớp de_xuat.md): cl_1 -4,60%/-7,80%/-15,19% = -25,41%; cl_2 +1,32%/-5,00%/-6,29% = -9,80%; cl_3 +0,00%/-7,77%/-0,15% = -7,91%; rổ đều -1,58%/-9,68%/-9,18% = -19,26%; mốc 20 mã tăng mạnh nhất 3 tháng (mom.py) -0,13%/-6,82%/-5,81% = -12,34%. cl_1 thua cả rổ đều lẫn mốc; cl_2 và cl_3 thắng cả hai nhưng vẫn lỗ tuyệt đối.
+Đọc code và chạy thử select ở mọi phiên 0–314: cả 3 chiến lược không dùng dữ liệu sau t, không có chỉ số phiên cố định, không lỗi ở phiên nào → đều hợp lệ (cl_3 cần cl_1.py nằm cùng thư mục).
+Mở rộng 12 tháng (phiên 64–314, tôi tự chạy): cl_1 -28,8%, cl_2 -23,0%, cl_3 -5,4%, mom -36,5%, rổ đều -18,6% — không chiến lược nào có lãi tuyệt đối, và mọi con số đều trong mẫu (ý tưởng chọn từ chính giai đoạn này, chỉ 12 tháng, không có walk-forward) nên không đủ bằng chứng để tin sẽ tiếp tục thắng.
+xu_huong.txt = GIAM nên được phép chọn TIET_KIEM; ngay cả ứng viên tốt nhất cl_3 ở phiên cuối (314) cũng đang trả danh sách rỗng, tức cầm tiền mặt không lãi — gửi tiết kiệm trội hơn cl_3 cho tháng tới và trội hơn mọi chiến lược còn lại về rủi ro.

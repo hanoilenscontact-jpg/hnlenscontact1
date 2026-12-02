@@ -1,0 +1,5 @@
+cl_1.py
+Số tự chạy sim.py (3 tháng cuối dữ liệu, sau phí 0,15%/chiều), khớp đúng de_xuat.md: cl_1 +3,76% / +17,88% / −2,16% (tổng +19,67%); cl_3 +1,84% / +16,66% / −1,78% (tổng +16,70%); cl_2 +0,41% / +14,14% / −1,64% (tổng +12,72%); rổ đều +2,24% / +11,34% / +0,97% (tổng +14,93%); mốc 20 mã tăng mạnh nhất 3 tháng (mom.py) +2,06% / +13,30% / −1,94% (tổng +13,40%).
+Đọc code và thử: cả 3 chiến lược chỉ dùng dữ liệu đến phiên t (đưa thêm dữ liệu tương lai vào cho ra danh sách y hệt ở mọi phiên thử), không có chỉ số phiên cố định, chạy không lỗi ở cả 315 phiên → không chiến lược nào bị loại; xu_huong.txt = KHONG_GIAM nên bắt buộc chọn một chiến lược.
+Chọn cl_1 vì đây là chiến lược duy nhất thắng rổ đều ở 2/3 tháng (cl_3 chỉ 1/3, cl_2 1/3) và thắng mốc mom.py ở 2/3 tháng, tổng 3 tháng cao nhất; cl_2 thua cả rổ đều lẫn mốc nên bị gạt.
+Cảnh báo: mọi số trên là TRONG MẪU (chiến lược được dựng sau khi soi chính 3 tháng này, 3 biến thể + 8 yếu tố đã soi), mức thắng của cl_1 gần như đến từ một tháng (tháng −2) và tháng cuối cả 3 đều thua rổ đều → bằng chứng yếu, nên dùng tỷ trọng nhỏ và kiểm lại trên dữ liệu mới.

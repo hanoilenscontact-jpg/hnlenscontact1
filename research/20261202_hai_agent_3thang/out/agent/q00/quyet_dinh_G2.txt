@@ -1,0 +1,5 @@
+cl_1.py
+Tôi tự chạy sim.py (3 tháng cuối, sau phí), số khớp de_xuat.md: cl_1 -6,39% / +2,93% / +5,97%, tổng +2,10%; cl_2 -6,55% / +2,28% / +6,22%, tổng +1,53%; rổ đều -6,48% / +1,98% / +6,36%, tổng +1,44%; mốc mom.py (20 mã tăng mạnh nhất 63 phiên) -7,45% / +2,34% / +4,23%, tổng -1,28%.
+Đọc code: cả cl_1 và cl_2 chỉ dùng dữ liệu đến phiên t (các cửa sổ C[t-60..t], C[t-126], C[t-21]), không có chỉ số phiên cố định (chỉ là độ dài lùi tương đối), và chạy không lỗi ở mọi phiên 0–314 (trả danh sách rỗng khi t<126) — cả hai hợp lệ; không có cl_3.py.
+xu_huong.txt là KHONG_GIAM nên phải chọn một chiến lược; cl_1 có tổng 3 tháng cao nhất (+2,10% so với +1,53% của cl_2, +1,44% rổ đều, -1,28% mom), thắng rổ đều 2/3 tháng, và có lọc xu hướng (trên MA50, MA50 dốc lên) cùng chia cho độ biến động nên ít phụ thuộc vào một cú bật ngắn hơn cl_2.
+Cảnh báo: mức hơn rổ đều chỉ +0,66 điểm % trong 3 tháng, số đo trong mẫu, nằm trong vùng ngẫu nhiên — không đủ chứng minh cl_1 sẽ tiếp tục thắng.
