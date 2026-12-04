@@ -1,0 +1,324 @@
+[0:00] Let me ask you something and answer honestly.
+[0:02] Have you ever taken a trade where everything looked right?
+[0:06] The setup was clean?
+[0:07] The crossover was perfect?
+[0:09] And yet, the market stopped you out like it knew exactly what you were about to do?
+[0:14] Not once.
+[0:15] Not twice.
+[0:17] But so many times that you stopped getting angry and started feeling tired.
+[0:21] Here's the part nobody talks about.
+[0:23] It's not the big losses that mess traders up.
+[0:26] It's the small ones.
+[0:28] The ones that look harmless.
+[0:30] Ten dollars.
+[0:31] Twenty dollars.
+[0:32] Fifty dollars.
+[0:34] Losses small enough that you don't panic.
+[0:36] But frequent enough that your account slowly bleeds.
+[0:39] And every single time, the chart does something cruel.
+[0:43] You enter the trade.
+[0:44] The market moves against you just enough to hit your stop.
+[0:48] You're out.
+[0:49] Then, and this is the part that hurts the most,
+[0:52] price turns around and moves exactly where you predicted.
+[0:55] Not close.
+[0:56] Not almost.
+[0:57] Exactly.
+[0:58] So now you're left with two thoughts fighting in your head.
+[1:02] One says, my analysis was right.
+[1:04] The other says, then why am I still losing money?
+[1:08] That's when the real damage starts.
+[1:10] You stop trusting the strategy.
+[1:12] Then you stop trusting the indicator.
+[1:14] Then you stop trusting yourself.
+[1:16] You change timeframes.
+[1:18] You add indicators.
+[1:19] You remove indicators.
+[1:21] You chase entries because you're scared of missing the next move.
+[1:24] And slowly, without realizing it,
+[1:27] you turn from a trader into a button clicker.
+[1:29] Click, hope, lose, repeat.
+[1:32] At some point, you start believing the market is rigged,
+[1:35] that it's designed to take retail traders money,
+[1:38] that stop losses are hunted on purpose.
+[1:40] But here's the uncomfortable truth.
+[1:42] The market isn't hunting you.
+[1:44] It's reacting to something you're not seeing.
+[1:46] Because while you're waiting for confirmation that shows up
+[1:49] after the move has already started,
+[1:51] professional traders are watching something else.
+[1:54] Something quieter.
+[1:55] Something earlier.
+[1:56] Something that tells them whether a move has real intent behind it.
+[2:00] Or if it's just another fake push designed to trap impatient traders.
+[2:05] And no, this isn't a paid indicator.
+[2:07] It's not a secret algorithm.
+[2:09] It's not something locked behind a course.
+[2:12] It's been sitting in your platform this entire time.
+[2:15] Ignored, misunderstood, skipped over.
+[2:18] When I finally understood what it was actually measuring,
+[2:22] two things happened.
+[2:23] First, my losing trades stopped feeling random.
+[2:26] Second, I stopped entering trades right before they failed.
+[2:30] Not because I became smarter,
+[2:32] but because I stopped entering at the worst possible moment.
+[2:36] If you keep trading crossovers the same way you are right now,
+[2:40] you'll keep getting the same results.
+[2:42] But if you understand what I'm about to show you next,
+[2:45] you'll finally see why some crossovers explode.
+[2:49] And others die the moment you enter.
+[2:52] Let's break it down.
+[2:54] So here's what we're covering today.
+[2:56] First, I'm going to explain why EMA crossovers fail most traders
+[3:01] and how professionals think about them differently.
+[3:04] Then I'm going to reveal the confirmation tool I've been teasing
+[3:07] and break down what it actually measures in terms you can visualize.
+[3:11] After that, I'll give you the exact rules for entries and exits.
+[3:15] Walk you through two real trade setups
+[3:17] and show you how to avoid the mistakes that kill accounts.
+[3:21] Before we go further,
+[3:22] if this type of content helps you, hit that like button.
+[3:25] It pushes this video to more traders who need it.
+[3:28] And if you're serious about leveling up,
+[3:30] subscribe and turn on notifications.
+[3:33] I release breakdowns like this every week.
+[3:36] Now let's get into it.
+[3:37] So let's talk about why crossovers betray you.
+[3:40] The EMA 10 and EMA 20 are solid tools.
+[3:45] The EMA 10 tracks short-term momentum.
+[3:48] It's fast. It reacts immediately to price changes.
+[3:52] The EMA 20 is smoother.
+[3:54] It represents the broader short-to-medium term trend.
+[3:58] When the EMA 10 crosses above the EMA 20,
+[4:02] it signals that recent momentum is accelerating upward.
+[4:06] That's bullish.
+[4:07] When it crosses below, momentum is shifting down.
+[4:10] That's bearish.
+[4:12] On paper, this makes perfect sense.
+[4:15] And it does work.
+[4:16] But here's the trap.
+[4:17] A crossover tells you what already happened.
+[4:20] It doesn't tell you if the momentum is strong enough to continue.
+[4:24] It doesn't tell you if big players are involved,
+[4:26] or if it's just a temporary spike caused by low volume,
+[4:29] or a news headline that fades in five minutes.
+[4:32] Let me put it this way.
+[4:34] Imagine you're watching someone start running.
+[4:37] They take three fast steps.
+[4:39] Does that mean they're about to sprint a marathon?
+[4:41] Or are they just running to catch a bus and they'll stop in 10 seconds?
+[4:46] The crossover is those three fast steps.
+[4:48] It shows movement, but it doesn't show you stamina.
+[4:52] It doesn't show you commitment.
+[4:53] And in trading, commitment is everything.
+[4:56] You need to know if the momentum behind that crossover has strength,
+[5:00] if it has follow-through, if institutional traders
+[5:03] and smart money are actually participating,
+[5:06] or if you're just riding a retail fakeout.
+[5:08] This is where most traders make a fatal mistake.
+[5:11] They see the cross and they enter immediately.
+[5:14] They don't wait.
+[5:15] They don't confirm.
+[5:17] They just pull the trigger because they're afraid of missing the move.
+[5:20] And that fear costs the money over and over again.
+[5:24] Professional traders don't do that.
+[5:26] They wait.
+[5:27] They confirm.
+[5:28] They measure the strength of the move before risking capital.
+[5:31] And the tool they use to measure that strength?
+[5:34] It's called the Commodity Channel Index, CCI.
+[5:37] Now, don't let the name scare you.
+[5:40] This isn't some advanced quantum physics indicator.
+[5:42] It's simple.
+[5:43] It's visual.
+[5:44] And once you understand what it measures,
+[5:46] you'll never trade a crossover without it again.
+[5:49] All right.
+[5:50] So what exactly is CCI?
+[5:53] The Commodity Channel Index was designed to measure
+[5:56] how far the current price has moved away
+[5:58] from its average price over a certain period.
+[6:01] Think of it like this.
+[6:02] Imagine you're tracking the temperature outside.
+[6:05] Most days, it's around 70 degrees.
+[6:08] That's the average.
+[6:09] But some days, it jumps to 85.
+[6:12] And some days, it drops to 55.
+[6:14] CCI measures those deviations.
+[6:17] It tells you when price is stretching
+[6:19] beyond its normal behavior.
+[6:21] Here's how it shows up on your chart.
+[6:23] CCI oscillates around a zero line.
+[6:26] When it's at zero, price is trading right near its average.
+[6:30] Nothing unusual.
+[6:31] When CCI moves above zero,
+[6:34] price is climbing above its average,
+[6:36] which signals bullish momentum is building.
+[6:38] When it spikes above plus 100,
+[6:41] price is significantly above average.
+[6:43] That's strong bullish momentum.
+[6:45] On the flip side, when CCI drops below zero,
+[6:49] bearish momentum is building.
+[6:51] And when it falls below minus 100,
+[6:53] that's strong bearish pressure.
+[6:55] Now here's the key insight that changes everything.
+[6:58] If you skip this part, the strategy will fail.
+[7:02] CCI often crosses above zero
+[7:04] before the EMA crossover happens.
+[7:06] Read that again, before.
+[7:08] This is your early warning system.
+[7:10] It's telling you momentum is shifting
+[7:12] before the crossover confirms it.
+[7:14] While retail traders are waiting for the EMAs to cross,
+[7:18] professionals are already watching CCI build momentum.
+[7:21] They're preparing.
+[7:22] They're sizing up the trade.
+[7:24] And when the crossover finally happens,
+[7:26] they enter with confidence
+[7:27] because they've already seen the confirmation.
+[7:30] This is the edge.
+[7:32] This is what separates beginners from professionals.
+[7:35] You're not guessing.
+[7:36] You're not hoping.
+[7:37] You're watching momentum build in real time.
+[7:40] And you're only entering when both signals align.
+[7:43] So let me be very clear.
+[7:45] From this point forward,
+[7:46] you never trade an EMA crossover without checking CCI.
+[7:51] If CCI hasn't confirmed the move,
+[7:53] you don't take the trade.
+[7:56] All right, now let's get practical.
+[7:58] I'm going to walk you through exactly
+[8:00] how to add these indicators to your chart.
+[8:02] This is simple, but I want to make sure
+[8:04] there's zero confusion, adding the CCI indicator.
+[8:08] First, open Trading View.
+[8:10] At the top of your chart,
+[8:12] you'll see a button that says Indicators.
+[8:14] Click on it.
+[8:15] A search bar will appear.
+[8:17] Type in CCI,
+[8:19] and you'll see Commodity Channel Index pop up.
+[8:22] Click on it to add it to your chart.
+[8:24] Now, here's something very important.
+[8:27] When you add CCI,
+[8:29] Trading View automatically enables
+[8:31] a secondary line called the SMA line,
+[8:34] or Signal Line.
+[8:36] This is an extra smoothing line
+[8:37] that shows up on the CCI indicator by default.
+[8:41] We are not using that line in this strategy.
+[8:44] It adds unnecessary noise,
+[8:46] especially for beginners.
+[8:48] We only care about the main CCI line
+[8:50] and the zero level.
+[8:51] So here's what you need to do.
+[8:53] Click on the CCI indicator
+[8:55] at the top of your chart,
+[8:56] where it says CCI 20.
+[8:59] Click on the gear icon or Settings.
+[9:02] This opens the indicator settings.
+[9:04] Now go to the tab that says Input.
+[9:06] In the Input tab, by default,
+[9:09] Trading View sets the CCI length to 20.
+[9:12] That's perfect.
+[9:13] Leave it at 20.
+[9:14] Don't change it.
+[9:15] One of them is the SMA line or Signal Line.
+[9:19] It's usually checked by default.
+[9:21] Uncheck it.
+[9:22] Turn it off completely.
+[9:24] We don't want to see it.
+[9:25] We don't analyze it.
+[9:26] We don't use it.
+[9:28] Keep only the main CCI line visible.
+[9:30] That's the only line we're watching.
+[9:32] Everything else is off.
+[9:34] Now your CCI indicator is clean and simple.
+[9:37] Just one line oscillating around zero.
+[9:40] Next, let's add the moving averages to the price chart.
+[9:43] Go back to indicators at the top.
+[9:45] In the search bar, type EMA or Exponential Moving Average.
+[9:50] You'll see it in the list.
+[9:51] Now click on EMA two times.
+[9:54] First click.
+[9:55] EMA applies.
+[9:56] Second click.
+[9:57] Another EMA applies.
+[9:59] Now you have two EMAs on the chart.
+[10:02] Now we'll set them up one by one.
+[10:04] Click on the first EMA settings.
+[10:06] Set the length to 20.
+[10:08] Source stays close.
+[10:09] Change the color to orange.
+[10:11] Click OK.
+[10:12] Now click on the second EMA settings.
+[10:15] Set the length to 10.
+[10:17] Source stays close.
+[10:18] Change the color to green.
+[10:20] Click OK.
+[10:21] Now you have two Exponential Moving Averages correctly set.
+[10:25] EMA 10 fast moving, shown in green.
+[10:28] EMA 20 slower and smoother, shown in orange.
+[10:32] That's it.
+[10:33] Your chart is now set up properly.
+[10:35] All right, let's lay out the rules.
+[10:38] This is where clarity beats confusion.
+[10:40] For a buy trade, step one.
+[10:43] Wait for the EMA 10 to cross above the EMA 20.
+[10:47] This signals bullish short-term momentum.
+[10:50] Step two.
+[10:52] Check CCI.
+[10:53] It must be above zero at the time of the crossover.
+[10:56] Or it must have crossed above zero shortly before.
+[11:00] This confirms the momentum has strength.
+[11:03] Step three.
+[11:04] Enter the trade only when both conditions are present.
+[11:07] You can enter on the close of the confirmation candle.
+[11:10] Or if you want a better entry,
+[11:12] wait for price to pull back slightly to the EMA 10
+[11:16] and enter there.
+[11:17] Step four.
+[11:18] Place your stop-loss below the most recent swing low
+[11:21] or just below the EMA 20,
+[11:24] depending on your risk tolerance and the volatility of the pair.
+[11:28] Step five.
+[11:29] Set your take profit at least one and a half
+[11:32] to two times the distance of your stop-loss.
+[11:35] If you're risking 20 pips, target at least 30 to 40 pips.
+[11:39] Always aim for positive risk to reward.
+[11:43] For a sell trade, step one.
+[11:45] EMA 10 crosses below the EMA 20.
+[11:49] Bearish momentum signal.
+[11:50] Step two.
+[11:52] CCI must be below zero at the time of the crossover
+[11:55] or shortly before.
+[11:56] This confirms bearish strength.
+[11:59] Step three.
+[12:00] Enter when both align.
+[12:01] Step four.
+[12:02] Stop-loss above the recent swing high or above the EMA 20.
+[12:06] Step five.
+[12:08] Target at least 1.5 to two times your risk.
+[12:11] That's the system.
+[12:12] It's simple.
+[12:13] It's repeatable.
+[12:14] And it works when you follow it without emotion.
+[12:17] Now, what time frame should you use?
+[12:20] This strategy performs best on the 15-minute,
+[12:23] one-hour, and four-hour charts.
+[12:25] If you're newer to trading, start with the one-hour.
+[12:28] It gives you time to think.
+[12:30] You're not scrambling every two minutes.
+[12:32] The signals are cleaner.
+[12:34] The five-minute chart works too,
+[12:36] but it's faster and noisier.
+[12:38] You'll see more setups,
+[12:39] but you'll also see more fakeouts.
+[12:42] If you're still building consistency,
+[12:44] avoid the one-minute chart completely.
+[12:46] It's a graveyard for beginners.
+[12:49] Stick to higher time frames.
+[12:50] Build your edge.
+[12:52] Then, if you want, scale down later.
+[13:18] And I'll see you in the next one.

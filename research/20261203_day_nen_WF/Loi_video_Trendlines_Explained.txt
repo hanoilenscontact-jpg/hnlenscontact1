@@ -1,0 +1,282 @@
+[0:00] Most traders think trend lines are simple
+[0:02] until they actually try to use them.
+[0:04] Once you start analyzing the chart, confusion begins.
+[0:08] Should I draw trend lines using wicks or candle bodies?
+[0:11] Which time frame really matters?
+[0:13] Should I trade the rejection or wait for the breakout?
+[0:17] There is no single rule everyone follows.
+[0:19] Everyone draws them differently yet expects the same results.
+[0:23] And today I'll clear that confusion.
+[0:25] Welcome to Graph Insight.
+[0:27] In this video, we'll cover what a trend line actually is,
+[0:30] how to draw it correctly,
+[0:31] and which extra criteria I use to identify trend lines that are worth trading.
+[0:36] Then, step by step, I'll break down the most profitable trend line setups
+[0:41] that I've consistently used over the years.
+[0:44] If this topic is useful to you,
+[0:46] make sure to like the video and subscribe to the channel.
+[0:50] Now let's get into it.
+[0:52] First, let's define what a trend line actually is.
+[0:55] A trend line is a line that connects consecutive swing highs
+[0:59] or consecutive swing lows.
+[1:01] It helps us identify the direction of the market,
+[1:04] whether the trend is bullish or bearish.
+[1:07] Swing highs and swing lows are key turning points on the chart.
+[1:10] A swing high is a peak before price starts moving down.
+[1:14] A swing low is a bottom before price starts moving up.
+[1:18] For example, on this chart,
+[1:19] we can see a series of consecutive swing highs.
+[1:22] When we connect them with a line,
+[1:24] we get a trend line.
+[1:26] Each new swing high is lower than the previous one,
+[1:29] which tells us that the market is in a downtrend.
+[1:31] Now look at this example.
+[1:33] Here we see consecutive swing lows forming.
+[1:36] When we draw a line through them,
+[1:38] it becomes clear that each new swing low is higher than the previous one.
+[1:42] This tells us that the market is in an uptrend.
+[1:45] At this point,
+[1:46] you might think that you can identify the overall trend
+[1:49] just by looking at the chart,
+[1:51] and you would be right.
+[1:52] But there's more to it.
+[1:53] We don't draw trend lines just to label the trend.
+[1:56] We draw them to track one of three possible scenarios,
+[2:00] which we will later use to enter high probability trades.
+[2:04] So, what are the possible scenarios?
+[2:07] The first and most common scenario
+[2:08] is a price reaction from the trend line.
+[2:11] On this chart,
+[2:12] we can see a series of consecutive swing lows,
+[2:15] which form a clear ascending trend line.
+[2:18] Price then pulls back toward the trend line
+[2:20] and confirms the reaction by closing a bullish candle.
+[2:24] This confirmation gives us a valid opportunity to enter a long position.
+[2:29] The second scenario is less common,
+[2:32] but often more powerful.
+[2:34] It is a break of the trend line followed by a trend change.
+[2:37] On this chart,
+[2:38] we can see multiple swing highs forming a descending trend line.
+[2:42] However, the next price move breaks this trend line
+[2:45] with several strong bullish candles.
+[2:48] After the breakout,
+[2:49] price pulls back to the trend line
+[2:51] and at the end of the move,
+[2:52] we see a bullish candle closing higher.
+[2:55] This acts as confirmation that the trend has changed.
+[2:58] This scenario signals a high probability of bullish continuation
+[3:02] and gives us a valid long entry opportunity.
+[3:06] The third scenario is manipulation
+[3:08] in the form of a false breakout.
+[3:10] On this chart,
+[3:11] we can see multiple swing lows forming an ascending trend line.
+[3:14] In this case, price breaks below the trend line,
+[3:18] but instead of continuing lower,
+[3:20] it quickly reverses and moves back
+[3:22] in the direction of the original trend.
+[3:25] This false breakout acts as a trap for breakout traders.
+[3:28] These moves are designed to make traders believe
+[3:31] that a real breakout has occurred,
+[3:33] encouraging them to enter positions in the wrong direction.
+[3:36] Once those trades are triggered,
+[3:38] price reverses,
+[3:39] leaving many traders stuck in losing positions.
+[3:43] This is exactly why,
+[3:44] in the first two scenarios,
+[3:46] we never enter a trade without confirmation.
+[3:49] However, even with confirmation,
+[3:51] real market conditions are often more complex.
+[3:53] In many cases,
+[3:55] confirmation alone is not enough to ensure a high-quality trade.
+[3:58] That's why we also need additional confluence
+[4:01] before entering a position.
+[4:02] We'll come back to those extra confirmations shortly.
+[4:05] Now, let's talk in more detail
+[4:06] about how to draw trend lines correctly.
+[4:09] First, a valid trend line needs at least three clear swing points.
+[4:13] Two swings are not enough
+[4:14] to consider a trend line reliable.
+[4:16] This is where many traders make their first mistake.
+[4:19] Now, the most common question,
+[4:20] should you draw trend lines using candle bodies or candle wicks?
+[4:24] The answer is simple.
+[4:26] You can use both.
+[4:27] What matters is how many clean touch points
+[4:30] you get in a specific scenario.
+[4:32] For example, on this chart,
+[4:34] when we draw the trend line using wicks,
+[4:36] we get five clear touches.
+[4:38] When we draw using candle bodies,
+[4:40] we only get three.
+[4:41] In this case,
+[4:42] drawing the trend line using wicks makes more sense.
+[4:45] On this chart, the situation is reversed.
+[4:48] Using wicks gives us only three touch points
+[4:51] while using candle bodies gives us four.
+[4:53] So here, drawing the trend line using candle bodies
+[4:56] is the better choice.
+[4:57] The key idea is this.
+[4:59] Always choose the option
+[5:01] that gives you more meaningful reactions.
+[5:04] At the same time,
+[5:05] don't obsess over drawing a perfect line.
+[5:08] Trend lines should be treated more like zones,
+[5:10] not precise lines.
+[5:12] Small deviations are normal.
+[5:14] Now let's talk about time frames.
+[5:16] There are no strict rules here.
+[5:18] If you're trading short term,
+[5:20] like scalping or day trading,
+[5:22] you'll naturally use lower time frames.
+[5:24] If you're trading longer term,
+[5:26] like swing trading,
+[5:27] you'll focus on higher time frames.
+[5:29] And so on.
+[5:31] The key idea is simple.
+[5:32] Your trend lines should always be drawn
+[5:34] on the same time frame you trade.
+[5:36] Now that we understand
+[5:37] how to draw trend lines correctly,
+[5:39] let's move on to the first strategy I use.
+[5:42] This is one of the approaches
+[5:44] that has made me a lot of money over time.
+[5:46] The first strategy is called
+[5:48] the trend line confluence setup.
+[5:50] This strategy focuses on trading areas
+[5:53] where a trend line aligns
+[5:54] with a key support or resistance level.
+[5:57] When these levels come together,
+[5:58] they create an area of high confluence.
+[6:01] This is a zone where many different traders
+[6:03] are focused at the same time.
+[6:05] Trend line traders,
+[6:06] support and resistance traders,
+[6:08] price action traders,
+[6:09] and candlestick traders
+[6:11] are all watching the same area.
+[6:13] Because of that,
+[6:14] the probability of a price reaction increases,
+[6:17] giving us a high quality trading opportunity.
+[6:21] Now let's break this setup down step by step.
+[6:24] On this chart,
+[6:25] we can see a series of consecutive swing highs,
+[6:28] which we use to draw a descending trend line.
+[6:30] We can also see a support level
+[6:32] that formed after multiple price reactions.
+[6:35] Later this level was broken
+[6:37] and turned into resistance.
+[6:39] Price then retraces back toward the trend line
+[6:42] and reaches the area
+[6:43] where the resistance level
+[6:44] in the trend line intersect.
+[6:46] At this stage,
+[6:47] we do not enter the trade yet.
+[6:49] We always wait for confirmation.
+[6:51] The confirmation comes
+[6:52] in the form of a bearish candle closing down,
+[6:55] showing a clear rejection from this area.
+[6:58] After the confirmation,
+[7:00] we enter a short position.
+[7:02] The stop loss is placed
+[7:03] slightly above the confirmation candle.
+[7:05] The take profit is set at
+[7:07] three times the stop loss distance,
+[7:09] giving us a 1 to 3 risk to reward ratio.
+[7:13] This allows us to remain profitable
+[7:15] over the long term,
+[7:16] even with a win rate around 35 to 45%.
+[7:20] Now let's look at a bullish scenario
+[7:22] to complete the picture.
+[7:24] On this chart,
+[7:25] we can see multiple swing lows,
+[7:27] which allow us to draw an ascending trend line.
+[7:30] We can also identify a resistance level
+[7:32] formed by several price rejections.
+[7:34] Eventually price breaks above this level,
+[7:37] turning resistance into support.
+[7:39] Price then pulls back
+[7:41] and approaches the area
+[7:42] where the new support level intersects
+[7:44] with the ascending trend line.
+[7:46] As you already know,
+[7:47] we do not enter the trade immediately.
+[7:49] We always wait for confirmation.
+[7:52] In this case,
+[7:53] the confirmation comes
+[7:54] in the form of a bullish candle closing
+[7:56] after price touches the confluence area.
+[7:59] After the confirmation,
+[8:01] we enter a long position.
+[8:03] The stop loss is placed
+[8:04] slightly below the confirmation candle.
+[8:07] The take profit is set
+[8:08] at 3 times the stop loss distance.
+[8:11] Now I want to show you
+[8:12] another strategy that I use,
+[8:14] one that can potentially
+[8:15] generate even more profit.
+[8:18] In this strategy,
+[8:19] we trade the trend line breakout.
+[8:21] First, we need to identify a valid trend line.
+[8:24] On this chart,
+[8:25] we can see multiple swing highs
+[8:27] forming a descending trend line.
+[8:29] After that,
+[8:30] price breaks above the trend line,
+[8:32] which signals a potential
+[8:34] trend reversal.
+[8:35] To enter the trade,
+[8:36] we wait for a retest.
+[8:38] Now this part is important.
+[8:40] Price does not always
+[8:41] retest the trend line perfectly.
+[8:43] In many cases,
+[8:44] it doesn't touch the trend line
+[8:45] at all before moving away.
+[8:47] If we wait only for
+[8:48] an exact touch of the trend line,
+[8:50] we can easily miss a good entry.
+[8:53] To avoid this,
+[8:53] we mark a retest zone.
+[8:55] The boundaries of this zone
+[8:57] are defined by the candle
+[8:58] that caused the breakout
+[8:59] of the trend line.
+[9:00] Instead of waiting for price
+[9:01] to return to the trend line itself,
+[9:04] we wait for price to return to this zone.
+[9:06] As we can see,
+[9:07] price retraces back into the retest zone
+[9:10] and forms confirmation
+[9:12] in the form of a strong bullish candle.
+[9:14] At this point,
+[9:15] we can enter a long position.
+[9:17] The stop loss is placed
+[9:18] at the lower boundary of the retest zone.
+[9:20] For the take profit,
+[9:21] I use the two nearest swing highs.
+[9:24] I close half of the position
+[9:25] at the first swing high
+[9:27] and the second half
+[9:28] at the next swing high.
+[9:29] Once price reaches the first take profit,
+[9:32] I move the stop loss closer
+[9:34] protecting the trade
+[9:35] and then wait for price
+[9:36] to reach the second target.
+[9:38] As we can see,
+[9:39] price eventually reaches
+[9:41] the second take profit.
+[9:43] Even if price did not reach
+[9:44] the second target,
+[9:45] we would still remain in profit
+[9:47] because the stop loss was already moved
+[9:49] after the first target was hit.
+[9:52] Thank you for watching.
+[9:53] If this breakdown helped you
+[9:54] see the market more clearly,
+[9:56] make sure to like the video
+[9:57] and subscribe to Graph Insight.
+[9:59] Let me know in the comments
+[10:01] which concept you want me to break down next.
+[10:04] I'll see you in the next video.

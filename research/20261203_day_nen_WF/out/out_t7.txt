@@ -1,0 +1,122 @@
+  mabove = (Cf > MA50).where(LIQ).mean(1)
+  result = func(self.values, **kwargs)
+
+===== C: 4567 lenh, thang (hon ro>0) 46.0%
+           chi_tieu  train_chenh  train_t  test_chenh  test_t   chon  dat_test
+0          than_nen        -0.60    -0.99       -0.67   -0.89  False     False
+1         bong_tren         0.54     0.80       -0.65   -0.83  False     False
+2   vi_tri_dong_cua        -0.59    -0.91       -0.19   -0.18  False     False
+3        gap_mo_cua        -0.16    -0.18       -0.01   -0.01  False     False
+4   tang_trong_ngay        -0.45    -0.45       -0.85   -0.94  False     False
+5             lai_5         0.22     0.26        0.30    0.35  False     False
+6            lai_20         0.40     0.43        1.52    1.81  False     False
+7            lai_60         0.27     0.26        0.83    0.95  False     False
+8           lai_120         1.49     1.32       -1.72   -1.92  False     False
+9             RSI14         0.46     0.45        0.58    0.68  False     False
+10             RSI2         0.09     0.10       -0.19   -0.21  False     False
+11        cach_MA20         2.05     1.81       -0.02   -0.02  False     False
+12        cach_MA50         0.57     0.60        0.40    0.51  False     False
+13       cach_MA200         0.65     0.65       -1.30   -1.34  False     False
+14       gia_dinh52         0.96     1.02       -0.90   -1.20  False     False
+15        gia_day52         0.43     0.50       -0.26   -0.23  False     False
+16     bien_dong_20         1.01     1.01       -0.95   -0.67  False     False
+17          ATR_pct        -0.19    -0.21       -1.02   -1.08  False     False
+18         KL_ty_le        -1.13    -1.32       -0.71   -0.93  False     False
+19         KL5_KL60        -2.25    -2.57       -1.29   -1.24   True     False
+20   gia_tri_GD_log        -2.96    -3.00        0.52    0.60   True     False
+21       VNI_lai_20        -1.45    -0.63        0.69    0.46  False     False
+22    VNI_cach_MA50          NaN      NaN       -6.85   -1.15  False     False
+23     do_rong_MA50          NaN      NaN         NaN     NaN  False     False
+24  thang_trong_nam          NaN      NaN         NaN     NaN  False     False
+    nam  so_chi_tieu  nua_tren  nua_duoi  tat_ca
+0  2017            1      0.31      1.41    0.77
+1  2018            2      3.17     -0.24    1.16
+2  2019            2      1.27      0.08    0.67
+3  2020            2      0.22     -0.04    0.07
+4  2021            3     -0.17     -0.13   -0.14
+5  2022            1     -0.62      2.70    0.88
+6  2023            3     -0.29      0.23   -0.00
+7  2024            1      0.68      0.14    0.44
+8  2025            1      0.13      0.07    0.10
+9  2026            3      1.84      1.62    1.74
+walk-forward chenh nua tren - nua duoi: 0.07%/lenh; vuot 56% lan xao tron; xao tron 95%: 0.90
+
+===== A: 1052 lenh, thang (hon ro>0) 44.7%
+           chi_tieu  train_chenh  train_t  test_chenh  test_t   chon  dat_test
+0          than_nen         1.02     0.47        0.83    0.80  False     False
+1         bong_tren        -1.21    -0.57       -0.50   -0.47  False     False
+2   vi_tri_dong_cua         1.20     0.57        0.10    0.10  False     False
+3        gap_mo_cua        -2.77    -1.39        3.12    2.69  False     False
+4   tang_trong_ngay         1.32     0.67        1.50    1.12  False     False
+5             lai_5         5.43     2.31        1.66    1.08   True     False
+6            lai_20         2.74     1.09       -0.22   -0.10  False     False
+7            lai_60         3.61     1.72        2.77    1.49  False     False
+8           lai_120         2.92     1.43       -0.86   -0.72  False     False
+9             RSI14        -0.42    -0.11        3.27    2.50  False     False
+10             RSI2        -0.85    -0.41        4.77    3.38  False     False
+11        cach_MA20         1.29     0.63        1.57    0.88  False     False
+12        cach_MA50         0.59     0.23        1.89    1.27  False     False
+13       cach_MA200         6.52     3.06       -0.07   -0.05   True     False
+14       gia_dinh52         3.15     1.51       -0.01   -0.01  False     False
+15        gia_day52         3.31     1.47        2.08    0.93  False     False
+16     bien_dong_20         2.28     0.92       -1.92   -1.11  False     False
+17          ATR_pct         2.04     0.86       -0.47   -0.32  False     False
+18         KL_ty_le        -2.34    -1.23       -1.63   -1.06  False     False
+19         KL5_KL60        -1.67    -1.02        1.19    0.49  False     False
+20   gia_tri_GD_log        -0.22    -0.10       -0.38   -0.30  False     False
+21       VNI_lai_20          NaN      NaN         NaN     NaN  False     False
+22    VNI_cach_MA50          NaN      NaN         NaN     NaN  False     False
+23     do_rong_MA50          NaN      NaN         NaN     NaN  False     False
+24  thang_trong_nam          NaN      NaN         NaN     NaN  False     False
+    nam  so_chi_tieu  nua_tren  nua_duoi  tat_ca
+0  2017            2      0.67      1.67    1.10
+1  2018            1     -2.85     -2.82   -2.84
+2  2019            1      6.20     -0.96    0.57
+3  2020            2     -1.34     -1.22   -1.28
+4  2021            3      0.46     -1.61    0.09
+5  2022            3     13.46     -1.03    1.30
+6  2023            2     -0.29     -0.80   -0.52
+7  2024            3     -0.19      1.06    0.68
+8  2025            1      1.39      0.75    0.97
+9  2026            2      4.23      1.18    2.17
+walk-forward chenh nua tren - nua duoi: 2.55%/lenh; vuot 98% lan xao tron; xao tron 95%: 1.49
+
+===== D1: 2631 lenh, thang (hon ro>0) 41.8%
+           chi_tieu  train_chenh  train_t  test_chenh  test_t   chon  dat_test
+0          than_nen         1.61     1.12       -1.17   -1.40  False     False
+1         bong_tren         0.57     0.57        0.48    0.55  False     False
+2   vi_tri_dong_cua         0.42     0.32        0.35    0.43  False     False
+3        gap_mo_cua         1.02     0.74        1.69    1.40  False     False
+4   tang_trong_ngay         4.27     1.98        3.56    3.06  False     False
+5             lai_5         2.00     1.25        2.42    2.10  False     False
+6            lai_20         4.01     2.01        3.62    2.55   True      True
+7            lai_60         2.71     1.40        0.11    0.08  False     False
+8           lai_120         0.60     0.31       -0.91   -0.59  False     False
+9             RSI14         0.30     0.19        0.77    0.74  False     False
+10             RSI2         0.32     0.23        1.37    1.60  False     False
+11        cach_MA20         3.93     2.85        2.52    1.99   True     False
+12        cach_MA50         3.59     2.09        2.67    1.89   True     False
+13       cach_MA200         1.71     1.04        0.13    0.09  False     False
+14       gia_dinh52         2.19     1.43        1.07    0.69  False     False
+15        gia_day52        -1.81    -1.30        0.55    0.50  False     False
+16     bien_dong_20        -8.42    -2.90       -3.44   -2.20   True      True
+17          ATR_pct       -10.84    -2.80       -4.69   -2.90   True      True
+18         KL_ty_le         2.46     1.87        0.02    0.02  False     False
+19         KL5_KL60         1.03     0.48       -1.07   -1.46  False     False
+20   gia_tri_GD_log        -1.70    -1.55       -0.26   -0.32  False     False
+21       VNI_lai_20        -1.42    -0.91       -1.78   -0.79  False     False
+22    VNI_cach_MA50          NaN      NaN         NaN     NaN  False     False
+23     do_rong_MA50        -5.63    -1.32         NaN     NaN  False     False
+24  thang_trong_nam          NaN      NaN         NaN     NaN  False     False
+    nam  so_chi_tieu  nua_tren  nua_duoi  tat_ca
+0  2017            6     -1.64     -1.18   -1.51
+1  2018            6     -1.21      0.26   -0.32
+2  2019            3     -0.47     -1.42   -0.61
+3  2020            5     -3.66     -2.74   -3.01
+4  2021            4     -2.10     -5.54   -3.55
+5  2022            5     -1.15     -1.24   -1.22
+6  2023            6     -1.72     -0.55   -1.32
+7  2024            5     -1.05     -1.35   -1.11
+8  2025            5     -0.80     -0.70   -0.76
+9  2026            5     -0.23     -1.06   -0.50
+walk-forward chenh nua tren - nua duoi: 0.15%/lenh; vuot 57% lan xao tron; xao tron 95%: 0.89
