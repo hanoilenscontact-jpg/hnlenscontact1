@@ -1,0 +1,21 @@
+thi_truong,co_phieu,A_dat,C_duong_ca_2_nua,B_dat,dot_tong
+Tang,Tang,False,True,False,7
+Tang,Ngang gan dinh,False,False,False,7
+Tang,Tich luy,False,False,False,8
+Tang,Giam,False,False,False,7
+Tang,Khong ro,False,False,False,7
+Giam,Tang,False,False,False,8
+Giam,Ngang gan dinh,False,False,False,9
+Giam,Tich luy,False,False,False,8
+Giam,Giam,False,True,False,8
+Giam,Khong ro,False,False,False,8
+Hoi sau giam manh,Tang,False,False,False,3
+Hoi sau giam manh,Ngang gan dinh,False,False,False,3
+Hoi sau giam manh,Tich luy,False,False,False,3
+Hoi sau giam manh,Giam,False,False,False,3
+Hoi sau giam manh,Khong ro,False,False,False,3
+Di ngang,Tang,False,True,False,15
+Di ngang,Ngang gan dinh,False,True,False,15
+Di ngang,Tich luy,False,False,False,14
+Di ngang,Giam,False,False,False,14
+Di ngang,Khong ro,False,True,False,15

@@ -1,0 +1,84 @@
+[0:00] Trading view is full of indicators with AI and machine learning in the name,
+[0:05] and all of them sound impressive on paper, but I've tested basically every single one of them
+[0:13] and the majority don't work. Only a few of them do stand out, so today I'm showing you the three
+[0:19] best ones, and they are also completely free. You'll discover which they are, the best
+[0:25] settings and the real results for each one as well. I'm ATP and let's get started.
+[0:32] Let's start with the first one. This AI indicator takes the classic supertrend,
+[0:37] the trend following line most of you already know, and adds a machine learning engine on top of it.
+[0:44] Instead of flipping the moment price crosses the ATR band, it compares the current market
+[0:51] state to hundreds of similar patterns from the past, and only confirms the flip once the
+[0:57] calculated probability crosses a threshold. That probability gets printed right on the chart.
+[1:05] This is the AI supertrend built with KNN machine learning. On the chart, it is plotted as a
+[1:12] single line with two colors, blue when the trend is bullish and red when it's bearish,
+[1:18] but there are two extra layers on top. First, small labels that pop up at key points showing
+[1:24] the AI's prediction that the current trend breathe is correct. Second, the triangle markers,
+[1:31] an upward triangle for a confirmed long and a downward for a confirmed short,
+[1:37] and they only appear if the probability score is above the threshold you have set.
+[1:42] In my case, 90%. Another setting that made the real difference was the ATR length.
+[1:49] It comes with a default of 10, but I moved it to 20, which smooths out the volatility reading.
+[1:56] Now what kind of results can we expect from this indicator?
+[2:00] By applying it with the same settings to gold on the 15 minute chart,
+[2:04] it comes out positive, with an upward trending equity curve, a 50% win rate,
+[2:11] and a profit above 20%. And just the fact that it's not negative
+[2:16] already puts it ahead of most of the indicators I have tested. But the next ones on this list
+[2:23] are even better. Number two takes a completely different approach. Instead of tracking price,
+[2:29] it takes a classic volume-based oscillator and runs it with a machine learning clustering
+[2:36] technique, grouping similar market conditions together to recalculate its own overbought and
+[2:43] oversold zones in real time, instead of relying on the same fixed levels every time.
+[2:49] This one is called AI Adaptive Maniflow Index by Algo Alpha. On the chart, it is plotted below
+[2:57] price as a field area, green when the reading is bullish and red when it's bearish,
+[3:03] moving around a dynamic band instead of a fixed 50 line. Small tags sit along that area,
+[3:10] marking the current cluster state. And when the market shifts, a red triangle appears at the top
+[3:17] for a bearish reversal or a green triangle at the bottom for a bullish one. And those are
+[3:23] the actual signals to act on. The setting that is most relevant was the MA file length.
+[3:30] Default is 14, but I moved it to 29, which extends the look-back window and makes the
+[3:36] reading less sensitive to single bar spikes. Now, what kind of results can we expect?
+[3:43] By applying it to the same asset and timeframe, it also comes out positive, with an upward
+[3:49] trending equity curve, a 52% wind rate and a profit above 50%. That's already a clear step
+[3:57] up from the previous one, but there is still one free indicator left, and it's the one that
+[4:03] takes the top spot. This last one blends three market behaviors, trend, mean reversion and
+[4:10] momentum, into a single oscillator and uses a decision-making framework called the best-worst
+[4:17] method to decide which of the three should carry the most weight at any given moment.
+[4:23] It also has an adaptive training layer that tracks which of those behaviors
+[4:29] have recently lined up with price and adjusts its internal weighting accordingly.
+[4:34] This one is called the neural weight oscillator. On the chart, it is plotted as a smooth white line
+[4:42] inside a shaded band with two colors, blue above the 50 midline and pink below it,
+[4:48] and it gets thicker the further the reading moves from the center. Then small dots appear
+[4:54] along the line at certain points, marking where the adaptive layer detects a meaningful shift
+[5:01] in which behavior was driving the move. The blue dots are used for long positions
+[5:06] and the red ones for shorts. The setting that made the biggest difference here was in
+[5:12] the best-worst method weighting. I moved the worst factor from momentum to mean reversion
+[5:19] and turned off the training influence, so the adaptive layer sticks to a more stable read.
+[5:25] Now, by applying it again to gold on the 15-minute chart, it comes out with the best equity curve
+[5:31] of the three. With a 54% win rate, a profit just above 50% and a drawdown under 20%.
+[5:40] So there you have it, three AI indicators that actually work. But before ending the video,
+[5:46] there is one more bonus indicator I want to show you. This one uses AI not just for entries,
+[5:53] but for exits as well. And it's the one I personally use the most. Out of everything
+[5:59] we tested today, this is the one with the highest win rate and the highest profit of all.
+[6:05] Instead of an oscillator or a probability score, this one plots buy and sell signals right on the
+[6:12] chart. And there are two types. Standard signals when the AI detects a potential trend shift
+[6:19] and plus signals, which only appear once extra conditions line up. It also comes with two
+[6:25] optional overlays. The ghost ribbon, a smoothed band that turns blue on bullish signals
+[6:32] and rev on bearish ones, useful for spotting pullback and reentry zones and the volatility bands,
+[6:40] which expand and contract with market conditions and can act as a dynamic support and resistance.
+[6:47] The settings that made the biggest difference here were the exit structure. It uses the key
+[6:52] levels method, which plots the take profit and stop loss levels straight onto the chart
+[6:59] the moment a signal appears, based on pivot points. So instead of closing the position all at once,
+[7:06] I split it across three take profit levels. 50% at take profit one, 25% at take profit two
+[7:15] and the remaining 25% at take profit three, moving the stop loss to the entry point
+[7:22] once the take profit one is hit. And by applying the same structure to the same asset
+[7:28] and time frame, we get a profit above 100%, with low drawdowns, a win rate above 70%
+[7:36] and a steady equity curve. The best one of everything tested today. This is the SFX Algo
+[7:43] by Flux Shards. You won't find it on TradingView's public library because it's an invite-only
+[7:50] script available on fluxshards.com. But don't worry because in a few seconds I will show you
+[7:57] a way to get it without paying the full price, because honestly it is worth it.
+[8:03] Now here's the full picture side by side. Out of the three free indicators, the Neural
+[8:08] Weight Oscillator came out on top, with the highest win rate and the smoothest equity curve
+[8:14] of the group. But put it next to the SFX Algo and the gap is difficult to overlook.
+[8:21] Nearly 20% higher on win rate and roughly double the profit under the exact same conditions.
+[8:28] And now, as promised, here's the way to not pay the full price. Throughout the link in the
+[8:34] description and by using the code ATP at checkout you can get 15% off not just on the SFX Algo
+[8:43] but on the entire Flux Shards ecosystem, including a few other tools that are generally worth
+[8:49] checking out. And that's it. Don't forget to like and subscribe and let me know in the comments
+[8:55] which indicator you want me to test in the next video. I'm adb, stay sharp, treat smart and I'll
+[9:02] see you in the next one. Bye bye.
