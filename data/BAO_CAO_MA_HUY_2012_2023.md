@@ -23,7 +23,9 @@ Giá: **VCI gap-chart raw API** (`trading.vietcap.com.vn/api/chart/OHLCChart/gap
 
 Tổng: **496 mã** (2012–2023), không năm nào dưới 5 mã.
 
-Phân loại: chuyen_san=244, huy_bat_buoc=179, huy_dang_ky_gd=87, sap_nhap=11, huy_tu_nguyen=2.
+Phân loại trong `universe_history.csv` (toàn bộ 1.734 mã): chuyen_san=131, dang_giao_dich=1295, huy_bat_buoc=83, huy_dang_ky_gd=222, huy_tu_nguyen=2, sap_nhap=1.
+
+Ghi chú: 523 mã hủy 2012–2023 chia theo sự kiện là chuyen_san=244, huy_bat_buoc=179, huy_dang_ky_gd=87, sap_nhap=11, huy_tu_nguyen=2. Nhưng mã **chỉ chuyển sàn mà vẫn giao dịch** (ví dụ ACB, DGC, SHB) vẫn giữ `status=dang_giao_dich` như cũ và lịch sử sàn của chúng nằm trong `lich_su_san.csv` — không ghi thành mã hủy.
 
 ## 2. Giá đã lấy
 - **489 file** trong `data/stocks_delisted/` được **tải lại toàn bộ** từ VCI raw, thống nhất đơn vị **đồng** (ví dụ ACB 3742.99 ngày 2006-11-21), khoảng thời gian từ phiên đầu tiên có dữ liệu (sớm nhất 2006) đến phiên cuối trước khi hủy.

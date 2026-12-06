@@ -1360,65 +1360,65 @@ ZNG,?,,,dang_giao_dich,vẫn NY nhưng KBS gỡ khỏi universe data 26/11/2026
 ZPC,?,,,dang_giao_dich,vẫn NY nhưng KBS gỡ khỏi universe data 26/11/2026
 ZTC,?,,,dang_giao_dich,vẫn NY nhưng KBS gỡ khỏi universe data 26/11/2026
 AAA,HOSE,2010-07-15,2026-11-26,huy_bat_buoc,"AAA: Ngày 18/11/2016, ngày hủy niêm yết cổ phiếu của CTCP Nhựa và Môi trường xanh An Phát"
-ABR,HOSE,2018-06-12,2026-11-09,huy_bat_buoc,"ABR: Ngày 22/02/2022, ngày hủy ĐKGD cổ phiếu của CTCP Đầu tư Nhãn hiệu Việt"
+ABR,HOSE,2018-06-12,2026-11-09,huy_dang_ky_gd,"ABR: Ngày 22/02/2022, ngày hủy ĐKGD cổ phiếu của CTCP Đầu tư Nhãn hiệu Việt"
 ACB,HOSE,2006-11-21,2026-11-26,huy_bat_buoc,"ACB: Ngày 02/12/2020, ngày hủy niêm yết cổ phiếu của Ngân hàng TMCP Á Châu"
-ACG,HOSE,2021-08-04,2026-11-26,huy_bat_buoc,"ACG: Ngày 28/09/2022, ngày hủy ĐKGD cổ phiếu của CTCP Gỗ An Cường"
-ADG,HOSE,2019-12-26,2026-11-26,huy_bat_buoc,"ADG: Ngày 01/02/2021, ngày hủy ĐKGD cổ phiếu của CTCP Clever Group"
-ADP,HOSE,2010-02-05,2026-11-26,huy_bat_buoc,"ADP: Ngày 14/07/2023, ngày hủy ĐKGD cổ phiếu của CTCP Sơn Á Đông"
-AFX,HOSE,2016-12-02,2026-11-26,huy_bat_buoc,"AFX: Ngày 28/11/2025, ngày hủy ĐKGD cổ phiếu của CTCP Xuất nhập khẩu Nông sản Thực phẩm An Giang"
-ANT,HOSE,2016-12-22,2026-11-26,huy_bat_buoc,"ANT: Ngày 13/01/2026, ngày hủy ĐKGD cổ phiếu của CTCP Rau quả Thực phẩm An Giang"
+ACG,HOSE,2021-08-04,2026-11-26,huy_dang_ky_gd,"ACG: Ngày 28/09/2022, ngày hủy ĐKGD cổ phiếu của CTCP Gỗ An Cường"
+ADG,HOSE,2019-12-26,2026-11-26,huy_dang_ky_gd,"ADG: Ngày 01/02/2021, ngày hủy ĐKGD cổ phiếu của CTCP Clever Group"
+ADP,HOSE,2010-02-05,2026-11-26,huy_dang_ky_gd,"ADP: Ngày 14/07/2023, ngày hủy ĐKGD cổ phiếu của CTCP Sơn Á Đông"
+AFX,HOSE,2016-12-02,2026-11-26,huy_dang_ky_gd,"AFX: Ngày 28/11/2025, ngày hủy ĐKGD cổ phiếu của CTCP Xuất nhập khẩu Nông sản Thực phẩm An Giang"
+ANT,HOSE,2016-12-22,2026-11-26,huy_dang_ky_gd,"ANT: Ngày 13/01/2026, ngày hủy ĐKGD cổ phiếu của CTCP Rau quả Thực phẩm An Giang"
 APG,HOSE,2010-04-05,2026-11-26,huy_bat_buoc,"APG: Ngày 23/11/2016, ngày hủy niêm yết cổ phiếu của Công ty Cổ phần Chứng khoán An Phát"
-BCM,HOSE,2018-02-21,2026-11-26,huy_bat_buoc,"BCM: Ngày 20/08/2020, ngày hủy ĐKGD cổ phiếu của Tổng Công ty Đầu tư và Phát triển Công nghiệp - CTCP"
-BDP,UPCOM,,,huy_bat_buoc,"BDP: Ngày 27/10/2020, ngày hủy ĐKGD cổ phiếu của CTCP Biệt thự và Khách sạn biển Đông Phương"
-BHN,HOSE,2016-10-28,2026-11-26,huy_bat_buoc,"BHN:Ngày 11/01/2017, ngày hủy ĐKGD cổ phiếu của Tổng CTCP Bia - Rượu - Nước giải khát Hà Nội"
-BMJ,HOSE,2009-12-23,2026-11-26,huy_bat_buoc,"BMJ: Ngày 09/11/2026, ngày hủy ĐKGD cổ phiếu của CTCP Khoáng sản miền đông AHP"
-BSR,HOSE,2018-03-01,2026-11-26,huy_bat_buoc,"BSR: Ngày 07/01/2025, ngày hủy ĐKGD cổ phiếu của CTCP Lọc Hóa dầu Bình Sơn"
-BTC,UPCOM,,,huy_bat_buoc,"BTC: Ngày 17/03/2020, ngày hủy ĐKGD cổ phiếu của CTCP Cơ Khí và Xây Dựng Bình Triệu"
-BVB,HOSE,2020-07-09,2026-11-26,huy_bat_buoc,"BVB: Ngày 09/07/2026, ngày hủy ĐKGD cổ phiếu của Ngân hàng TMCP Bản Việt"
-C36,UPCOM,,,huy_bat_buoc,"C36: Ngày 07/01/2022, ngày hủy ĐKGD cổ phiếu của CTCP Quản lý và Xây dựng công trình giao thông 236"
-CCC,HOSE,2024-07-30,2026-11-25,huy_bat_buoc,"CCC: Ngày 11/04/2025, ngày hủy ĐKGD cổ phiếu của CTCP Xây dựng CDC"
+BCM,HOSE,2018-02-21,2026-11-26,huy_dang_ky_gd,"BCM: Ngày 20/08/2020, ngày hủy ĐKGD cổ phiếu của Tổng Công ty Đầu tư và Phát triển Công nghiệp - CTCP"
+BDP,UPCOM,,,huy_dang_ky_gd,"BDP: Ngày 27/10/2020, ngày hủy ĐKGD cổ phiếu của CTCP Biệt thự và Khách sạn biển Đông Phương"
+BHN,HOSE,2016-10-28,2026-11-26,huy_dang_ky_gd,"BHN:Ngày 11/01/2017, ngày hủy ĐKGD cổ phiếu của Tổng CTCP Bia - Rượu - Nước giải khát Hà Nội"
+BMJ,HOSE,2009-12-23,2026-11-26,huy_dang_ky_gd,"BMJ: Ngày 09/11/2026, ngày hủy ĐKGD cổ phiếu của CTCP Khoáng sản miền đông AHP"
+BSR,HOSE,2018-03-01,2026-11-26,huy_dang_ky_gd,"BSR: Ngày 07/01/2025, ngày hủy ĐKGD cổ phiếu của CTCP Lọc Hóa dầu Bình Sơn"
+BTC,UPCOM,,,huy_dang_ky_gd,"BTC: Ngày 17/03/2020, ngày hủy ĐKGD cổ phiếu của CTCP Cơ Khí và Xây Dựng Bình Triệu"
+BVB,HOSE,2020-07-09,2026-11-26,huy_dang_ky_gd,"BVB: Ngày 09/07/2026, ngày hủy ĐKGD cổ phiếu của Ngân hàng TMCP Bản Việt"
+C36,UPCOM,,,huy_dang_ky_gd,"C36: Ngày 07/01/2022, ngày hủy ĐKGD cổ phiếu của CTCP Quản lý và Xây dựng công trình giao thông 236"
+CCC,HOSE,2024-07-30,2026-11-25,huy_dang_ky_gd,"CCC: Ngày 11/04/2025, ngày hủy ĐKGD cổ phiếu của CTCP Xây dựng CDC"
 CHP,HOSE,2010-04-20,2026-11-26,huy_bat_buoc,"CHP: Ngày 23/09/2016, ngày hủy niêm yết cổ phiếu của CTCP Thủy điện miền Trung"
 CSG,KHÁC,,,huy_bat_buoc,CSG: Thông báo và quyết định hủy niêm yết
-CTR,HOSE,2017-10-31,2026-11-26,huy_bat_buoc,"CTR: Ngày 15/02/2022, ngày hủy ĐKGD cổ phiếu của Tổng Công ty cổ phần Công trình Viettel"
+CTR,HOSE,2017-10-31,2026-11-26,huy_dang_ky_gd,"CTR: Ngày 15/02/2022, ngày hủy ĐKGD cổ phiếu của Tổng Công ty cổ phần Công trình Viettel"
 CTS,HOSE,2009-07-31,2026-11-26,huy_bat_buoc,"CTS: Ngày 15/06/2017, ngày hủy niêm yết cổ phiếu của Công ty Cổ phần Chứng khoán Ngân hàng Công thương Việt Nam"
 CVT,HOSE,2009-11-05,2026-11-19,huy_bat_buoc,"CVT: Ngày 29/09/2017, ngày hủy niêm yết cổ phiếu của CTCP CMC"
 DBC,HOSE,2008-03-18,2026-11-26,huy_bat_buoc,"DBC: Ngày 18/07/2019, ngày hủy niêm yết cổ phiếu của CTCP Tập đoàn DABACO Việt Nam"
-DBD,HOSE,2017-01-16,2026-11-26,huy_bat_buoc,"DBD: Ngày 08/06/2018, ngày hủy ĐKGD cổ phiếu của CTCP Dược - Trang thiết bị Y tế Bình Định"
+DBD,HOSE,2017-01-16,2026-11-26,huy_dang_ky_gd,"DBD: Ngày 08/06/2018, ngày hủy ĐKGD cổ phiếu của CTCP Dược - Trang thiết bị Y tế Bình Định"
 DBT,HOSE,2009-10-30,2026-11-26,huy_bat_buoc,"DBT: Ngày 20/10/2020, ngày hủy niêm yết cổ phiếu của CTCP Dược phẩm Bến Tre"
 DC4,HOSE,2008-11-03,2026-11-26,huy_bat_buoc,"DC4: Ngày 12/10/2020, ngày hủy niêm yết cổ phiếu của CTCP Xây dựng DIC Holdings"
 DGC,HOSE,2014-08-26,2026-11-26,huy_bat_buoc,"DGC: Ngày 20/07/2020, ngày hủy niêm yết cổ phiếu của CTCP Tập đoàn Hóa chất Đức Giang"
 DHI,KHÁC,,,huy_bat_buoc,DHI: Quyết định hủy niêm yết và thông báo ngày hủy cổ phiếu DHI
 DHL,KHÁC,,,huy_bat_buoc,DHL: Quyết định và Thông báo hủy niêm yết cổ phiếu 
-DPG,HOSE,2017-01-12,2026-11-26,huy_bat_buoc,"DPG: Ngày 16/05/2018, ngày hủy ĐKGD cổ phiếu của CTCP Đạt Phương"
-DSC,HOSE,2018-01-05,2026-11-26,huy_bat_buoc,"DSC: Ngày 15/10/2024, ngày hủy ĐKGD cổ phiếu của CÔNG TY CỔ PHẦN CHỨNG KHOÁN DSC"
-DSH,HOSE,2025-04-22,2026-11-26,huy_bat_buoc,"DSH: Ngày 16/10/2026, ngày hủy ĐKGD cổ phiếu của Công ty Cổ phần Đông Sơn Holdings"
-ECO,HOSE,2024-10-08,2026-11-25,huy_bat_buoc,"ECO: Ngày 23/09/2026, ngày hủy ĐKGD cổ phiếu của CTCP Nhựa sinh thái Việt Nam"
-EVF,HOSE,2018-08-07,2026-11-26,huy_bat_buoc,"EVF: Ngày 30/12/2021, ngày hủy ĐKGD cổ phiếu của Công ty Tài chính Cổ phần Điện Lực"
+DPG,HOSE,2017-01-12,2026-11-26,huy_dang_ky_gd,"DPG: Ngày 16/05/2018, ngày hủy ĐKGD cổ phiếu của CTCP Đạt Phương"
+DSC,HOSE,2018-01-05,2026-11-26,huy_dang_ky_gd,"DSC: Ngày 15/10/2024, ngày hủy ĐKGD cổ phiếu của CÔNG TY CỔ PHẦN CHỨNG KHOÁN DSC"
+DSH,HOSE,2025-04-22,2026-11-26,huy_dang_ky_gd,"DSH: Ngày 16/10/2026, ngày hủy ĐKGD cổ phiếu của Công ty Cổ phần Đông Sơn Holdings"
+ECO,HOSE,2024-10-08,2026-11-25,huy_dang_ky_gd,"ECO: Ngày 23/09/2026, ngày hủy ĐKGD cổ phiếu của CTCP Nhựa sinh thái Việt Nam"
+EVF,HOSE,2018-08-07,2026-11-26,huy_dang_ky_gd,"EVF: Ngày 30/12/2021, ngày hủy ĐKGD cổ phiếu của Công ty Tài chính Cổ phần Điện Lực"
 FIT,HOSE,2013-07-26,2026-11-26,huy_bat_buoc,"FIT: Ngày 13/08/2015, ngày hủy niêm yết cổ phiếu của CTCP Đầu tư F.I.T"
-GDA,HOSE,2023-09-07,2026-11-26,huy_bat_buoc,"GDA: Ngày 29/10/2026, ngày hủy ĐKGD cổ phiếu của CTCP Tôn Đông Á"
-GEE,HOSE,2022-03-08,2026-11-26,huy_bat_buoc,"GEE: Ngày 19/07/2024, ngày hủy ĐKGD cổ phiếu của CTCP Điện lực Gelex"
-GEG,HOSE,2017-03-21,2026-11-26,huy_bat_buoc,"Ngày 11/09/2019, ngày hủy ĐKGD cổ phiếu của CTCP Điện Gia Lai"
-GEX,HOSE,2015-10-26,2026-11-26,huy_bat_buoc,"GEX: Ngày 15/01/2018, ngày hủy ĐKGD cổ phiếu của Tổng CTCP Thiết bị điện Việt Nam"
-GHC,HOSE,2011-04-26,2026-11-26,huy_bat_buoc,"GHC: Ngày 19/01/2026, ngày hủy ĐKGD cổ phiếu của CTCP Thủy điện Gia Lai"
-GVR,HOSE,2018-03-21,2026-11-26,huy_bat_buoc,"GVR: Ngày 09/03/2020, ngày hủy ĐKGD cổ phiếu của Tập đoàn Công nghiệp Cao su Việt Nam - Công ty cổ phần"
+GDA,HOSE,2023-09-07,2026-11-26,huy_dang_ky_gd,"GDA: Ngày 29/10/2026, ngày hủy ĐKGD cổ phiếu của CTCP Tôn Đông Á"
+GEE,HOSE,2022-03-08,2026-11-26,huy_dang_ky_gd,"GEE: Ngày 19/07/2024, ngày hủy ĐKGD cổ phiếu của CTCP Điện lực Gelex"
+GEG,HOSE,2017-03-21,2026-11-26,huy_dang_ky_gd,"Ngày 11/09/2019, ngày hủy ĐKGD cổ phiếu của CTCP Điện Gia Lai"
+GEX,HOSE,2015-10-26,2026-11-26,huy_dang_ky_gd,"GEX: Ngày 15/01/2018, ngày hủy ĐKGD cổ phiếu của Tổng CTCP Thiết bị điện Việt Nam"
+GHC,HOSE,2011-04-26,2026-11-26,huy_dang_ky_gd,"GHC: Ngày 19/01/2026, ngày hủy ĐKGD cổ phiếu của CTCP Thủy điện Gia Lai"
+GVR,HOSE,2018-03-21,2026-11-26,huy_dang_ky_gd,"GVR: Ngày 09/03/2020, ngày hủy ĐKGD cổ phiếu của Tập đoàn Công nghiệp Cao su Việt Nam - Công ty cổ phần"
 HHP,HOSE,2018-08-08,2026-11-27,huy_bat_buoc,"HHP: Ngày 19/02/2021, ngày hủy niêm yết cổ phiếu của CTCP Giấy Hoàng Hà Hải Phòng"
-HHV,HOSE,2015-12-18,2026-11-27,huy_bat_buoc,"HHV: Ngày 07/01/2022, ngày hủy ĐKGD cổ phiếu của CTCP Đầu tư Hạ tầng Giao thông Đèo Cả"
-HIO,HOSE,2023-10-23,2026-11-27,huy_bat_buoc,"HIO: Ngày 06/11/2026, ngày hủy ĐKGD cổ phiếu của Công ty cổ phần Helio Energy"
-HNA,HOSE,2017-10-05,2026-11-26,huy_bat_buoc,"HNA: Ngày 28/12/2023, ngày hủy ĐKGD cổ phiếu của CTCP Thủy điện Hủa Na"
-HTG,HOSE,2017-06-14,2026-11-27,huy_bat_buoc,"HTG: Ngày 31/10/2023, ngày hủy ĐKGD cổ phiếu của Tổng công ty cổ phần Dệt may Hòa Thọ"
-HVN,HOSE,2017-01-03,2026-11-27,huy_bat_buoc,"HVN: Ngày 23/04/2019, ngày hủy ĐKGD cổ phiếu của Tổng Công ty Hàng không Việt Nam - CTCP"
-KLB,HOSE,2017-06-29,2026-11-27,huy_bat_buoc,"KLB: Ngày 07/01/2026, ngày hủy ĐKGD cổ phiếu của Ngân hàng Thương mại cổ phần Kiên Long"
+HHV,HOSE,2015-12-18,2026-11-27,huy_dang_ky_gd,"HHV: Ngày 07/01/2022, ngày hủy ĐKGD cổ phiếu của CTCP Đầu tư Hạ tầng Giao thông Đèo Cả"
+HIO,HOSE,2023-10-23,2026-11-27,huy_dang_ky_gd,"HIO: Ngày 06/11/2026, ngày hủy ĐKGD cổ phiếu của Công ty cổ phần Helio Energy"
+HNA,HOSE,2017-10-05,2026-11-26,huy_dang_ky_gd,"HNA: Ngày 28/12/2023, ngày hủy ĐKGD cổ phiếu của CTCP Thủy điện Hủa Na"
+HTG,HOSE,2017-06-14,2026-11-27,huy_dang_ky_gd,"HTG: Ngày 31/10/2023, ngày hủy ĐKGD cổ phiếu của Tổng công ty cổ phần Dệt may Hòa Thọ"
+HVN,HOSE,2017-01-03,2026-11-27,huy_dang_ky_gd,"HVN: Ngày 23/04/2019, ngày hủy ĐKGD cổ phiếu của Tổng Công ty Hàng không Việt Nam - CTCP"
+KLB,HOSE,2017-06-29,2026-11-27,huy_dang_ky_gd,"KLB: Ngày 07/01/2026, ngày hủy ĐKGD cổ phiếu của Ngân hàng Thương mại cổ phần Kiên Long"
 KOS,HOSE,2017-12-08,2026-11-27,huy_bat_buoc,
-LPB,HOSE,2017-10-05,2026-11-27,huy_bat_buoc,LPB: Thông báo về việc hủy đăng ký giao dịch đối với cổ phiếu của Ngân hàng TMCP Bưu điện Liên Việt (MCK: LPB)
-MCH,HOSE,2017-01-05,2026-11-27,huy_bat_buoc,"MCH: Ngày 18/12/2025, ngày hủy ĐKGD cổ phiếu của CTCP Hàng tiêu dùng Masan"
-MCM,HOSE,2020-12-18,2026-11-27,huy_bat_buoc,"MCM: Ngày 14/06/2024, ngày hủy ĐKGD cổ phiếu của CTCP Giống bò sữa Mộc Châu"
-MIG,HOSE,2017-05-05,2026-11-27,huy_bat_buoc,"MIG: Ngày 13/01/2021, ngày hủy ĐKGD cổ phiếu của Tổng Công ty cổ phần Bảo Hiểm Quân Đội"
-MZG,HOSE,2024-11-12,2026-11-27,huy_bat_buoc,"MZG: Ngày 22/06/2026, ngày hủy ĐKGD cổ phiếu của CTCP Miza"
-PHT,KHÁC,,,huy_bat_buoc,PHT: Hủy niêm yết và ngày đăng ký cuối cùng 
-PTX,HNX,2018-07-30,2026-11-19,huy_bat_buoc,"PTX: Ngày 30/09/2024, ngày hủy ĐKGD cổ phiếu của CTCP Vận tải và dịch vụ Petrolimex Nghệ Tĩnh"
+LPB,HOSE,2017-10-05,2026-11-27,huy_dang_ky_gd,LPB: Thông báo về việc hủy đăng ký giao dịch đối với cổ phiếu của Ngân hàng TMCP Bưu điện Liên Việt (MCK: LPB)
+MCH,HOSE,2017-01-05,2026-11-27,huy_dang_ky_gd,"MCH: Ngày 18/12/2025, ngày hủy ĐKGD cổ phiếu của CTCP Hàng tiêu dùng Masan"
+MCM,HOSE,2020-12-18,2026-11-27,huy_dang_ky_gd,"MCM: Ngày 14/06/2024, ngày hủy ĐKGD cổ phiếu của CTCP Giống bò sữa Mộc Châu"
+MIG,HOSE,2017-05-05,2026-11-27,huy_dang_ky_gd,"MIG: Ngày 13/01/2021, ngày hủy ĐKGD cổ phiếu của Tổng Công ty cổ phần Bảo Hiểm Quân Đội"
+MZG,HOSE,2024-11-12,2026-11-27,huy_dang_ky_gd,"MZG: Ngày 22/06/2026, ngày hủy ĐKGD cổ phiếu của CTCP Miza"
+PHT,KHÁC,,,huy_dang_ky_gd,PHT: Hủy niêm yết và ngày đăng ký cuối cùng 
+PTX,HNX,2018-07-30,2026-11-19,huy_dang_ky_gd,"PTX: Ngày 30/09/2024, ngày hủy ĐKGD cổ phiếu của CTCP Vận tải và dịch vụ Petrolimex Nghệ Tĩnh"
 S91,KHÁC,,,huy_bat_buoc,S91: Quyết định và Thông báo hủy niêm yết
-SCI,HNX,2014-06-30,2026-11-26,huy_bat_buoc,"SCI: Ngày 25/12/2015, ngày hủy ĐKGD cổ phiếu của CTCP Xây dựng và Đầu tư Sông Đà 9"
-SDI,KHÁC,,,huy_bat_buoc,"SDI: Ngày 27/12/2019, ngày hủy ĐKGD cổ phiếu của Công ty cổ phần Đầu tư và Phát triển Đô thị Sài Đồng"
+SCI,HNX,2014-06-30,2026-11-26,huy_dang_ky_gd,"SCI: Ngày 25/12/2015, ngày hủy ĐKGD cổ phiếu của CTCP Xây dựng và Đầu tư Sông Đà 9"
+SDI,KHÁC,,,huy_dang_ky_gd,"SDI: Ngày 27/12/2019, ngày hủy ĐKGD cổ phiếu của Công ty cổ phần Đầu tư và Phát triển Đô thị Sài Đồng"
 SEL,KHÁC,,,huy_bat_buoc,SEL: Quyết định và Thông báo Hủy niêm yết
 SSS,KHÁC,,,huy_bat_buoc,SSS: Hủy niêm yết từ 13/07 để sáp nhập vào SD6
 SVS,KHÁC,,,huy_bat_buoc,SVS: Quyết định hủy niêm yết bắt buộc
@@ -1544,7 +1544,7 @@ DNS,UPCOM,,2021-07-13,huy_dang_ky_gd,DNS - Hủy đăng ký giao dịch trên s�
 DPS,HNX,2015-05-06,2024-07-25,chuyen_san,DPS - Chính thức giao dịch trên UPCoM
 DSS,UPCOM,,2021-06-11,huy_dang_ky_gd,DSS - Hủy đăng ký giao dịch trên sàn UPCoM | khong co gia
 DT4,UPCOM,2017-03-21,2022-07-07,huy_dang_ky_gd,DT4 - Hủy đăng ký giao dịch cổ phiếu trên sàn UPCoM
-DTN,UPCOM,,2020-10-21,huy_bat_buoc,DTN- Hủy ĐKGD trên sàn UPCoM | khong co gia
+DTN,UPCOM,,2020-10-21,huy_dang_ky_gd,DTN- Hủy ĐKGD trên sàn UPCoM | khong co gia
 DX2,UPCOM,,2019-05-22,huy_bat_buoc,DX2 - Tạm dừng giao dịch cổ phiếu trên sàn UPCOM trong 3 ngày | khong co gia
 EAD,UPCOM,2022-06-20,2022-06-20,huy_dang_ky_gd,EAD - Hủy đăng ký giao dịch cổ phiếu trên sàn UPCoM
 EMC,HOSE,2016-01-07,2023-07-13,huy_bat_buoc,EMC - Hủy niêm yết cổ phiếu trên sàn HOSE
@@ -1688,20 +1688,20 @@ THV,UPCOM,,,huy_bat_buoc,THV: Hủy niêm yết cổ phiếu THV của CTCP Tậ
 TKC,HNX,2009-12-01,2024-07-25,huy_bat_buoc,TKC - Hủy niêm yết cổ phiếu trên sàn HNX
 TKG,UPCOM,2021-04-09,2024-08-23,chuyen_san,TKG - Chuyển sàn từ UPCoM sang HNX
 TLT,UPCOM,2006-12-08,2026-02-03,huy_bat_buoc,Tạm dừng Niêm yết
-TNY,UPCOM,,2018-01-08,huy_bat_buoc,TNY: Ngày 08/01/2018; ngày hủy ĐKGD cổ phiếu của CTCP Đầu tư Xây dựng Thanh niên | khong co gia
+TNY,UPCOM,,2018-01-08,huy_dang_ky_gd,TNY: Ngày 08/01/2018; ngày hủy ĐKGD cổ phiếu của CTCP Đầu tư Xây dựng Thanh niên | khong co gia
 TRI,UPCOM,,2012-04-10,huy_bat_buoc,Tạm dừng Niêm yết | khong co gia
 TS4,HOSE,2002-08-08,2024-07-25,chuyen_san,TS4 - Chính thức giao dịch trên UPCoM
-TS5,UPCOM,,2022-04-04,huy_bat_buoc,TS5: Ngày 04/04/2022; ngày hủy ĐKGD cổ phiếu của Công ty cổ phần Trường Sơn 145 | khong co gia
+TS5,UPCOM,,2022-04-04,huy_dang_ky_gd,TS5: Ngày 04/04/2022; ngày hủy ĐKGD cổ phiếu của Công ty cổ phần Trường Sơn 145 | khong co gia
 TSM,UPCOM,,2015-06-12,huy_bat_buoc,TSM: Ngày 12/06/2015; ngày hủy niêm yết cổ phiếu của CTCP Xi măng  Tiên Sơn Hà Tây | khong co gia
 TST,HNX,2007-12-13,2026-10-09,chuyen_san,TST - Chuyển sàn từ HNX sang UPCoM
 TTB,HNX,2015-01-26,2024-07-25,chuyen_san,TTB - Chính thức niêm yết trên HOSE
 TTP,UPCOM,2006-12-05,2025-01-07,huy_bat_buoc,Tạm dừng Niêm yết
-TTR,UPCOM,,2019-02-13,huy_bat_buoc,TTR: Ngày 13/02/2019; ngày hủy ĐKGD cổ phiếu của CTCP Du lịch Thương mại và Đầu tư | khong co gia
-TTV,UPCOM,,2021-06-11,huy_bat_buoc,TTV: Ngày 11/06/2021; ngày hủy ĐKGD cổ phiếu của CTCP Thông tin Tín hiệu Đường sắt Vinh | khong co gia
+TTR,UPCOM,,2019-02-13,huy_dang_ky_gd,TTR: Ngày 13/02/2019; ngày hủy ĐKGD cổ phiếu của CTCP Du lịch Thương mại và Đầu tư | khong co gia
+TTV,UPCOM,,2021-06-11,huy_dang_ky_gd,TTV: Ngày 11/06/2021; ngày hủy ĐKGD cổ phiếu của CTCP Thông tin Tín hiệu Đường sắt Vinh | khong co gia
 TV1,HOSE,2010-09-23,2026-12-04,chuyen_san,TV1 - Chính thức giao dịch trên sàn UPCOM
 TVG,UPCOM,2010-07-20,2026-09-18,huy_bat_buoc,TVG - Tạm dừng giao dịch cổ phiếu trên sàn UPCOM trong 3 ngày
 TVP,UPCOM,2017-08-17,2023-10-24,huy_dang_ky_gd,TVP - Hủy đăng ký giao dịch cổ phiếu trên sàn UPCOM
-TVU,UPCOM,,2021-08-05,huy_bat_buoc,TVU: Ngày 05/08/2021; ngày hủy ĐKGD cổ phiếu của CTCP Công trình Đô thị Trà Vinh | khong co gia
+TVU,UPCOM,,2021-08-05,huy_dang_ky_gd,TVU: Ngày 05/08/2021; ngày hủy ĐKGD cổ phiếu của CTCP Công trình Đô thị Trà Vinh | khong co gia
 TVW,UPCOM,2017-12-12,2023-09-12,huy_dang_ky_gd,TVW - Hủy đăng ký giao dịch cổ phiếu trên sàn UPCOM
 V11,UPCOM,2013-01-16,2025-05-09,huy_bat_buoc,Tạm dừng Niêm yết
 V15,UPCOM,2009-12-17,2024-07-25,chuyen_san,Chuyển Sàn
@@ -1709,7 +1709,7 @@ VAT,HNX,2016-01-07,2023-02-24,chuyen_san,VAT - Chính thức giao dịch trên U
 VC5,HNX,2008-01-16,2025-05-30,chuyen_san,VC5-Chính thức đăng ký giao dịch trên UPCoM
 VDM,UPCOM,,2022-05-27,huy_dang_ky_gd,VDM - Hủy đăng ký giao dịch cổ phiếu trên sàn UPCoM | khong co gia
 VE2,HNX,2010-07-26,2025-09-19,chuyen_san,VE2 - Chuyển sàn từ HNX sang UPCoM
-VEE,UPCOM,,2020-01-22,huy_bat_buoc,VEE: Ngày 22/01/2020; ngày hủy ĐKGD cổ phiếu của CTCP Thiết bị Điện Cẩm Phả | khong co gia
+VEE,UPCOM,,2020-01-22,huy_dang_ky_gd,VEE: Ngày 22/01/2020; ngày hủy ĐKGD cổ phiếu của CTCP Thiết bị Điện Cẩm Phả | khong co gia
 VFMVF4,UPCOM,,,huy_bat_buoc,VFMVF4: Quyết định hủy niêm yết chứng chỉ quỹ | khong co gia
 VIA,UPCOM,,2012-05-29,huy_bat_buoc,Tạm dừng Niêm yết | khong co gia
 VIS,HOSE,,2022-04-22,huy_bat_buoc,VIS - Hủy niêm yết trên sàn HOSE | khong co gia
@@ -1723,13 +1723,13 @@ VSF,UPCOM,2018-04-23,2026-12-04,huy_bat_buoc,VSF - Tạm dừng giao dịch cổ
 VSG,UPCOM,2008-09-18,2026-12-04,huy_bat_buoc,Tạm dừng Niêm yết
 VSP,UPCOM,2016-01-07,2022-07-28,huy_bat_buoc,Tạm dừng Niêm yết
 VST,UPCOM,2009-02-26,2026-12-04,huy_bat_buoc,Tạm dừng Niêm yết
-VT1,UPCOM,,2020-05-26,huy_bat_buoc,VT1: Ngày 26/05/2020; ngày hủy ĐKGD cổ phiếu của CTCP Vật tư Bến Thành | khong co gia
-VT8,UPCOM,,2019-11-28,huy_bat_buoc,VT8: Ngày 28/11/2019; ngày hủy ĐKGD cổ phiếu của CTCP Dịch vụ Vận tải ô tô số 8 | khong co gia
+VT1,UPCOM,,2020-05-26,huy_dang_ky_gd,VT1: Ngày 26/05/2020; ngày hủy ĐKGD cổ phiếu của CTCP Vật tư Bến Thành | khong co gia
+VT8,UPCOM,,2019-11-28,huy_dang_ky_gd,VT8: Ngày 28/11/2019; ngày hủy ĐKGD cổ phiếu của CTCP Dịch vụ Vận tải ô tô số 8 | khong co gia
 VTF,UPCOM,,,huy_bat_buoc,VTF: Quyết định hủy niêm yết cổ phiếu | khong co gia
 VTL,HNX,2005-01-08,2025-10-09,chuyen_san,VTL - Chuyển sàn từ HNX sang UPCoM
 VTS,HNX,2006-09-20,2026-08-19,chuyen_san,VTS - Chính thức giao dịch trên UPCoM
 VXB,HNX,2010-06-22,2026-12-04,chuyen_san,VXB - Chuyển sàn từ HNX sang UPCoM
-WTN,UPCOM,,2020-09-04,huy_bat_buoc,WTN: Ngày 04/09/2020; ngày hủy ĐKGD cổ phiếu của CTCP Cấp thoát nước Tây Ninh | khong co gia
-X18,UPCOM,,2020-07-17,huy_bat_buoc,X18: Ngày 17/07/2020; ngày hủy ĐKGD cổ phiếu của CTCP Xi măng X18 | khong co gia
+WTN,UPCOM,,2020-09-04,huy_dang_ky_gd,WTN: Ngày 04/09/2020; ngày hủy ĐKGD cổ phiếu của CTCP Cấp thoát nước Tây Ninh | khong co gia
+X18,UPCOM,,2020-07-17,huy_dang_ky_gd,X18: Ngày 17/07/2020; ngày hủy ĐKGD cổ phiếu của CTCP Xi măng X18 | khong co gia
 XDC,UPCOM,2022-12-01,2023-12-28,huy_dang_ky_gd,XDC - Hủy đăng ký giao dịch cổ phiếu trên sàn UPCOM
-YRC,UPCOM,,2021-08-13,huy_bat_buoc,YRC: Ngày 13/08/2021; ngày hủy ĐKGD cổ phiếu của CTCP Đường sắt Yên Lào | khong co gia
+YRC,UPCOM,,2021-08-13,huy_dang_ky_gd,YRC: Ngày 13/08/2021; ngày hủy ĐKGD cổ phiếu của CTCP Đường sắt Yên Lào | khong co gia
