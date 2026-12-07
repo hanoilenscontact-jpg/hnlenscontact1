@@ -7,3 +7,4 @@ Mỗi thư mục `YYYYMMDD_chude/` gồm: `LUAT_CHOT_TRUOC_*.md` (luật chốt 
 - 20261128_tang_nong — chỉ báo kỹ thuật; tránh mã tăng nóng
 - 20261128_di_len_em — mã đi êm vs lắc
 - 20261128_danh_gia_tin_cay — placebo 200 lần, Deflated Sharpe, bootstrap, chi phí, sức chứa, thiên lệch sống sót
+- 20261206_S0_vs_ETF_MA40 — S0 so với ETF VN30 + MA40; RS 10/20/30 + placebo; bỏ họ Vin; ghép Bản 4; lệnh lỗ sâu; mã tăng nóng; nền giá yên + kéo-xả (bộ lọc A đạt); Bản 4 + A. Handoff: handoff/HANDOFF_07122026_toi.md
