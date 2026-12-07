@@ -8,3 +8,4 @@ Mỗi thư mục `YYYYMMDD_chude/` gồm: `LUAT_CHOT_TRUOC_*.md` (luật chốt 
 - 20261128_di_len_em — mã đi êm vs lắc
 - 20261128_danh_gia_tin_cay — placebo 200 lần, Deflated Sharpe, bootstrap, chi phí, sức chứa, thiên lệch sống sót
 - 20261206_S0_vs_ETF_MA40 — S0 so với ETF VN30 + MA40; RS 10/20/30 + placebo; bỏ họ Vin; ghép Bản 4; lệnh lỗ sâu; mã tăng nóng; nền giá yên + kéo-xả (bộ lọc A đạt); Bản 4 + A. Handoff: handoff/HANDOFF_07122026_toi.md
+- 20261208_S0_hoc_2013_17 — học quy luật từ lệnh S0+A 2013–17, kiểm 2018–26; 12 đặc điểm, không đặc điểm nào đạt t ≥ 3; chỉ BD và thứ hạng cùng chiều cả 3 giai đoạn (đã có trong S0+A); không có quy luật mới
