@@ -1,7 +1,7 @@
 {
  "start": "2026-12-04",
  "capital": 1000000000.0,
- "last_day": "2026-12-04",
+ "last_day": "2026-12-07",
  "cash": 1000000000.0,
  "equity_last": 1000000000.0,
  "hold": {},
@@ -10,9 +10,6 @@
  "pend_sell": [],
  "pend_buy": [],
  "stopped": [],
- "plan": {
-  "after": "2026-12-04",
-  "target": []
- },
+ "plan": null,
  "vni0": 1659.55
 }
