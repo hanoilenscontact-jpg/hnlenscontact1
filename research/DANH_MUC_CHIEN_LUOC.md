@@ -69,6 +69,9 @@ G = giá/khối lượng ngày (CÓ, 2007–nay, thiếu mã hủy trước 2022
 | F13 | **Kéo về EMA50 + RSI14 (40–60, đang tăng)** | — | Giá hồi về EMA50 trong xu hướng tăng, RSI trung tính đang lên | G | Đã thử 07/12 (`20261207_EMA_RSI_keo_ve`): TRƯỢT |
 | F14 | **Xếp hạng MAD (MA21 / MA200)** | — | Độ lệch MA ngắn so MA dài làm thước xếp hạng | G | Đã thử 07/12 (`20261207_MAD`): TRƯỢT |
 | F15 | **Kéo về EMA50 + phá trendline + RSI cắt lên 40/50** | — | Hồi về EMA + phá trendline giảm + RSI vượt ngưỡng | G | Đã thử 08/12 (`20261208_EMA_TL_RSI`): TRƯỢT (0–7/50 placebo) |
+| F16 | **EMA20 cắt lên EMA50 + VR ≥ 1 + higher high + không rung lắc/kéo xả** | — | Bắt điểm bắt đầu sóng, lọc đầu cơ | G | Đã thử 08/12 (`20261208_EMA_cat_len`): TRƯỢT (29/50 placebo; TK 4,2%/năm) |
+| F17 | **EMA20 cắt lên EMA50 + RSI > 50 + MACD > 0 + không rung lắc/kéo xả** | — | Như F16, thay VR/HH bằng RSI/MACD | G | Đã thử 08/12 (`20261208_F17_EMA_RSI_MACD`): TRƯỢT sát (42/50); TK 11,6%/năm, bỏ 2021 còn 6,3%. Lọc lỗ sâu, mã tăng nóng, LNST, góc cắt: đều trượt (`20261208_F17_*`, `20261209_F17_co_ban`, `20261209_goc_cat_EMA`) |
+| F18 | **Lọc thêm cho S0+A / Bản 4: chờ về EMA5/10, vượt EMA5/10, góc 5 phiên, góc lúc cắt EMA20/50, "leo đều" (Frog in the Pan; cắt thoải ≥ 60 phiên)** | Da, Gurun & Warachka 2014* (leo đều) | Canh điểm vào / chọn kiểu tăng | G | Đã thử 08–09/12 (`20261208_S0_cho_EMA`, `20261208_S0_vuot_EMA`, `20261209_goc_S0A_Ban4`, `20261209_goc_tai_diem_cat`, `20261209_leo_deu`): TẤT CẢ TRƯỢT. Góc cắt không tách thắng/thua lớn (`20261209_goc_thang_thua`) |
 
 ## G. Không phù hợp điều kiện của anh (ghi để khỏi xét lại)
 Dispersion, gamma scalping, box spread (cần quyền chọn); funding rate (tiền mã hóa); trái phiếu chuyển đổi, cặp mã (cần bán khống). Mất cân bằng phiên ATC: cần dữ liệu sổ lệnh lúc ATC (D10), chưa chắc sàn VN công bố → kiểm tra, nếu không có: KO.
