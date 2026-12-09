@@ -1,7 +1,10 @@
 """
 CHAY THU TREN GIAY (paper trade) - "Gan dinh 52 tuan", 20 ma, thay 2 ma yeu nhat/tuan, trendline tuan,
 ban giam san, loc VN-Index MA40 tuan (duoi MA40: khong mua moi, bo dan 2 ma/tuan).
-Khong dat lenh that. Cung logic voi backtest 'G2 MA40 bo dan 2 ma' (research/20261128_loc_MA40_VNI).
+Tu 10/12/2026: chay ban S0+A = S0 + bo loc A (khong MUA MOI ma tang >30%/20 phien neu ty le bien dong
+BD > 1,1; ma dang giu van ban theo luat S0). Tat bo loc: bien moi truong LOCA=0.
+Khong dat lenh that. Cung logic voi backtest 'G2 MA40 bo dan 2 ma' (research/20261128_loc_MA40_VNI) + bo loc A
+(research/20261206_S0_vs_ETF_MA40/LUAT_CHOT_TRUOC_nen_yen_keo_xa.md).
 
 Cach chay moi ngay sau khi du lieu gia dong cua da cap nhat (xem HERMES_PAPER_TRADE.md):
   python3 paper_v2.py --data data --out paper
@@ -52,6 +55,19 @@ C, HI, LIQ, TL = R(C), R(HI), R(LIQ), R(TL)
 O = pd.DataFrame(O).reindex(days); CL = pd.DataFrame(CL).reindex(days); CF = CL.ffill()
 last_day = CL.apply(lambda s: s.last_valid_index())
 sc = C / HI.rolling(52, min_periods=52).max()
+# ---- bo loc A (S0+A): chan MUA MOI ma tang >30%/20 phien khi BD > 1,1 (giu nguyen ma dang co) ----
+LOCA = os.environ.get("LOCA", "1") != "0"
+_P = CL.ffill()
+_r = _P.pct_change(fill_method=None)
+BDd = _r.shift(21).rolling(40, min_periods=30).std() / _r.shift(81).rolling(60, min_periods=45).std()
+HOTd = _P.pct_change(20, fill_method=None) > 0.30
+BDw = BDd.resample("W-FRI").last().reindex(weeks)
+HOTw = HOTd.resample("W-FRI").last().reindex(weeks).fillna(False).astype(bool)
+calm = (BDw <= 1.1).fillna(True)                       # thieu du lieu -> khong chan
+BUYOK = (~(HOTw & ~calm)) if LOCA else pd.DataFrame(True, index=HOTw.index, columns=HOTw.columns)
+def buy_ok(x, t):                                      # False = bi loc A chan mua moi
+    return bool(BUYOK.at[t, x]) if (x in BUYOK.columns and t in BUYOK.index) else True
+
 elig = (LIQ >= MIN_VALUE) & C.notna()
 rank_all = sc.where(elig).rank(axis=1, ascending=False)
 uni = pd.read_csv(f"{a.data}/universe_history.csv")
@@ -156,17 +172,23 @@ for D in todo:
         t = wk_label(D)
         if t not in sc.index: t = sc.index[-1]
         s_ = sc.loc[t][elig.loc[t]].dropna()
-        ok40 = bool(ok40_all.loc[t]); removed, reason = set(), {}
+        ok40 = bool(ok40_all.loc[t]); removed, reason, block = set(), {}, []
         if len(s_) < 2 * N:
             cur = set()
         else:
             cur = {x for x in cur if x in s_.index}
             if ok40:
-                if not cur: cur = set(s_.nlargest(N).index)
+                if not cur:
+                    cur = set()
+                    for x in s_.sort_values(ascending=False).index:
+                        if len(cur) >= N: break
+                        if not buy_ok(x, t): block.append(x); continue
+                        cur.add(x)
                 else:
                     removed = set(s_[list(cur)].nsmallest(K_REPL).index); cur -= removed
                     for x in s_.sort_values(ascending=False).index:
                         if len(cur) >= N: break
+                        if not buy_ok(x, t): block.append(x); continue
                         cur.add(x)
             elif cur:
                 removed = set(s_[list(cur)].nsmallest(K_REPL).index); cur -= removed
@@ -179,7 +201,8 @@ for D in todo:
             if tl.get(x, 0) != 1: return "thủng trendline tuần (giá đóng cửa tuần dưới đường hỗ trợ)"
             return "VN-Index dưới MA40: không mua mới"
         regime = (f"VN-Index {idx[D]:,.2f} đang {'TRÊN' if ok40 else 'DƯỚI'} MA40 tuần ({ma40_all.loc[t]:,.2f}) → " +
-                  ("chế độ bình thường: thay 2 mã yếu nhất, lấp đủ 20 mã" if ok40 else "chế độ THẬN TRỌNG: không mua mới, mỗi tuần bỏ dần 2 mã yếu nhất"))
+                  ("chế độ bình thường: thay 2 mã yếu nhất, lấp đủ 20 mã" if ok40 else "chế độ THẬN TRỌNG: không mua mới, mỗi tuần bỏ dần 2 mã yếu nhất") +
+                  (" · bản S0+A: chặn mã tăng nóng >30%/20 phiên khi BD>1,1" if LOCA else " · bản S0 (bộ lọc A TẮT)"))
         if sells or buys:
             L = [f"📊 PAPER TRADE – tín hiệu cuối tuần {D:%d/%m/%Y} (đặt mua/bán ở giá mở cửa phiên giao dịch kế tiếp)", regime, ""]
             if sells:
@@ -192,6 +215,8 @@ for D in todo:
                 for x in buys:
                     c = CF.at[D, x]; sh = int((eq / N) // (px_vnd(x, c) * (1 + FEE)) // LOT * LOT)
                     L.append(f"• {x} ({san(x)}) – hạng #{int(rank_all.at[t, x])}, giá đóng cửa {c} = {sc.at[t, x]*100:.1f}% đỉnh 52 tuần; mua ~{sh:,} cp (~{vnd(sh*px_vnd(x,c))})")
+            if block:
+                L.append("⛔ Lọc A chặn mua mới (tăng >30%/20 phiên VÀ BD>1,1): " + ", ".join(sorted(block)))
             keep = sorted(set(hold) & tgt)
             L.append(f"GIỮ NGUYÊN ({len(keep)}): " + ", ".join(keep))
             L.append("Lưu ý: giá lấy từ dữ liệu đã điều chỉnh cổ tức/chia tách nên có thể lệch nhẹ so với bảng giá thật; đây chỉ là paper trade để theo dõi, chưa phải lệnh thật.")
