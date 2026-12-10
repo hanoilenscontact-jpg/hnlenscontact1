@@ -1,0 +1,49 @@
+{'S0+A (moc)': {'cagr': np.float64(23.75), 'bo2021': np.float64(19.65), 'h1': np.float64(28.69), 'sut': np.float64(-18.2), 'sharpe': np.float64(1.49), 'h2_bo2021': np.float64(9.77)}, 'Ban chinh DD60 top20% x50%': {'cagr': np.float64(22.01), 'bo2021': np.float64(18.53), 'h1': np.float64(27.64), 'sut': np.float64(-17.2), 'sharpe': np.float64(1.49), 'h2_bo2021': np.float64(8.59), 'ty_le_lenh_giam': 15.1}} 5
+placebo {'cagr': np.float64(22.01), 'bo2021': np.float64(18.53), 'h1': np.float64(27.64), 'sut': np.float64(-17.2), 'sharpe': np.float64(1.49), 'h2_bo2021': np.float64(8.59), 'ty_le_lenh_giam': 15.1, 'pl_tv': 18.28, 'hon_pl': '30/50'} 127
+{'cagr': np.float64(22.06), 'bo2021': np.float64(18.47), 'h1': np.float64(28.22), 'sut': np.float64(-17.6), 'sharpe': np.float64(1.47), 'h2_bo2021': np.float64(7.88), 'cua_so': 30, 'top': 0.1, 'ty_trong': 0.3}
+{'cagr': np.float64(22.55), 'bo2021': np.float64(18.81), 'h1': np.float64(28.36), 'sut': np.float64(-17.8), 'sharpe': np.float64(1.48), 'h2_bo2021': np.float64(8.43), 'cua_so': 30, 'top': 0.1, 'ty_trong': 0.5}
+{'cagr': np.float64(23.03), 'bo2021': np.float64(19.15), 'h1': np.float64(28.49), 'sut': np.float64(-18.0), 'sharpe': np.float64(1.48), 'h2_bo2021': np.float64(8.97), 'cua_so': 30, 'top': 0.1, 'ty_trong': 0.7}
+{'cagr': np.float64(21.68), 'bo2021': np.float64(18.52), 'h1': np.float64(27.97), 'sut': np.float64(-16.8), 'sharpe': np.float64(1.55), 'h2_bo2021': np.float64(8.23), 'cua_so': 30, 'top': 0.2, 'ty_trong': 0.3}
+{'cagr': np.float64(22.3), 'bo2021': np.float64(18.86), 'h1': np.float64(28.19), 'sut': np.float64(-17.2), 'sharpe': np.float64(1.53), 'h2_bo2021': np.float64(8.69), 'cua_so': 30, 'top': 0.2, 'ty_trong': 0.5}
+{'cagr': np.float64(22.88), 'bo2021': np.float64(19.18), 'h1': np.float64(28.4), 'sut': np.float64(-17.6), 'sharpe': np.float64(1.52), 'h2_bo2021': np.float64(9.12), 'cua_so': 30, 'top': 0.2, 'ty_trong': 0.7}
+{'cagr': np.float64(21.16), 'bo2021': np.float64(18.17), 'h1': np.float64(26.57), 'sut': np.float64(-16.8), 'sharpe': np.float64(1.61), 'h2_bo2021': np.float64(8.95), 'cua_so': 30, 'top': 0.3, 'ty_trong': 0.3}
+{'cagr': np.float64(21.91), 'bo2021': np.float64(18.6), 'h1': np.float64(27.16), 'sut': np.float64(-17.2), 'sharpe': np.float64(1.58), 'h2_bo2021': np.float64(9.21), 'cua_so': 30, 'top': 0.3, 'ty_trong': 0.5}
+{'cagr': np.float64(22.65), 'bo2021': np.float64(19.01), 'h1': np.float64(27.77), 'sut': np.float64(-17.6), 'sharpe': np.float64(1.54), 'h2_bo2021': np.float64(9.43), 'cua_so': 30, 'top': 0.3, 'ty_trong': 0.7}
+{'cagr': np.float64(22.24), 'bo2021': np.float64(18.74), 'h1': np.float64(27.95), 'sut': np.float64(-17.6), 'sharpe': np.float64(1.47), 'h2_bo2021': np.float64(8.69), 'cua_so': 60, 'top': 0.1, 'ty_trong': 0.3}
+{'cagr': np.float64(22.67), 'bo2021': np.float64(19.0), 'h1': np.float64(28.17), 'sut': np.float64(-17.8), 'sharpe': np.float64(1.48), 'h2_bo2021': np.float64(9.0), 'cua_so': 60, 'top': 0.1, 'ty_trong': 0.5}
+{'cagr': np.float64(23.11), 'bo2021': np.float64(19.26), 'h1': np.float64(28.37), 'sut': np.float64(-18.0), 'sharpe': np.float64(1.48), 'h2_bo2021': np.float64(9.31), 'cua_so': 60, 'top': 0.1, 'ty_trong': 0.7}
+{'cagr': np.float64(21.29), 'bo2021': np.float64(18.08), 'h1': np.float64(27.2), 'sut': np.float64(-16.8), 'sharpe': np.float64(1.48), 'h2_bo2021': np.float64(8.13), 'cua_so': 60, 'top': 0.2, 'ty_trong': 0.3}
+{'cagr': np.float64(22.01), 'bo2021': np.float64(18.53), 'h1': np.float64(27.64), 'sut': np.float64(-17.2), 'sharpe': np.float64(1.49), 'h2_bo2021': np.float64(8.59), 'cua_so': 60, 'top': 0.2, 'ty_trong': 0.5}
+{'cagr': np.float64(22.71), 'bo2021': np.float64(18.98), 'h1': np.float64(28.07), 'sut': np.float64(-17.6), 'sharpe': np.float64(1.49), 'h2_bo2021': np.float64(9.05), 'cua_so': 60, 'top': 0.2, 'ty_trong': 0.7}
+{'cagr': np.float64(20.63), 'bo2021': np.float64(17.55), 'h1': np.float64(26.3), 'sut': np.float64(-16.2), 'sharpe': np.float64(1.53), 'h2_bo2021': np.float64(7.97), 'cua_so': 60, 'top': 0.3, 'ty_trong': 0.3}
+{'cagr': np.float64(21.52), 'bo2021': np.float64(18.14), 'h1': np.float64(26.95), 'sut': np.float64(-16.8), 'sharpe': np.float64(1.52), 'h2_bo2021': np.float64(8.5), 'cua_so': 60, 'top': 0.3, 'ty_trong': 0.5}
+{'cagr': np.float64(22.41), 'bo2021': np.float64(18.74), 'h1': np.float64(27.64), 'sut': np.float64(-17.3), 'sharpe': np.float64(1.51), 'h2_bo2021': np.float64(9.01), 'cua_so': 60, 'top': 0.3, 'ty_trong': 0.7}
+{'cagr': np.float64(21.84), 'bo2021': np.float64(18.35), 'h1': np.float64(27.76), 'sut': np.float64(-17.6), 'sharpe': np.float64(1.44), 'h2_bo2021': np.float64(8.11), 'cua_so': 90, 'top': 0.1, 'ty_trong': 0.3}
+{'cagr': np.float64(22.39), 'bo2021': np.float64(18.72), 'h1': np.float64(28.02), 'sut': np.float64(-17.8), 'sharpe': np.float64(1.45), 'h2_bo2021': np.float64(8.58), 'cua_so': 90, 'top': 0.1, 'ty_trong': 0.5}
+{'cagr': np.float64(22.93), 'bo2021': np.float64(19.09), 'h1': np.float64(28.29), 'sut': np.float64(-18.0), 'sharpe': np.float64(1.47), 'h2_bo2021': np.float64(9.06), 'cua_so': 90, 'top': 0.1, 'ty_trong': 0.7}
+{'cagr': np.float64(21.5), 'bo2021': np.float64(18.27), 'h1': np.float64(26.67), 'sut': np.float64(-16.8), 'sharpe': np.float64(1.49), 'h2_bo2021': np.float64(9.05), 'cua_so': 90, 'top': 0.2, 'ty_trong': 0.3}
+{'cagr': np.float64(22.14), 'bo2021': np.float64(18.66), 'h1': np.float64(27.25), 'sut': np.float64(-17.2), 'sharpe': np.float64(1.49), 'h2_bo2021': np.float64(9.23), 'cua_so': 90, 'top': 0.2, 'ty_trong': 0.5}
+{'cagr': np.float64(22.79), 'bo2021': np.float64(19.06), 'h1': np.float64(27.84), 'sut': np.float64(-17.6), 'sharpe': np.float64(1.49), 'h2_bo2021': np.float64(9.45), 'cua_so': 90, 'top': 0.2, 'ty_trong': 0.7}
+{'cagr': np.float64(20.24), 'bo2021': np.float64(17.2), 'h1': np.float64(25.61), 'sut': np.float64(-16.2), 'sharpe': np.float64(1.48), 'h2_bo2021': np.float64(7.96), 'cua_so': 90, 'top': 0.3, 'ty_trong': 0.3}
+{'cagr': np.float64(21.25), 'bo2021': np.float64(17.9), 'h1': np.float64(26.51), 'sut': np.float64(-16.8), 'sharpe': np.float64(1.49), 'h2_bo2021': np.float64(8.46), 'cua_so': 90, 'top': 0.3, 'ty_trong': 0.5}
+{'cagr': np.float64(22.25), 'bo2021': np.float64(18.59), 'h1': np.float64(27.38), 'sut': np.float64(-17.3), 'sharpe': np.float64(1.49), 'h2_bo2021': np.float64(8.97), 'cua_so': 90, 'top': 0.3, 'ty_trong': 0.7}
+                             cagr bo2021     h1   sut sharpe h2_bo2021 ty_le_lenh_giam  pl_tv hon_pl
+S0+A (moc)                  23.75  19.65  28.69 -18.2   1.49      9.77             NaN    NaN    NaN
+Ban chinh DD60 top20% x50%  22.01  18.53  27.64 -17.2   1.49      8.59            15.1  18.28  30/50
+      S0+A (moc)  Ban chinh
+date                       
+2013        39.7       35.3
+2014        31.1       30.6
+2015         9.4       10.6
+2016        23.5       25.9
+2017        71.8       63.9
+2018        13.1       12.2
+2019        21.5       21.8
+2020        41.8       39.1
+2021        91.1       77.1
+2022        -6.5       -6.7
+2023        -1.5       -1.0
+2024        23.8       18.9
+2025        19.0       17.1
+2026        -9.9       -9.2
+luoi hon moc (bo2021): 0 /27

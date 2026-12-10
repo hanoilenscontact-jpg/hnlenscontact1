@@ -1,0 +1,97 @@
+cl,mau,dd,gd,ss,n_a,n_b,tv_a,tv_b,tb_a,tb_b,t
+S0+A,dao dong manh,so_dinh52,ca ky,thang/thua,111,182,0.986,0.995,0.96,0.969,-1.42
+S0+A,dao dong manh,so_dinh52,ca ky,thang lon/thua lon,22,30,0.985,1.0,0.963,0.984,-1.6
+S0+A,dao dong manh,so_dinh52,2013-19,thang/thua,68,99,0.977,0.982,0.953,0.959,-0.7
+S0+A,dao dong manh,so_dinh52,2013-19,thang lon/thua lon,12,17,0.951,1.0,0.937,0.977,-2.0
+S0+A,dao dong manh,so_dinh52,2020-26,thang/thua,43,83,0.998,1.0,0.972,0.981,-1.04
+S0+A,dao dong manh,so_dinh52,2020-26,thang lon/thua lon,10,13,1.0,1.0,0.994,0.993,0.24
+S0+A,dao dong manh,so_dinh60,ca ky,thang/thua,111,182,0.989,0.995,0.964,0.972,-1.34
+S0+A,dao dong manh,so_dinh60,ca ky,thang lon/thua lon,22,30,0.985,1.0,0.965,0.986,-1.75
+S0+A,dao dong manh,so_dinh60,2013-19,thang/thua,68,99,0.978,0.982,0.959,0.963,-0.62
+S0+A,dao dong manh,so_dinh60,2013-19,thang lon/thua lon,12,17,0.959,1.0,0.941,0.981,-2.18
+S0+A,dao dong manh,so_dinh60,2020-26,thang/thua,43,83,0.998,1.0,0.972,0.981,-1.04
+S0+A,dao dong manh,so_dinh60,2020-26,thang lon/thua lon,10,13,1.0,1.0,0.994,0.993,0.24
+S0+A,dao dong manh,phien_tu_dinh52,ca ky,thang/thua,111,182,0.0,0.0,12.216,11.725,0.12
+S0+A,dao dong manh,phien_tu_dinh52,ca ky,thang lon/thua lon,22,30,0.0,0.0,9.227,10.067,-0.09
+S0+A,dao dong manh,phien_tu_dinh52,2013-19,thang/thua,68,99,3.0,1.0,16.206,19.424,-0.49
+S0+A,dao dong manh,phien_tu_dinh52,2013-19,thang lon/thua lon,12,17,2.5,0.0,16.917,16.588,0.02
+S0+A,dao dong manh,phien_tu_dinh52,2020-26,thang/thua,43,83,0.0,0.0,5.907,2.542,0.95
+S0+A,dao dong manh,phien_tu_dinh52,2020-26,thang lon/thua lon,10,13,0.0,0.0,0.0,1.538,-1.32
+S0+A,dao dong manh,tang_tu_day52,ca ky,thang/thua,111,182,141.7,175.144,191.702,207.411,-0.85
+S0+A,dao dong manh,tang_tu_day52,ca ky,thang lon/thua lon,22,30,142.523,205.735,179.611,254.431,-1.6
+S0+A,dao dong manh,tang_tu_day52,2013-19,thang/thua,68,99,141.565,174.997,160.321,216.88,-2.78
+S0+A,dao dong manh,tang_tu_day52,2013-19,thang lon/thua lon,12,17,117.967,215.552,120.674,248.917,-3.07
+S0+A,dao dong manh,tang_tu_day52,2020-26,thang/thua,43,83,154.913,175.29,241.329,196.117,1.29
+S0+A,dao dong manh,tang_tu_day52,2020-26,thang lon/thua lon,10,13,173.834,187.215,250.335,261.642,-0.13
+S0+A,tat ca,so_dinh52,ca ky,thang/thua,630,824,0.985,0.987,0.97,0.972,-0.86
+S0+A,tat ca,so_dinh52,ca ky,thang lon/thua lon,113,67,0.989,1.0,0.976,0.989,-2.63
+S0+A,tat ca,so_dinh52,2013-19,thang/thua,393,421,0.981,0.984,0.963,0.964,-0.33
+S0+A,tat ca,so_dinh52,2013-19,thang lon/thua lon,74,33,0.985,1.0,0.968,0.984,-1.98
+S0+A,tat ca,so_dinh52,2020-26,thang/thua,237,403,0.989,0.991,0.982,0.98,0.66
+S0+A,tat ca,so_dinh52,2020-26,thang lon/thua lon,39,34,0.996,1.0,0.991,0.994,-0.76
+S0+A,tat ca,so_dinh60,ca ky,thang/thua,630,824,0.986,0.989,0.977,0.976,0.34
+S0+A,tat ca,so_dinh60,ca ky,thang lon/thua lon,113,67,0.991,1.0,0.983,0.99,-2.07
+S0+A,tat ca,so_dinh60,2013-19,thang/thua,393,421,0.984,0.986,0.973,0.971,0.84
+S0+A,tat ca,so_dinh60,2013-19,thang lon/thua lon,74,33,0.988,1.0,0.978,0.986,-1.46
+S0+A,tat ca,so_dinh60,2020-26,thang/thua,237,403,0.992,0.992,0.982,0.981,0.46
+S0+A,tat ca,so_dinh60,2020-26,thang lon/thua lon,39,34,0.996,1.0,0.992,0.994,-0.68
+S0+A,tat ca,phien_tu_dinh52,ca ky,thang/thua,630,825,1.0,1.0,25.892,21.007,1.69
+S0+A,tat ca,phien_tu_dinh52,ca ky,thang lon/thua lon,113,67,0.0,0.0,30.575,7.284,3.15
+S0+A,tat ca,phien_tu_dinh52,2013-19,thang/thua,393,422,2.0,2.0,32.025,27.332,1.11
+S0+A,tat ca,phien_tu_dinh52,2013-19,thang lon/thua lon,74,33,2.0,0.0,35.135,12.788,2.01
+S0+A,tat ca,phien_tu_dinh52,2020-26,thang/thua,237,403,0.0,0.0,15.722,14.385,0.37
+S0+A,tat ca,phien_tu_dinh52,2020-26,thang lon/thua lon,39,34,0.0,0.0,21.923,1.941,1.87
+S0+A,tat ca,tang_tu_day52,ca ky,thang/thua,630,824,82.917,86.052,110.666,114.619,-0.71
+S0+A,tat ca,tang_tu_day52,ca ky,thang lon/thua lon,113,67,90.323,115.043,117.299,182.205,-2.74
+S0+A,tat ca,tang_tu_day52,2013-19,thang/thua,393,421,83.333,89.777,107.401,121.718,-1.93
+S0+A,tat ca,tang_tu_day52,2013-19,thang lon/thua lon,74,33,90.458,123.333,115.998,201.14,-2.65
+S0+A,tat ca,tang_tu_day52,2020-26,thang/thua,237,403,81.897,79.242,116.08,107.203,0.99
+S0+A,tat ca,tang_tu_day52,2020-26,thang lon/thua lon,39,34,82.258,89.205,119.766,163.826,-1.23
+Ban 4,dao dong manh,so_dinh52,ca ky,thang/thua,128,149,0.967,0.962,0.955,0.954,0.24
+Ban 4,dao dong manh,so_dinh52,ca ky,thang lon/thua lon,33,55,0.965,0.961,0.95,0.955,-0.64
+Ban 4,dao dong manh,so_dinh52,2013-19,thang/thua,42,47,0.961,0.968,0.95,0.954,-0.44
+Ban 4,dao dong manh,so_dinh52,2013-19,thang lon/thua lon,14,15,0.961,0.983,0.947,0.958,-0.76
+Ban 4,dao dong manh,so_dinh52,2020-26,thang/thua,86,102,0.975,0.961,0.958,0.955,0.64
+Ban 4,dao dong manh,so_dinh52,2020-26,thang lon/thua lon,19,40,0.965,0.96,0.953,0.954,-0.14
+Ban 4,dao dong manh,so_dinh60,ca ky,thang/thua,128,149,0.98,0.979,0.967,0.966,0.13
+Ban 4,dao dong manh,so_dinh60,ca ky,thang lon/thua lon,33,55,0.982,0.979,0.967,0.966,0.19
+Ban 4,dao dong manh,so_dinh60,2013-19,thang/thua,42,47,0.967,0.984,0.96,0.969,-1.35
+Ban 4,dao dong manh,so_dinh60,2013-19,thang lon/thua lon,14,15,0.966,0.99,0.961,0.97,-0.77
+Ban 4,dao dong manh,so_dinh60,2020-26,thang/thua,86,102,0.982,0.975,0.97,0.965,1.25
+Ban 4,dao dong manh,so_dinh60,2020-26,thang lon/thua lon,19,40,0.983,0.972,0.971,0.964,1.02
+Ban 4,dao dong manh,phien_tu_dinh52,ca ky,thang/thua,128,149,8.0,7.0,48.258,39.53,1.01
+Ban 4,dao dong manh,phien_tu_dinh52,ca ky,thang lon/thua lon,33,55,37.0,7.0,84.212,37.8,2.55
+Ban 4,dao dong manh,phien_tu_dinh52,2013-19,thang/thua,42,47,12.5,6.0,42.952,39.894,0.21
+Ban 4,dao dong manh,phien_tu_dinh52,2013-19,thang lon/thua lon,14,15,42.5,3.0,74.357,30.533,1.45
+Ban 4,dao dong manh,phien_tu_dinh52,2020-26,thang/thua,86,102,4.0,8.5,50.849,39.363,1.07
+Ban 4,dao dong manh,phien_tu_dinh52,2020-26,thang lon/thua lon,19,40,37.0,7.0,91.474,40.525,2.16
+Ban 4,dao dong manh,tang_tu_day52,ca ky,thang/thua,128,149,110.3,96.402,134.183,124.789,0.82
+Ban 4,dao dong manh,tang_tu_day52,ca ky,thang lon/thua lon,33,55,112.963,100.796,140.139,122.623,0.73
+Ban 4,dao dong manh,tang_tu_day52,2013-19,thang/thua,42,47,108.017,104.66,158.414,138.939,0.77
+Ban 4,dao dong manh,tang_tu_day52,2013-19,thang lon/thua lon,14,15,119.351,97.69,175.626,106.227,1.41
+Ban 4,dao dong manh,tang_tu_day52,2020-26,thang/thua,86,102,110.45,93.384,122.349,118.268,0.35
+Ban 4,dao dong manh,tang_tu_day52,2020-26,thang lon/thua lon,19,40,108.1,100.973,113.99,128.772,-0.79
+Ban 4,tat ca,so_dinh52,ca ky,thang/thua,657,578,0.979,0.979,0.964,0.964,0.05
+Ban 4,tat ca,so_dinh52,ca ky,thang lon/thua lon,128,132,0.977,0.972,0.961,0.96,0.13
+Ban 4,tat ca,so_dinh52,2013-19,thang/thua,242,208,0.978,0.981,0.964,0.966,-0.57
+Ban 4,tat ca,so_dinh52,2013-19,thang lon/thua lon,44,37,0.98,0.975,0.961,0.96,0.14
+Ban 4,tat ca,so_dinh52,2020-26,thang/thua,415,370,0.98,0.979,0.964,0.963,0.49
+Ban 4,tat ca,so_dinh52,2020-26,thang lon/thua lon,84,95,0.976,0.97,0.961,0.96,0.05
+Ban 4,tat ca,so_dinh60,ca ky,thang/thua,657,578,0.987,0.987,0.979,0.978,1.64
+Ban 4,tat ca,so_dinh60,ca ky,thang lon/thua lon,128,132,0.987,0.983,0.98,0.973,2.29
+Ban 4,tat ca,so_dinh60,2013-19,thang/thua,242,208,0.986,0.987,0.978,0.979,-0.64
+Ban 4,tat ca,so_dinh60,2013-19,thang lon/thua lon,44,37,0.985,0.987,0.976,0.975,0.12
+Ban 4,tat ca,so_dinh60,2020-26,thang/thua,415,370,0.987,0.986,0.981,0.977,2.63
+Ban 4,tat ca,so_dinh60,2020-26,thang lon/thua lon,84,95,0.987,0.981,0.982,0.973,2.97
+Ban 4,tat ca,phien_tu_dinh52,ca ky,thang/thua,657,578,4.0,4.0,53.329,47.228,1.33
+Ban 4,tat ca,phien_tu_dinh52,ca ky,thang lon/thua lon,128,132,5.0,7.0,66.57,51.333,1.45
+Ban 4,tat ca,phien_tu_dinh52,2013-19,thang/thua,242,208,5.0,4.0,44.145,43.409,0.11
+Ban 4,tat ca,phien_tu_dinh52,2013-19,thang lon/thua lon,44,37,3.0,3.0,52.591,40.73,0.69
+Ban 4,tat ca,phien_tu_dinh52,2020-26,thang/thua,415,370,4.0,4.0,58.684,49.376,1.56
+Ban 4,tat ca,phien_tu_dinh52,2020-26,thang lon/thua lon,84,95,9.0,7.0,73.893,55.463,1.4
+Ban 4,tat ca,tang_tu_day52,ca ky,thang/thua,657,578,71.774,70.991,93.132,89.013,1.04
+Ban 4,tat ca,tang_tu_day52,ca ky,thang lon/thua lon,128,132,80.252,86.991,97.82,100.914,-0.34
+Ban 4,tat ca,tang_tu_day52,2013-19,thang/thua,242,208,69.396,72.154,98.107,94.825,0.41
+Ban 4,tat ca,tang_tu_day52,2013-19,thang lon/thua lon,44,37,77.823,87.347,109.469,102.872,0.34
+Ban 4,tat ca,tang_tu_day52,2020-26,thang/thua,415,370,73.443,69.596,90.23,85.745,1.06
+Ban 4,tat ca,tang_tu_day52,2020-26,thang lon/thua lon,84,95,80.62,86.635,91.717,100.151,-0.95

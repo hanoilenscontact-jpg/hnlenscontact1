@@ -1,0 +1,88 @@
+chi bao xong
+  res = hypotest_fun_out(*samples, **kwds)
+  res = hypotest_fun_out(*samples, **kwds)
+       cl                dd       gd                  ss  n_a  n_b   tv_a   tv_b   tb_a   tb_b     t
+0    S0+A         doc_20_50    ca ky          thang/thua  111  182   1.20   1.25   1.73   1.94 -0.57
+1    S0+A         doc_20_50    ca ky  thang lon/thua lon   22   30   2.58   1.58   3.15   2.34  0.89
+2    S0+A         doc_20_50  2013-19          thang/thua   68   99   0.71   1.33   1.06   2.04 -2.18
+3    S0+A         doc_20_50  2013-19  thang lon/thua lon   12   17   1.19   1.33   1.69   2.12 -0.49
+4    S0+A         doc_20_50  2020-26          thang/thua   43   83   2.06   1.17   2.78   1.82  1.47
+5    S0+A         doc_20_50  2020-26  thang lon/thua lon   10   13   3.84   2.26   4.89   2.64  1.45
+6    S0+A           KC20_50    ca ky          thang/thua  111  182   8.64   9.21   9.64  11.09 -1.82
+7    S0+A           KC20_50    ca ky  thang lon/thua lon   22   30   7.86  11.98   9.58  13.05 -1.61
+8    S0+A           KC20_50  2013-19          thang/thua   68   99   8.16   9.24   8.64  11.62 -2.84
+9    S0+A           KC20_50  2013-19  thang lon/thua lon   12   17   5.53  15.78   7.38  15.13 -2.87
+10   S0+A           KC20_50  2020-26          thang/thua   43   83   9.11   9.14  11.23  10.46  0.59
+11   S0+A           KC20_50  2020-26  thang lon/thua lon   10   13   8.58   9.84  12.22  10.33  0.58
+12   S0+A          KC10_200    ca ky          thang/thua  111  182  35.38  40.33  40.97  46.01 -1.47
+13   S0+A          KC10_200    ca ky  thang lon/thua lon   22   30  28.97  49.88  38.98  50.99 -1.35
+14   S0+A          KC10_200  2013-19          thang/thua   68   99  35.91  41.28  37.84  50.38 -2.85
+15   S0+A          KC10_200  2013-19  thang lon/thua lon   12   17  31.33  55.17  29.96  58.12 -2.98
+16   S0+A          KC10_200  2020-26          thang/thua   43   83  35.38  38.66  45.93  40.79  0.88
+17   S0+A          KC10_200  2020-26  thang lon/thua lon   10   13  28.27  42.77  49.81  41.67  0.53
+18   S0+A         xep_chong    ca ky          thang/thua  111  182   1.00   1.00   0.94   0.96 -0.90
+19   S0+A         xep_chong    ca ky  thang lon/thua lon   22   30   1.00   1.00   0.91   0.93 -0.31
+20   S0+A         xep_chong  2013-19          thang/thua   68   99   1.00   1.00   0.93   0.95 -0.59
+21   S0+A         xep_chong  2013-19  thang lon/thua lon   12   17   1.00   1.00   0.83   0.94 -0.85
+22   S0+A         xep_chong  2020-26          thang/thua   43   83   1.00   1.00   0.95   0.98 -0.61
+23   S0+A         xep_chong  2020-26  thang lon/thua lon   10   13   1.00   1.00   1.00   0.92  1.00
+24   S0+A  phien_yeu_nhat30    ca ky          thang/thua  111  182  -5.39  -5.63  -5.89  -6.16  1.01
+25   S0+A  phien_yeu_nhat30    ca ky  thang lon/thua lon   22   30  -5.10  -6.23  -6.37  -7.01  0.80
+26   S0+A  phien_yeu_nhat30  2013-19          thang/thua   68   99  -5.78  -5.69  -5.85  -6.25  1.28
+27   S0+A  phien_yeu_nhat30  2013-19  thang lon/thua lon   12   17  -4.75  -6.10  -5.56  -6.64  1.38
+28   S0+A  phien_yeu_nhat30  2020-26          thang/thua   43   83  -5.31  -5.48  -5.94  -6.05  0.23
+29   S0+A  phien_yeu_nhat30  2020-26  thang lon/thua lon   10   13  -5.16  -7.39  -7.33  -7.50  0.11
+30   S0+A    so_phien_yeu30    ca ky          thang/thua  111  182   3.00   3.00   3.40   3.27  0.51
+31   S0+A    so_phien_yeu30    ca ky  thang lon/thua lon   22   30   4.00   3.00   4.18   3.57  0.94
+32   S0+A    so_phien_yeu30  2013-19          thang/thua   68   99   3.00   3.00   3.59   3.40  0.54
+33   S0+A    so_phien_yeu30  2013-19  thang lon/thua lon   12   17   3.50   3.00   4.42   3.76  0.68
+34   S0+A    so_phien_yeu30  2020-26          thang/thua   43   83   3.00   3.00   3.09   3.11 -0.04
+35   S0+A    so_phien_yeu30  2020-26  thang lon/thua lon   10   13   4.00   3.00   3.90   3.31  0.65
+36   S0+A           RS30_tb    ca ky          thang/thua  111  182  30.20  33.12  39.01  48.23 -1.59
+37   S0+A           RS30_tb    ca ky  thang lon/thua lon   22   30  38.42  50.06  49.21  64.17 -1.02
+38   S0+A           RS30_tb  2013-19          thang/thua   68   99  26.29  33.03  29.95  51.95 -2.64
+39   S0+A           RS30_tb  2013-19  thang lon/thua lon   12   17  25.27  65.90  36.64  76.06 -2.02
+40   S0+A           RS30_tb  2020-26          thang/thua   43   83  40.51  33.22  53.35  43.80  1.15
+41   S0+A           RS30_tb  2020-26  thang lon/thua lon   10   13  40.67  37.05  64.30  48.62  0.75
+42  Ban 4         doc_20_50    ca ky          thang/thua  128  149   0.87   0.69   1.32   1.10  1.22
+43  Ban 4         doc_20_50    ca ky  thang lon/thua lon   33   55   0.92   0.69   1.75   1.11  1.62
+44  Ban 4         doc_20_50  2013-19          thang/thua   42   47   0.58   0.69   0.74   0.98 -0.84
+45  Ban 4         doc_20_50  2013-19  thang lon/thua lon   14   15   0.48   0.70   0.84   0.79  0.10
+46  Ban 4         doc_20_50  2020-26          thang/thua   86  102   1.26   0.65   1.60   1.15  1.98
+47  Ban 4         doc_20_50  2020-26  thang lon/thua lon   19   40   2.54   0.60   2.41   1.23  2.23
+48  Ban 4           KC20_50    ca ky          thang/thua  128  149   4.96   5.18   5.35   5.35  0.01
+49  Ban 4           KC20_50    ca ky  thang lon/thua lon   33   55   4.77   5.75   5.21   5.69 -1.03
+50  Ban 4           KC20_50  2013-19          thang/thua   42   47   5.13   5.33   5.67   5.54  0.30
+51  Ban 4           KC20_50  2013-19  thang lon/thua lon   14   15   4.61   6.36   5.18   6.12 -1.10
+52  Ban 4           KC20_50  2020-26          thang/thua   86  102   4.89   5.12   5.20   5.26 -0.22
+53  Ban 4           KC20_50  2020-26  thang lon/thua lon   19   40   4.77   5.62   5.24   5.52 -0.49
+54  Ban 4          KC10_200    ca ky          thang/thua  128  149  22.46  22.90  24.12  24.07  0.03
+55  Ban 4          KC10_200    ca ky  thang lon/thua lon   33   55  21.99  26.30  21.97  25.63 -1.30
+56  Ban 4          KC10_200  2013-19          thang/thua   42   47  25.48  25.69  28.40  25.68  0.96
+57  Ban 4          KC10_200  2013-19  thang lon/thua lon   14   15  24.48  27.81  27.65  26.34  0.25
+58  Ban 4          KC10_200  2020-26          thang/thua   86  102  20.98  22.19  22.02  23.33 -0.83
+59  Ban 4          KC10_200  2020-26  thang lon/thua lon   19   40  17.61  26.28  17.78  25.36 -2.52
+60  Ban 4         xep_chong    ca ky          thang/thua  128  149   1.00   1.00   0.93   0.93  0.11
+61  Ban 4         xep_chong    ca ky  thang lon/thua lon   33   55   1.00   1.00   0.91   0.95 -0.61
+62  Ban 4         xep_chong  2013-19          thang/thua   42   47   1.00   1.00   0.95   0.94  0.33
+63  Ban 4         xep_chong  2013-19  thang lon/thua lon   14   15   1.00   1.00   1.00   0.93  1.00
+64  Ban 4         xep_chong  2020-26          thang/thua   86  102   1.00   1.00   0.92   0.92 -0.07
+65  Ban 4         xep_chong  2020-26  thang lon/thua lon   19   40   1.00   1.00   0.84   0.95 -1.16
+66  Ban 4  phien_yeu_nhat30    ca ky          thang/thua  128  149  -4.27  -4.49  -4.40  -4.52  0.72
+67  Ban 4  phien_yeu_nhat30    ca ky  thang lon/thua lon   33   55  -3.99  -4.82  -4.30  -4.64  1.00
+68  Ban 4  phien_yeu_nhat30  2013-19          thang/thua   42   47  -4.90  -4.14  -4.95  -4.29 -2.26
+69  Ban 4  phien_yeu_nhat30  2013-19  thang lon/thua lon   14   15  -4.73  -3.64  -4.92  -4.18 -1.17
+70  Ban 4  phien_yeu_nhat30  2020-26          thang/thua   86  102  -3.84  -4.65  -4.13  -4.63  2.45
+71  Ban 4  phien_yeu_nhat30  2020-26  thang lon/thua lon   19   40  -3.70  -5.06  -3.84  -4.81  2.59
+72  Ban 4    so_phien_yeu30    ca ky          thang/thua  128  149   2.00   2.00   1.98   2.09 -0.59
+73  Ban 4    so_phien_yeu30    ca ky  thang lon/thua lon   33   55   2.00   2.00   2.12   2.16 -0.10
+74  Ban 4    so_phien_yeu30  2013-19          thang/thua   42   47   2.00   2.00   2.48   2.11  1.00
+75  Ban 4    so_phien_yeu30  2013-19  thang lon/thua lon   14   15   2.50   2.00   2.86   2.13  0.88
+76  Ban 4    so_phien_yeu30  2020-26          thang/thua   86  102   1.00   2.00   1.73   2.09 -1.54
+77  Ban 4    so_phien_yeu30  2020-26  thang lon/thua lon   19   40   1.00   2.00   1.58   2.17 -1.20
+78  Ban 4           RS30_tb    ca ky          thang/thua  128  149  14.63  12.56  15.79  14.59  0.76
+79  Ban 4           RS30_tb    ca ky  thang lon/thua lon   33   55  11.87  13.59  15.52  15.78 -0.08
+80  Ban 4           RS30_tb  2013-19          thang/thua   42   47   8.43  13.16  12.39  15.27 -0.99
+81  Ban 4           RS30_tb  2013-19  thang lon/thua lon   14   15   6.98  12.17   7.72  14.36 -1.38
+82  Ban 4           RS30_tb  2020-26          thang/thua   86  102  16.72  12.44  17.46  14.27  1.70
+83  Ban 4           RS30_tb  2020-26  thang lon/thua lon   19   40  22.22  16.07  21.27  16.32  1.25

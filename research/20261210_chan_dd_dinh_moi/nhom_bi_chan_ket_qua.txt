@@ -1,0 +1,6 @@
+S0+A con lai 1162 laiTB 4.00 WR 44.7 thang lon 7.8 thua lon 3.2
+S0+A manh+dinh moi 235 laiTB 2.44 WR 36.2 thang lon 8.1 thua lon 11.1
+S0+A manh, dinh cu 58 laiTB 2.78 WR 44.8 thang lon 5.2 thua lon 6.9
+Ban 4 con lai 958 laiTB 2.13 WR 55.2 thang lon 9.9 thua lon 8.0
+Ban 4 manh+dinh moi 147 laiTB -0.77 WR 46.3 thang lon 8.2 thua lon 21.1
+Ban 4 manh, dinh cu 130 laiTB 1.97 WR 46.2 thang lon 16.2 thua lon 18.5

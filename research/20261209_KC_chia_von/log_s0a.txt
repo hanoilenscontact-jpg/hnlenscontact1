@@ -1,0 +1,22 @@
+S0+A (khung moi, w=1) {'cagr': np.float64(23.75), 'bo2021': np.float64(19.65), 'h1': np.float64(28.69), 'h2': np.float64(18.95), 'sut': np.float64(-18.2)} 2
+{'S0+A': {'cagr': np.float64(23.75), 'bo2021': np.float64(19.65), 'h1': np.float64(28.69), 'h2': np.float64(18.95), 'sut': np.float64(-18.2)}, 'S0+A chia von KC': {'cagr': np.float64(22.98), 'bo2021': np.float64(20.05), 'h1': np.float64(29.14), 'h2': np.float64(17.06), 'sut': np.float64(-19.5)}}
+ty le xa/gan 20.4 20.8
+                   cagr bo2021     h1     h2   sut  pl_tv hon_pl ty_le_xa ty_le_gan thang_nam
+S0+A              23.75  19.65  28.69  18.95 -18.2    NaN    NaN      NaN       NaN       NaN
+S0+A chia von KC  22.98  20.05  29.14  17.06 -19.5  18.76  45/50     20.4      20.8      5/13
+      S0+A  S0+A chia von KC
+date                        
+2013  39.7              39.5
+2014  31.1              39.3
+2015   9.4              10.1
+2016  23.5              22.2
+2017  71.8              69.1
+2018  13.1              11.8
+2019  21.5              20.9
+2020  41.8              46.2
+2021  91.1              67.9
+2022  -6.5              -3.6
+2023  -1.5               0.6
+2024  23.8              20.6
+2025  19.0              17.1
+2026  -9.9             -11.8
