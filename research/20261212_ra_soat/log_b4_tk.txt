@@ -1,0 +1,40 @@
+chi bao xong
+nap 44
+/home/claude/repo/research/20261212_ra_soat/b4_thanh_khoan_that.py:12: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  n = pd.DataFrame({"du_dieu_kien_cu": ELIG.sum(1), "du_dieu_kien_that": ELIGr.sum(1)}); n = n.groupby(n.index.year).mean().round(0).loc[2013:2026]; print(n.to_string(), flush=True)
+/home/claude/repo/research/20261212_ra_soat/b4_thanh_khoan_that.py:12: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  n = pd.DataFrame({"du_dieu_kien_cu": ELIG.sum(1), "du_dieu_kien_that": ELIGr.sum(1)}); n = n.groupby(n.index.year).mean().round(0).loc[2013:2026]; print(n.to_string(), flush=True)
+      du_dieu_kien_cu  du_dieu_kien_that
+date                                    
+2013             27.0               51.0
+2014             49.0               75.0
+2015             43.0               67.0
+2016             55.0               89.0
+2017             71.0               98.0
+2018             80.0              101.0
+2019             84.0              110.0
+2020            113.0              137.0
+2021            195.0              214.0
+2022            194.0              206.0
+2023            174.0              184.0
+2024            180.0              188.0
+2025            188.0              192.0
+2026            161.0              163.0
+Ban 4 cu {'cagr': np.float64(12.76), 'bo2021': np.float64(8.86), 'h1': np.float64(10.7), 'h2': np.float64(14.89), 'h2_bo2021': np.float64(6.73), 'sut': np.float64(-25.5)} 1591
+Ban 4 thanh khoan THAT {'cagr': np.float64(13.73), 'bo2021': np.float64(10.28), 'h1': np.float64(11.19), 'h2': np.float64(16.38), 'h2_bo2021': np.float64(9.21), 'sut': np.float64(-19.6)} 1928
+        cu  thanh_khoan_that
+date                        
+2013   2.9               1.6
+2014  43.9              50.8
+2015   2.8               2.7
+2016   7.9               6.7
+2017  27.7              24.1
+2018  -4.8              -1.2
+2019   1.8               2.0
+2020  57.6              65.0
+2021  77.5              69.3
+2022  -7.2              -2.8
+2023  -3.4              -6.1
+2024  -4.2              -1.8
+2025  12.0              17.6
+2026  -3.1              -3.2

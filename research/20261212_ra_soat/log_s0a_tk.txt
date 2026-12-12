@@ -1,0 +1,40 @@
+nap 79
+/home/claude/repo/research/20261212_ra_soat/s0a_thanh_khoan_that.py:14: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  n = pd.DataFrame({"du_dieu_kien_cu": elig_cu.sum(1), "du_dieu_kien_that": elig_that.sum(1)}); n = n.groupby(n.index.year).mean().round(0).loc[2013:2026]; print(n.to_string(), flush=True)
+/home/claude/repo/research/20261212_ra_soat/s0a_thanh_khoan_that.py:14: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  n = pd.DataFrame({"du_dieu_kien_cu": elig_cu.sum(1), "du_dieu_kien_that": elig_that.sum(1)}); n = n.groupby(n.index.year).mean().round(0).loc[2013:2026]; print(n.to_string(), flush=True)
+      du_dieu_kien_cu  du_dieu_kien_that
+date                                    
+2013             80.0              118.0
+2014            133.0              176.0
+2015            124.0              169.0
+2016            158.0              211.0
+2017            181.0              233.0
+2018            178.0              224.0
+2019            182.0              222.0
+2020            224.0              258.0
+2021            414.0              448.0
+2022            390.0              417.0
+2023            332.0              352.0
+2024            340.0              354.0
+2025            369.0              380.0
+2026            311.0              316.0
+MOC (thanh khoan tinh tu gia dieu chinh) {'cagr': np.float64(23.33), 'bo2021': np.float64(19.16), 'h1': np.float64(28.69), 'h2_bo2021': np.float64(8.79), 'sut': np.float64(-18.2), 'von_dung': 58.3}
+S0+A thanh khoan THAT {'cagr': np.float64(25.12), 'bo2021': np.float64(19.09), 'h1': np.float64(29.66), 'h2_bo2021': np.float64(7.68), 'sut': np.float64(-21.4), 'von_dung': 59.5}
+        cu  thanh_khoan_that
+date                        
+2013  39.7              61.5
+2014  31.1              28.2
+2015   9.4               9.7
+2016  23.5              24.1
+2017  71.8              70.0
+2018  13.1              10.5
+2019  21.5              16.2
+2020  39.1              45.6
+2021  92.1             136.8
+2022  -7.0             -12.5
+2023  -4.3              -4.9
+2024  23.8              17.8
+2025  19.0              21.8
+2026  -9.9             -11.0
+so lan-ma trong danh muc moi khong co trong danh muc cu: 2605 / 8794

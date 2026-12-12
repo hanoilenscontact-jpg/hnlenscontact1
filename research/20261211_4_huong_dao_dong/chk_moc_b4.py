@@ -1,0 +1,6 @@
+import time; t0 = time.time()
+exec(open("/home/claude/repo/research/20261211_4_huong_dao_dong/base_b4.py").read())
+d = trades(B4); print("nap", round(time.time()-t0), "lenh", len(d), flush=True)
+print("Ban 4 goc account()", res(B4)[3], flush=True)
+y, Rb = summ(accx(prep(d))); print("Ban 4 khung accx w=1", Rb, flush=True)
+d.to_csv(OUT + "/b4_lenh.csv", index=False)

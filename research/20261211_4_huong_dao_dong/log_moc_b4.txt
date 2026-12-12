@@ -1,0 +1,4 @@
+chi bao xong
+nap 30 lenh 1591
+Ban 4 goc account() {'lenh': 1591, 'lai_lenh': np.float64(2.03), 'thang': np.float64(53.8), 'ca_ky': np.float64(12.76), 'sut': np.float64(-25.5), 'n1319': np.float64(10.7), 'n2026': np.float64(14.89), 'bo2021': np.float64(8.86)}
+Ban 4 khung accx w=1 {'cagr': np.float64(12.76), 'bo2021': np.float64(8.86), 'h1': np.float64(10.7), 'h2': np.float64(14.89), 'h2_bo2021': np.float64(6.73), 'sut': np.float64(-25.5)}

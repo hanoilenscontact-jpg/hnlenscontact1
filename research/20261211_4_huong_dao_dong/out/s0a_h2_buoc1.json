@@ -1,0 +1,29 @@
+{
+ "ca ky": {
+  "n_co": 88,
+  "lai_co": 2.9,
+  "n_khong": 205,
+  "lai_khong": 2.34,
+  "t": 0.17,
+  "thua_lon_co": 12.5,
+  "thua_lon_khong": 9.3
+ },
+ "13-19": {
+  "n_co": 54,
+  "lai_co": 2.35,
+  "n_khong": 113,
+  "lai_khong": 2.23,
+  "t": 0.03,
+  "thua_lon_co": 11.1,
+  "thua_lon_khong": 9.7
+ },
+ "20-26": {
+  "n_co": 34,
+  "lai_co": 3.77,
+  "n_khong": 92,
+  "lai_khong": 2.47,
+  "t": 0.2,
+  "thua_lon_co": 14.7,
+  "thua_lon_khong": 8.7
+ }
+}

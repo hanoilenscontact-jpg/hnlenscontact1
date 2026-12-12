@@ -1,0 +1,25 @@
+,,cagr,bo2021,h1,h2_bo2021,sut,von_dung,ban,thay,phien_xet,nam_hon,a_dat,b_dat
+CHINH (thanh khoan that),MOC (trendline 2 diem cu),25.12,19.09,29.66,7.68,-21.4,59.5,0.0,0.0,0.0,,,
+CHINH (thanh khoan that),Ban 2 nguong 3%,26.81,20.19,31.41,8.15,-24.6,67.2,0,0,0,7/13,True,False
+CHINH (thanh khoan that),Ban 2 nguong 2%,26.9,20.27,31.36,8.36,-25.7,68.6,0,0,0,7/13,True,False
+CHINH (thanh khoan that),Ban 2 nguong 5%,26.64,20.03,31.14,8.1,-22.7,65.9,0,0,0,8/13,True,True
+CHINH (thanh khoan that),Ban 1 nguong 3%,25.8,20.72,31.91,8.69,-23.7,64.7,616,0,8957,9/13,True,False
+CHINH (thanh khoan that),Ban 1 nguong 2%,24.79,19.91,29.73,9.24,-29.1,65.8,625,0,10738,7/13,True,False
+CHINH (thanh khoan that),Ban 1 nguong 5%,25.44,20.65,31.91,8.55,-22.3,64.1,560,0,6776,8/13,True,True
+CHINH (thanh khoan that),Ban 3 nguong 3% top20,25.23,18.9,30.94,6.07,-22.6,68.1,1228,1163,6205,6/13,False,True
+CHINH (thanh khoan that),Ban 3 nguong 2% top20,24.29,18.25,30.02,5.69,-23.8,69.0,1410,1344,7343,6/13,False,False
+CHINH (thanh khoan that),Ban 3 nguong 5% top20,24.49,19.89,32.09,6.9,-22.3,67.4,1072,1014,5180,7/13,False,True
+CHINH (thanh khoan that),Ban 3 nguong 3% top30,24.8,19.15,33.55,4.1,-23.8,67.9,941,898,7850,5/13,False,False
+CHINH (thanh khoan that),Ban 3 nguong 3% top40,26.22,20.24,33.95,5.81,-23.5,67.9,774,738,9177,7/13,False,False
+THAM KHAO (khung cu),MOC (trendline 2 diem cu),23.33,19.16,28.69,8.79,-18.2,58.3,0.0,0.0,0.0,,,
+THAM KHAO (khung cu),Ban 2 nguong 3%,24.26,19.31,28.6,9.18,-27.3,66.6,0,0,0,8/13,False,False
+THAM KHAO (khung cu),Ban 2 nguong 2%,24.51,19.53,28.71,9.5,-28.4,68.2,0,0,0,8/13,True,False
+THAM KHAO (khung cu),Ban 2 nguong 5%,23.99,19.1,28.62,8.73,-25.2,65.2,0,0,0,9/13,False,False
+THAM KHAO (khung cu),Ban 1 nguong 3%,20.18,16.21,25.7,5.9,-25.9,63.6,685,0,9669,2/13,False,False
+THAM KHAO (khung cu),Ban 1 nguong 2%,22.15,17.68,27.09,7.44,-27.2,65.4,692,0,11494,6/13,False,False
+THAM KHAO (khung cu),Ban 1 nguong 5%,21.16,17.0,26.69,6.47,-24.4,63.1,619,0,7273,5/13,False,False
+THAM KHAO (khung cu),Ban 3 nguong 3% top20,18.4,13.58,27.2,-0.68,-30.1,67.3,1286,1224,7407,2/13,False,False
+THAM KHAO (khung cu),Ban 3 nguong 2% top20,19.75,15.07,26.58,2.79,-27.6,68.5,1492,1433,8511,4/13,False,False
+THAM KHAO (khung cu),Ban 3 nguong 5% top20,19.64,15.69,26.99,3.61,-26.0,66.4,1080,1027,5930,4/13,False,False
+THAM KHAO (khung cu),Ban 3 nguong 3% top30,21.08,16.15,29.69,1.94,-25.9,67.4,922,885,9172,5/13,False,False
+THAM KHAO (khung cu),Ban 3 nguong 3% top40,20.72,15.95,29.59,1.64,-25.7,67.3,726,704,10094,4/13,False,False

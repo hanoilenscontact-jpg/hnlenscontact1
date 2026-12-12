@@ -1,0 +1,6 @@
+chi bao xong
+cat 0.05 mua lai 0.02 {'cagr': np.float64(12.67), 'bo2021': np.float64(9.31), 'h1': np.float64(11.29), 'h2': np.float64(14.1), 'h2_bo2021': np.float64(7.02), 'sut': np.float64(-26.5), 'nam_hon': '9/13', 'a_dat': True}
+cat 0.07 mua lai 0.02 {'cagr': np.float64(13.22), 'bo2021': np.float64(8.72), 'h1': np.float64(10.85), 'h2': np.float64(15.69), 'h2_bo2021': np.float64(6.25), 'sut': np.float64(-27.5), 'nam_hon': '5/13', 'a_dat': False}
+cat 0.1 mua lai 0.02 {'cagr': np.float64(13.52), 'bo2021': np.float64(9.37), 'h1': np.float64(11.21), 'h2': np.float64(15.91), 'h2_bo2021': np.float64(7.23), 'sut': np.float64(-24.3), 'nam_hon': '7/13', 'a_dat': True}
+cat 0.05 mua lai 0.05 {'cagr': np.float64(12.84), 'bo2021': np.float64(9.34), 'h1': np.float64(11.12), 'h2': np.float64(14.62), 'h2_bo2021': np.float64(7.27), 'sut': np.float64(-24.7), 'nam_hon': '8/13', 'a_dat': True}
+danh sach lenh {'ca ky': {'n': 277, 'lai_cu': np.float64(0.52), 'lai_moi': np.float64(0.85), 'pct_co_cat': np.float64(5.8)}, '13-19': {'n': 89, 'lai_cu': np.float64(1.66), 'lai_moi': np.float64(1.78), 'pct_co_cat': np.float64(4.5)}, '20-26': {'n': 188, 'lai_cu': np.float64(-0.02), 'lai_moi': np.float64(0.41), 'pct_co_cat': np.float64(6.4)}}

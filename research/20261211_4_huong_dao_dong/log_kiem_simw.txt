@@ -1,0 +1,1 @@
+simw GOC (chia_s0a.py) w=1: {'cagr': np.float64(23.33), 'bo2021': np.float64(19.16), 'h1': np.float64(28.69), 'h2': np.float64(18.14), 'sut': np.float64(-18.2)}

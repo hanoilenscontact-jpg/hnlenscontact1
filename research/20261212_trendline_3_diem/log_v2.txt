@@ -1,0 +1,29 @@
+nap 115
+CHINH MOC {'cagr': np.float64(25.12), 'bo2021': np.float64(19.09), 'h1': np.float64(29.66), 'h2_bo2021': np.float64(7.68), 'sut': np.float64(-21.4), 'von_dung': 59.5}
+CHINH | Ban 2 v2 nguong 3% {'cagr': np.float64(27.48), 'bo2021': np.float64(20.78), 'h1': np.float64(32.27), 'h2_bo2021': np.float64(8.46), 'sut': np.float64(-25.3), 'von_dung': 71.3, 'ban': 0, 'thay': 0, 'phien_xet': 0, 'nam_hon': '9/13', 'a_dat': True, 'b_dat': False} 124
+CHINH | Ban 2 v2 nguong 2% {'cagr': np.float64(27.5), 'bo2021': np.float64(20.75), 'h1': np.float64(32.17), 'h2_bo2021': np.float64(8.5), 'sut': np.float64(-26.4), 'von_dung': 71.9, 'ban': 0, 'thay': 0, 'phien_xet': 0, 'nam_hon': '9/13', 'a_dat': True, 'b_dat': False} 129
+CHINH | Ban 2 v2 nguong 5% {'cagr': np.float64(27.15), 'bo2021': np.float64(20.44), 'h1': np.float64(31.53), 'h2_bo2021': np.float64(8.53), 'sut': np.float64(-24.5), 'von_dung': 71.2, 'ban': 0, 'thay': 0, 'phien_xet': 0, 'nam_hon': '8/13', 'a_dat': True, 'b_dat': False} 134
+CHINH | Ban 1 v2 nguong 3% {'cagr': np.float64(26.32), 'bo2021': np.float64(20.95), 'h1': np.float64(32.77), 'h2_bo2021': np.float64(8.31), 'sut': np.float64(-23.7), 'von_dung': 69.4, 'ban': 319, 'thay': 0, 'phien_xet': 21765, 'nam_hon': '8/13', 'a_dat': True, 'b_dat': False} 144
+placebo {'cagr': np.float64(26.32), 'bo2021': np.float64(20.95), 'h1': np.float64(32.77), 'h2_bo2021': np.float64(8.31), 'sut': np.float64(-23.7), 'von_dung': 69.4, 'ban': 319, 'thay': 0, 'phien_xet': 21765, 'nam_hon': '8/13', 'a_dat': True, 'b_dat': False, 'pl_tv': 20.74, 'hon_pl': '26/50'}
+CHINH | Ban 1 v2 nguong 2% {'cagr': np.float64(24.44), 'bo2021': np.float64(19.39), 'h1': np.float64(31.17), 'h2_bo2021': np.float64(6.8), 'sut': np.float64(-24.3), 'von_dung': 69.6, 'ban': 356, 'thay': 0, 'phien_xet': 24336, 'nam_hon': '5/13', 'a_dat': False, 'b_dat': False} 425
+CHINH | Ban 1 v2 nguong 5% {'cagr': np.float64(25.79), 'bo2021': np.float64(20.82), 'h1': np.float64(32.31), 'h2_bo2021': np.float64(8.5), 'sut': np.float64(-22.1), 'von_dung': 69.7, 'ban': 268, 'thay': 0, 'phien_xet': 18790, 'nam_hon': '7/13', 'a_dat': True, 'b_dat': True} 434
+CU MOC {'cagr': np.float64(23.33), 'bo2021': np.float64(19.16), 'h1': np.float64(28.69), 'h2_bo2021': np.float64(8.79), 'sut': np.float64(-18.2), 'von_dung': 58.3}
+CU | Ban 2 v2 nguong 3% {'cagr': np.float64(25.0), 'bo2021': np.float64(20.02), 'h1': np.float64(29.77), 'h2_bo2021': np.float64(9.43), 'sut': np.float64(-28.9), 'von_dung': 70.8, 'ban': 0, 'thay': 0, 'phien_xet': 0, 'nam_hon': '9/13', 'a_dat': True, 'b_dat': False} 443
+CU | Ban 2 v2 nguong 2% {'cagr': np.float64(24.82), 'bo2021': np.float64(19.85), 'h1': np.float64(29.39), 'h2_bo2021': np.float64(9.46), 'sut': np.float64(-28.9), 'von_dung': 71.3, 'ban': 0, 'thay': 0, 'phien_xet': 0, 'nam_hon': '9/13', 'a_dat': True, 'b_dat': False} 448
+CU | Ban 2 v2 nguong 5% {'cagr': np.float64(24.96), 'bo2021': np.float64(20.0), 'h1': np.float64(29.48), 'h2_bo2021': np.float64(9.67), 'sut': np.float64(-28.0), 'von_dung': 70.7, 'ban': 0, 'thay': 0, 'phien_xet': 0, 'nam_hon': '7/13', 'a_dat': True, 'b_dat': False} 453
+CU | Ban 1 v2 nguong 3% {'cagr': np.float64(22.81), 'bo2021': np.float64(17.72), 'h1': np.float64(28.56), 'h2_bo2021': np.float64(6.06), 'sut': np.float64(-27.9), 'von_dung': 68.7, 'ban': 328, 'thay': 0, 'phien_xet': 22354, 'nam_hon': '5/13', 'a_dat': False, 'b_dat': False} 459
+CU | Ban 1 v2 nguong 2% {'cagr': np.float64(23.99), 'bo2021': np.float64(18.5), 'h1': np.float64(29.6), 'h2_bo2021': np.float64(6.58), 'sut': np.float64(-25.8), 'von_dung': 68.7, 'ban': 364, 'thay': 0, 'phien_xet': 24714, 'nam_hon': '6/13', 'a_dat': False, 'b_dat': False} 464
+CU | Ban 1 v2 nguong 5% {'cagr': np.float64(24.71), 'bo2021': np.float64(19.54), 'h1': np.float64(29.86), 'h2_bo2021': np.float64(8.37), 'sut': np.float64(-26.2), 'von_dung': 69.0, 'ban': 280, 'thay': 0, 'phien_xet': 18967, 'nam_hon': '7/13', 'a_dat': False, 'b_dat': False} 470
+                           cagr bo2021     h1 h2_bo2021   sut von_dung  ban thay phien_xet nam_hon  a_dat  b_dat  pl_tv hon_pl
+CHINH Ban 2 v2 nguong 3%  27.48  20.78  32.27      8.46 -25.3     71.3    0    0         0    9/13   True  False    NaN    NaN
+      Ban 2 v2 nguong 2%   27.5  20.75  32.17       8.5 -26.4     71.9    0    0         0    9/13   True  False    NaN    NaN
+      Ban 2 v2 nguong 5%  27.15  20.44  31.53      8.53 -24.5     71.2    0    0         0    8/13   True  False    NaN    NaN
+      Ban 1 v2 nguong 3%  26.32  20.95  32.77      8.31 -23.7     69.4  319    0     21765    8/13   True  False  20.74  26/50
+      Ban 1 v2 nguong 2%  24.44  19.39  31.17       6.8 -24.3     69.6  356    0     24336    5/13  False  False    NaN    NaN
+      Ban 1 v2 nguong 5%  25.79  20.82  32.31       8.5 -22.1     69.7  268    0     18790    7/13   True   True    NaN    NaN
+CU    Ban 2 v2 nguong 3%   25.0  20.02  29.77      9.43 -28.9     70.8    0    0         0    9/13   True  False    NaN    NaN
+      Ban 2 v2 nguong 2%  24.82  19.85  29.39      9.46 -28.9     71.3    0    0         0    9/13   True  False    NaN    NaN
+      Ban 2 v2 nguong 5%  24.96   20.0  29.48      9.67 -28.0     70.7    0    0         0    7/13   True  False    NaN    NaN
+      Ban 1 v2 nguong 3%  22.81  17.72  28.56      6.06 -27.9     68.7  328    0     22354    5/13  False  False    NaN    NaN
+      Ban 1 v2 nguong 2%  23.99   18.5   29.6      6.58 -25.8     68.7  364    0     24714    6/13  False  False    NaN    NaN
+      Ban 1 v2 nguong 5%  24.71  19.54  29.86      8.37 -26.2     69.0  280    0     18967    7/13  False  False    NaN    NaN

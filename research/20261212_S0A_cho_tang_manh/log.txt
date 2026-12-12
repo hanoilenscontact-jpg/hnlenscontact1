@@ -1,0 +1,26 @@
+nap 74
+MOC {'cagr': np.float64(23.33), 'bo2021': np.float64(19.16), 'h1': np.float64(28.69), 'h2_bo2021': np.float64(8.79), 'sut': np.float64(-18.2), 'von_dung': 58.3}
+T1 {'cagr': np.float64(21.63), 'bo2021': np.float64(18.72), 'h1': np.float64(26.58), 'h2_bo2021': np.float64(10.05), 'sut': np.float64(-16.5), 'von_dung': 55.4, 'nam_hon': '6/13', 'a_dat': False, 'so_lan_cho': 353, 'so_lan_mua': 212, 'phien_cho_TB': 4.5} 80
+T2 {'cagr': np.float64(20.01), 'bo2021': np.float64(17.73), 'h1': np.float64(25.55), 'h2_bo2021': np.float64(9.11), 'sut': np.float64(-16.0), 'von_dung': 53.2, 'nam_hon': '5/13', 'a_dat': False, 'so_lan_cho': 343, 'so_lan_mua': 123, 'phien_cho_TB': 8.6} 83
+T3 {'cagr': np.float64(21.86), 'bo2021': np.float64(18.94), 'h1': np.float64(27.31), 'h2_bo2021': np.float64(9.75), 'sut': np.float64(-16.0), 'von_dung': 56.2, 'nam_hon': '7/13', 'a_dat': False, 'so_lan_cho': 355, 'so_lan_mua': 257, 'phien_cho_TB': 3.0} 86
+      cagr bo2021     h1 h2_bo2021   sut von_dung nam_hon  a_dat so_lan_cho so_lan_mua phien_cho_TB
+MOC  23.33  19.16  28.69      8.79 -18.2     58.3     NaN    NaN        NaN        NaN          NaN
+T1   21.63  18.72  26.58     10.05 -16.5     55.4    6/13  False        353        212          4.5
+T2   20.01  17.73  25.55      9.11 -16.0     53.2    5/13  False        343        123          8.6
+T3   21.86  18.94  27.31      9.75 -16.0     56.2    7/13  False        355        257          3.0
+       MOC    T1    T2    T3
+date                        
+2013  39.7  38.6  27.2  34.8
+2014  31.1  29.7  27.6  29.9
+2015   9.4   9.8  11.5  10.4
+2016  23.5  24.3  28.3  23.9
+2017  71.8  60.4  57.2  67.5
+2018  13.1  11.9  12.6  13.3
+2019  21.5  18.0  19.4  19.0
+2020  39.1  45.0  38.1  43.8
+2021  92.1  66.4  53.6  66.7
+2022  -7.0  -5.0  -3.5  -5.4
+2023  -4.3  -2.8  -1.7  -3.2
+2024  23.8  22.4  21.9  22.2
+2025  19.0  18.2  14.3  18.0
+2026  -9.9  -9.2  -8.3  -8.8

@@ -1,0 +1,20 @@
+ban,nhom,so_lenh,lai_TB,tong_lai,phien_giu_TV
+moc,tat ca,1522,3.43,5225.0,19.0
+moc,thang lon >=30%,107,53.79,5756.0,47.0
+moc,thua lon <=-15%,72,-19.37,-1395.0,9.5
+moc,ban vi: gay trendline tuan,545,2.03,1107.0,25.0
+moc,ban vi: nam san,310,6.12,1896.0,12.0
+moc,ban vi: xoay vong tuan,667,3.33,2222.0,15.0
+ban2,tat ca,1430,4.12,5894.0,20.0
+ban2,thang lon >=30%,121,55.6,6727.0,58.0
+ban2,thua lon <=-15%,81,-19.72,-1597.0,10.0
+ban2,ban vi: gay trendline tuan,206,3.93,810.0,38.5
+ban2,ban vi: nam san,351,5.73,2012.0,15.0
+ban2,ban vi: xoay vong tuan,873,3.52,3071.0,20.0
+ban1,tat ca,1918,3.03,5808.0,14.0
+ban1,thang lon >=30%,117,54.22,6344.0,43.0
+ban1,thua lon <=-15%,75,-19.88,-1491.0,7.0
+ban1,ban vi: gay trendline tuan,163,1.9,309.0,30.0
+ban1,ban vi: nam san,356,3.24,1152.0,12.0
+ban1,ban vi: thung duong ngay,560,1.21,675.0,8.0
+ban1,ban vi: xoay vong tuan,839,4.38,3672.0,15.0

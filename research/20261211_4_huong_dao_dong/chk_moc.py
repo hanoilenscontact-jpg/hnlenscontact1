@@ -1,0 +1,5 @@
+import time; t0 = time.time()
+exec(open("/home/claude/repo/research/20261211_4_huong_dao_dong/base_s0a.py").read())
+print("nap", round(time.time()-t0), flush=True)
+b0 = run(A); print("S0+A goc (simulate)", per(b0), flush=True)
+b = simw(TG); print("S0+A khung simw w=1", per(b), round(time.time()-t0), flush=True)

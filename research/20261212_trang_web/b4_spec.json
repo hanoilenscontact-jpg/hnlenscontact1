@@ -1,0 +1,25 @@
+{
+ "ten": "Ban 4",
+ "san": [
+  "HOSE"
+ ],
+ "thanh_khoan_ty": 3,
+ "so_phien_toi_thieu": 220,
+ "so_suat": 10,
+ "toi_da_moi_ngay": 3,
+ "phi_mua": 0.0015,
+ "phi_ban": 0.0015,
+ "giu_toi_da_phien": 15,
+ "khong_mua_lai_ngay": 15,
+ "bo_qua_gap_pct": 6.8,
+ "dinh_nghia": {
+  "SC": "IF(ROC(C,60) >= 15 AND ROC(C,60) <= 40, 2, IF(ROC(C,60) >= 10 AND ROC(C,60) < 15, 1, IF(ROC(C,60) > 40, -2, IF(ROC(C,60) < -20, 1, 0)))) + IF(RSI(14) > 80, 2, IF(RSI(14) > 75, 1, 0))",
+  "VR": "V / SMA(V,20)"
+ },
+ "mua": "VNI > SMA(VNI,50) AND CLV >= 0.65 AND CLV <= 0.85 AND C > REF(C,1) AND SMA(C,5) > SMA(C,20) AND SC >= 2 AND VR >= 1 AND C / HHV(H,250,200) >= 0.88",
+ "xep_hang": [
+  "SC",
+  "RSI(14)",
+  "VR"
+ ]
+}

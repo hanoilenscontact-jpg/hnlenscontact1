@@ -1,0 +1,33 @@
+cl,mau,su_kien,ss,n_a,n_b,pct_a,pct_b
+S0+A,dao dong manh,RSI<50,thang/thua,111,182,35.1,45.6
+S0+A,dao dong manh,RSI<50,thang lon/thua lon,22,30,22.7,60.0
+S0+A,dao dong manh,RSI<40,thang/thua,111,182,5.4,9.3
+S0+A,dao dong manh,RSI<40,thang lon/thua lon,22,30,0.0,20.0
+S0+A,dao dong manh,cham BB duoi,thang/thua,111,182,11.7,12.6
+S0+A,dao dong manh,cham BB duoi,thang lon/thua lon,22,30,0.0,26.7
+S0+A,dao dong manh,cham BB tren,thang/thua,111,182,85.6,44.5
+S0+A,dao dong manh,cham BB tren,thang lon/thua lon,22,30,100.0,36.7
+S0+A,tat ca,RSI<50,thang/thua,630,825,47.3,67.6
+S0+A,tat ca,RSI<50,thang lon/thua lon,113,67,36.3,76.1
+S0+A,tat ca,RSI<40,thang/thua,630,825,13.0,27.0
+S0+A,tat ca,RSI<40,thang lon/thua lon,113,67,11.5,46.3
+S0+A,tat ca,cham BB duoi,thang/thua,630,825,17.1,28.5
+S0+A,tat ca,cham BB duoi,thang lon/thua lon,113,67,15.9,40.3
+S0+A,tat ca,cham BB tren,thang/thua,630,825,86.5,45.9
+S0+A,tat ca,cham BB tren,thang lon/thua lon,113,67,100.0,46.3
+Ban 4,dao dong manh,RSI<50,thang/thua,128,149,16.4,84.6
+Ban 4,dao dong manh,RSI<50,thang lon/thua lon,33,55,9.1,100.0
+Ban 4,dao dong manh,RSI<40,thang/thua,128,149,0.8,36.9
+Ban 4,dao dong manh,RSI<40,thang lon/thua lon,33,55,0.0,81.8
+Ban 4,dao dong manh,cham BB duoi,thang/thua,128,149,2.3,30.9
+Ban 4,dao dong manh,cham BB duoi,thang lon/thua lon,33,55,0.0,58.2
+Ban 4,dao dong manh,cham BB tren,thang/thua,128,149,68.0,32.9
+Ban 4,dao dong manh,cham BB tren,thang lon/thua lon,33,55,97.0,29.1
+Ban 4,tat ca,RSI<50,thang/thua,657,578,11.7,79.2
+Ban 4,tat ca,RSI<50,thang lon/thua lon,128,132,5.5,99.2
+Ban 4,tat ca,RSI<40,thang/thua,657,578,0.6,31.1
+Ban 4,tat ca,RSI<40,thang lon/thua lon,128,132,0.0,80.3
+Ban 4,tat ca,cham BB duoi,thang/thua,657,578,1.4,30.1
+Ban 4,tat ca,cham BB duoi,thang lon/thua lon,128,132,0.8,63.6
+Ban 4,tat ca,cham BB tren,thang/thua,657,578,80.8,36.9
+Ban 4,tat ca,cham BB tren,thang lon/thua lon,128,132,99.2,23.5
